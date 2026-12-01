@@ -71,7 +71,7 @@ DCX,0001957413,Digital Currency X Technology Inc. Class A Ordinary Shares,3,0,Fa
 DERM,0001867066,Journey Medical Corporation Common Stock,2,2,False,True,True,False,False,False,10-Q,2026-11-12,2834,Pharmaceutical Preparations,recent_event_activity
 DFLI,0001847986,Dragonfly Energy Holdings Corp. Common Stock (NV),7,5,False,True,True,False,True,False,ARS,2026-11-30,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",financing_or_registration_activity
 DLXY,0002025218,Delixy Holdings Limited Class A Ordinary Shares,0,0,False,False,False,False,False,False,6-K,2026-10-14,5172,Wholesale-Petroleum & Petroleum Products (No Bulk Stations),quiet
-DXST,0001958133,Decent Holding Inc Class A Ordinary Shares,7,2,False,False,False,False,False,False,F-1,2026-11-27,4950,Sanitary Services,recent_other_activity
+DXST,0001958133,Decent Holding Inc Class A Ordinary Shares,8,2,False,False,False,False,False,False,RW,2026-12-01,4950,Sanitary Services,recent_other_activity
 EAF,0000931148,GrafTech International Ltd. Common Stock,5,3,False,True,True,False,False,False,4,2026-11-23,3620,Electrical Industrial Apparatus,recent_event_activity
 EDBL,0001809750,Edible Garden AG Incorporated Common Stock,9,6,False,True,True,False,False,False,4,2026-11-23,0100,Agricultural Production-Crops,recent_event_activity
 ELAB,0001840563,PMGC Holdings Inc. Common Stock,6,4,False,True,True,False,False,False,10-Q,2026-11-13,2834,Pharmaceutical Preparations,recent_event_activity
@@ -129,7 +129,7 @@ JACS,0002039058,Jackson Acquisition Company II Class A Ordinary Shares,4,2,False
 JCTC,0000885307,Jewett-Cameron Trading Company Common Shares,12,2,True,False,True,False,False,False,SCHEDULE 13D/A,2026-11-30,5211,Retail-Lumber & Other Building Materials Dealers,recent_event_activity
 JOB,0000040570,GEE Group Inc.,0,0,False,False,False,False,False,False,8-K,2026-10-09,7361,Services-Employment Agencies,quiet
 JPC,0001216583,Nuveen Preferred & Income Opportunities Fund,0,0,False,False,False,False,False,False,N-CEN,2026-10-14,,,quiet
-JTAI,0001861622,Jet.AI Inc. Common Stock,3,1,False,True,False,False,False,False,PRE 14A,2026-11-19,4522,"Air Transportation, Nonscheduled",recent_periodic_reporting
+JTAI,0001861622,Jet.AI Inc. Common Stock,4,1,False,True,False,False,False,False,DEF 14A,2026-12-01,4522,"Air Transportation, Nonscheduled",recent_periodic_reporting
 JZXN,0001816172,Jiuzi Holdings Inc. Ordinary Shares,1,0,False,False,False,False,False,False,SCHEDULE 13G/A,2026-11-06,5500,Retail-Auto Dealers & Gasoline Stations,recent_other_activity
 KAPA,0001962011,Kairos Pharma Ltd. Common Stock,9,4,False,True,True,False,False,False,4,2026-11-24,2834,Pharmaceutical Preparations,recent_event_activity
 KFII,0002029976,K&F Growth Acquisition Corp. II Class A Ordinary shares,16,5,False,True,True,False,False,False,10-Q,2026-11-13,6770,Blank Checks,recent_event_activity
@@ -216,7 +216,7 @@ SNAL,0001886894,Snail Inc. Class A Common Stock,5,2,False,True,True,False,False,
 SNGX,0000812796,Soligenix Inc. Common Stock,6,5,False,True,False,False,False,True,424B3,2026-11-06,2834,Pharmaceutical Preparations,financing_or_registration_activity
 SNOA,0001367083,Sonoma Pharmaceuticals Inc. Common Stock,2,2,False,True,False,False,True,False,S-3,2026-11-13,3841,Surgical & Medical Instruments & Apparatus,financing_or_registration_activity
 SOAR,0001853070,SOAR AI Inc. Class A Common Stock,9,5,False,True,True,False,True,False,S-3,2026-11-25,4522,"Air Transportation, Nonscheduled",financing_or_registration_activity
-SRTM,0001879403,Stratum Holdings Corp. Common Stock,12,7,False,False,True,True,False,True,8-K,2026-11-30,6531,Real Estate Agents & Managers (For Others),financing_or_registration_activity
+SRTM,0001879403,Stratum Holdings Corp. Common Stock,13,8,False,True,True,True,False,True,10-Q,2026-12-01,6531,Real Estate Agents & Managers (For Others),financing_or_registration_activity
 STAK,0002002453,STAK Inc. Class A Ordinary Shares,5,0,False,False,False,False,False,False,3,2026-11-06,3533,Oil & Gas Field Machinery & Equipment,recent_other_activity
 STEX,0001530766,Streamex Corp. Common Stock,5,2,False,True,True,False,False,False,DEF 14A,2026-11-23,6200,"Security & Commodity Brokers, Dealers, Exchanges & Services",recent_event_activity
 SUNE,0000022701,SUNation Energy Inc. Common Stock,8,3,False,True,True,False,False,False,10-Q,2026-11-23,3674,Semiconductors & Related Devices,recent_event_activity
