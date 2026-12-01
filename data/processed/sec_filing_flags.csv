@@ -27,7 +27,7 @@ AUUD,0001554818,Auddia Inc. Common Stock,9,6,False,True,True,True,False,False,S-
 AVAT,0002092446,Avalanche Treasury Corporation Class A Common Stock,5,5,False,True,True,False,False,True,8-K,2026-11-19,6199,Finance Services,financing_or_registration_activity
 BACC,0002059654,Blue Acquisition Corp. Class A Ordinary Shares,13,4,False,True,True,False,False,False,SCHEDULE 13G/A,2026-11-16,6770,Blank Checks,recent_event_activity
 BACCR,0002059654,Blue Acquisition Corp. Right ,13,4,False,True,True,False,False,False,SCHEDULE 13G/A,2026-11-16,6770,Blank Checks,recent_event_activity
-BANL,0001914805,CBL International Limited Class B Ordinary Shares,6,0,False,False,False,False,False,False,SCHEDULE 13D,2026-11-16,5172,Wholesale-Petroleum & Petroleum Products (No Bulk Stations),recent_other_activity
+BANL,0001914805,CBL International Limited Class B Ordinary Shares,7,0,False,False,False,False,False,False,6-K,2026-11-30,5172,Wholesale-Petroleum & Petroleum Products (No Bulk Stations),recent_other_activity
 BATL,0001282648,Battalion Oil Corporation Common Stock,4,2,False,True,True,False,False,False,4,2026-11-25,1311,Crude Petroleum & Natural Gas,recent_event_activity
 BBN,0001493683,BlackRock Taxable Municipal Bond Trust Common Shares of Beneficial Interest,1,0,False,False,False,False,False,False,NPORT-P,2026-11-25,,,recent_other_activity
 BCSS,0002064355,Bain Capital GSS Investment Corp. Class A Ordinary Shares,1,1,False,True,False,False,False,False,10-Q,2026-11-13,6770,Blank Checks,recent_periodic_reporting
@@ -36,9 +36,9 @@ BESS,0001066764,Bimergen Energy Corporation Common Stock,1,1,False,True,False,Fa
 BGDE,0001218683,Big Digital Energy Inc. Common Stock,15,5,False,True,True,False,True,True,4,2026-11-25,6199,Finance Services,financing_or_registration_activity
 BGM,0001779578,BGM Group Ltd. Class A Ordinary Shares,0,0,False,False,False,False,False,False,6-K,2026-09-24,2834,Pharmaceutical Preparations,quiet
 BGMS,0001130166,Bio Green Med Solution Inc. Common Stock,8,6,False,True,True,False,True,True,425,2026-11-20,5099,"Wholesale-Durable Goods, NEC",financing_or_registration_activity
-BIAF,0001712762,bioAffinity Technologies Inc. Common Stock,15,11,False,True,True,True,True,True,S-1/A,2026-11-25,8731,Services-Commercial Physical & Biological Research,financing_or_registration_activity
+BIAF,0001712762,bioAffinity Technologies Inc. Common Stock,16,11,False,True,True,True,True,True,EFFECT,2026-11-27,8731,Services-Commercial Physical & Biological Research,financing_or_registration_activity
 BIYA,0001944712,Baiya International Group Inc Class A Ordinary Shares,1,1,False,False,False,False,False,False,F-3/A,2026-11-24,7361,Services-Employment Agencies,recent_other_activity
-BPRE,0001551047,Bluerock Private Real Estate Fund Common Shares of Beneficial Interest,9,0,False,False,False,False,False,False,4,2026-11-25,,,recent_other_activity
+BPRE,0001551047,Bluerock Private Real Estate Fund Common Shares of Beneficial Interest,10,0,False,False,False,False,False,False,NPORT-P,2026-11-30,,,recent_other_activity
 BRN,0000010048,Barnwell Industries Inc. Common Stock,7,1,False,False,True,False,False,False,PREM14A,2026-11-13,1311,Crude Petroleum & Natural Gas,recent_event_activity
 BTTC,0002034400,Black Titan Corporation Ordinary Shares,5,0,False,False,False,False,False,False,6-K,2026-11-17,7371,Services-Computer Programming Services,recent_other_activity
 CAPS,0000887151,Capstone Holding Corp. Common Stock,10,5,False,True,True,True,False,False,POS AM,2026-11-25,5030,Wholesale-Lumber & Other Construction Materials,financing_or_registration_activity
@@ -51,16 +51,16 @@ CHW,0001396277,Calamos Global Dynamic Income Fund Common Stock,0,0,False,False,F
 CIIT,0001557798,Tianci International Inc. Common Stock,3,2,True,False,True,False,False,False,8-K,2026-11-05,3576,Computer Communications Equipment,recent_event_activity
 CING,0001862150,Cingulate Inc. Common Stock,4,4,False,True,True,False,False,True,10-Q,2026-11-13,2834,Pharmaceutical Preparations,financing_or_registration_activity
 CISS,0001951067,C3is Inc. Common Stock,19,9,False,False,False,False,False,True,SCHEDULE 13G,2026-11-24,4412,Deep Sea Foreign Transportation of  Freight,financing_or_registration_activity
-CKX,0000352955,CKX Lands Inc. Common Stock,11,3,False,True,True,False,False,False,PRE 14A,2026-11-25,1311,Crude Petroleum & Natural Gas,recent_event_activity
+CKX,0000352955,CKX Lands Inc. Common Stock,12,3,False,True,True,False,False,False,DEFA14A,2026-11-30,1311,Crude Petroleum & Natural Gas,recent_event_activity
 CLDI,0001855485,Calidi Biotherapeutics Inc. Common Stock,2,2,False,True,True,False,False,False,10-Q,2026-11-13,2836,"Biological Products, (No Diagnostic Substances)",recent_event_activity
 CLM,0000814083,Cornerstone Strategic Investment Fund Inc. Common Shares,2,0,False,False,False,False,False,False,NPORT-P,2026-11-20,,,recent_other_activity
 CLRB,0001279704,Cellectar Biosciences Inc.  Common Stock,3,2,False,True,True,False,False,False,SCHEDULE 13G/A,2026-11-16,2834,Pharmaceutical Preparations,recent_event_activity
-CMND,0001892500,Clearmind Medicine Inc. Common Shares,6,0,False,False,False,False,False,False,6-K,2026-11-19,2834,Pharmaceutical Preparations,recent_other_activity
+CMND,0001892500,Clearmind Medicine Inc. Common Shares,7,0,False,False,False,False,False,False,6-K,2026-11-30,2834,Pharmaceutical Preparations,recent_other_activity
 CNSP,0001729427,CNS Pharmaceuticals Inc. Common Stock,1,1,False,True,False,False,False,False,10-Q,2026-11-16,2834,Pharmaceutical Preparations,recent_periodic_reporting
 CRF,0000033934,Cornerstone Total Return Fund Inc. (The) Common Stock,2,0,False,False,False,False,False,False,NPORT-P,2026-11-20,,,recent_other_activity
 CRMT,0000799850,America's Car-Mart Inc Common Stock,10,9,False,False,True,False,False,False,8-K/A,2026-11-25,5500,Retail-Auto Dealers & Gasoline Stations,recent_event_activity
-CSAI,0001709628,Cloudastructure Inc. Class A Common Stock,7,2,False,True,False,False,False,False,4,2026-11-20,7370,"Services-Computer Programming, Data Processing, Etc.",recent_periodic_reporting
-CSTE,0001504379,Caesarstone Ltd. Ordinary Shares,5,0,False,False,False,False,False,False,6-K,2026-11-27,3281,Cut Stone & Stone Products,recent_other_activity
+CSAI,0001709628,Cloudastructure Inc. Class A Common Stock,9,3,False,True,True,False,False,False,8-K,2026-11-30,7370,"Services-Computer Programming, Data Processing, Etc.",recent_event_activity
+CSTE,0001504379,Caesarstone Ltd. Ordinary Shares,7,0,False,False,False,False,False,False,4,2026-11-30,3281,Cut Stone & Stone Products,recent_other_activity
 CTNT,0001951667,Cheetah Net Supply Chain Service Inc Class A Common Stock,8,2,False,True,True,False,False,False,8-K,2026-11-13,5010,Wholesale-Motor Vehicles & Motor Vehicle Parts & Supplies,recent_event_activity
 CTXR,0001506251,Citius Pharmaceuticals Inc. Common Stock,3,3,False,False,True,False,False,False,8-K,2026-11-23,2834,Pharmaceutical Preparations,recent_event_activity
 CVKD,0001937993,Cadrenal Therapeutics Inc. Common Stock,2,1,False,True,False,False,False,False,SCHEDULE 13G,2026-11-17,2834,Pharmaceutical Preparations,recent_periodic_reporting
@@ -69,7 +69,7 @@ CXAI,0001820875,CXApp Inc. Class A Common Stock,3,2,False,True,True,False,False,
 DCOY,0001615219,Decoy Therapeutics Inc. Common Stock,4,2,False,True,False,False,True,False,EFFECT,2026-11-20,2834,Pharmaceutical Preparations,financing_or_registration_activity
 DCX,0001957413,Digital Currency X Technology Inc. Class A Ordinary Shares,3,0,False,False,False,False,False,False,6-K,2026-11-27,3711,Motor Vehicles & Passenger Car Bodies,recent_other_activity
 DERM,0001867066,Journey Medical Corporation Common Stock,2,2,False,True,True,False,False,False,10-Q,2026-11-12,2834,Pharmaceutical Preparations,recent_event_activity
-DFLI,0001847986,Dragonfly Energy Holdings Corp. Common Stock (NV),5,5,False,True,True,False,True,False,S-3,2026-11-20,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",financing_or_registration_activity
+DFLI,0001847986,Dragonfly Energy Holdings Corp. Common Stock (NV),7,5,False,True,True,False,True,False,ARS,2026-11-30,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",financing_or_registration_activity
 DLXY,0002025218,Delixy Holdings Limited Class A Ordinary Shares,0,0,False,False,False,False,False,False,6-K,2026-10-14,5172,Wholesale-Petroleum & Petroleum Products (No Bulk Stations),quiet
 DXST,0001958133,Decent Holding Inc Class A Ordinary Shares,7,2,False,False,False,False,False,False,F-1,2026-11-27,4950,Sanitary Services,recent_other_activity
 EAF,0000931148,GrafTech International Ltd. Common Stock,5,3,False,True,True,False,False,False,4,2026-11-23,3620,Electrical Industrial Apparatus,recent_event_activity
@@ -88,22 +88,22 @@ EVGN,0001574565,Evogene Ltd Ordinary Shares,9,0,False,False,False,False,False,Fa
 EVV,0001222922,Eaton Vance Limited Duration Income Fund Common Shares of Beneficial Interest,4,0,False,False,False,False,False,False,N-CSRS,2026-11-27,,,recent_other_activity
 EZGO,0001806904,EZGO Technologies Ltd. Ordinary Shares,1,0,False,False,False,False,False,False,6-K,2026-11-05,3751,"Motorcycles, Bicycles & Parts",recent_other_activity
 FABC,0001086745,Fabric.AI Inc. Common Stock,3,1,False,True,False,False,False,False,SCHEDULE 13G/A,2026-11-16,4899,"Communications Services, NEC",recent_periodic_reporting
-FBGL,0001938534,FBS Global Limited Ordinary Shares,1,0,False,False,False,False,False,False,6-K,2026-11-10,1520,General Bldg Contractors - Residential Bldgs,recent_other_activity
-FBLG,0001958777,FibroBiologics Inc. Common Stock,4,1,False,True,False,False,False,False,10-Q,2026-11-16,2834,Pharmaceutical Preparations,recent_periodic_reporting
+FBGL,0001938534,FBS Global Limited Ordinary Shares,2,0,False,False,False,False,False,False,6-K,2026-11-30,1520,General Bldg Contractors - Residential Bldgs,recent_other_activity
+FBLG,0001958777,FibroBiologics Inc. Common Stock,5,2,False,True,True,False,False,False,8-K,2026-11-30,2834,Pharmaceutical Preparations,recent_event_activity
 FCHL,0002023796,Fitness Champs Holdings Limited Common Stock,11,2,False,False,False,False,False,True,6-K,2026-11-25,7990,Services-Miscellaneous Amusement & Recreation,financing_or_registration_activity
 FCRS,0002074697,FutureCrest Acquisition Corp. Class A Ordinary Shares,2,1,False,True,False,False,False,False,SCHEDULE 13G/A,2026-11-16,6770,Blank Checks,recent_periodic_reporting
 FGI,0001864943,FGI Industries Ltd. Ordinary Shares,3,3,False,True,True,False,False,False,10-Q,2026-11-13,3430,"Heating Equip, Except Elec & Warm Air; & Plumbing Fixtures",recent_event_activity
 FGII,0002090452,FG Imperii Acquisition Corp. Class A Ordinary Shares,24,3,False,True,True,False,False,False,425,2026-11-23,6200,"Security & Commodity Brokers, Dealers, Exchanges & Services",recent_event_activity
-FNUC,0001769697,Frontier Nuclear and Minerals Inc. Common Shares,4,0,False,False,False,False,False,False,6-K,2026-11-27,1090,Miscellaneous Metal Ores,recent_other_activity
+FNUC,0001769697,Frontier Nuclear and Minerals Inc. Common Shares,5,0,False,False,False,False,False,False,6-K,2026-11-30,1090,Miscellaneous Metal Ores,recent_other_activity
 FVN,0002010653,Future Vision II Acquisition Corporation Ordinary shares,3,3,False,True,True,False,False,False,8-K,2026-11-16,7373,Services-Computer Integrated Systems Design,recent_event_activity
 GBR,0000105744,New Concept Energy Inc Common Stock,2,1,False,True,False,False,False,False,10-Q,2026-11-17,1311,Crude Petroleum & Natural Gas,recent_periodic_reporting
 GHXI,0002086438,Gores Holdings XI Inc. Class A Ordinary Shares,1,1,False,True,False,False,False,False,10-Q,2026-11-12,6770,Blank Checks,recent_periodic_reporting
 GHXIW,0002086438,Gores Holdings XI Inc. Warrant,1,1,False,True,False,False,False,False,10-Q,2026-11-12,6770,Blank Checks,recent_periodic_reporting
 GMEX,0001928581,GMEX ROBOTICS CORPORATION Class A Ordinary Shares,4,0,False,False,False,False,False,False,6-K,2026-11-23,3949,"Sporting & Athletic Goods, NEC",recent_other_activity
-GNPX,0001595248,Genprex Inc. Common Stock,5,5,False,True,True,False,False,False,10-Q,2026-11-13,2834,Pharmaceutical Preparations,recent_event_activity
+GNPX,0001595248,Genprex Inc. Common Stock,6,6,False,True,True,False,False,False,8-K,2026-11-30,2834,Pharmaceutical Preparations,recent_event_activity
 GOF,0001380936,Guggenheim Strategic Opportunities Fund Common Shares of Beneficial Interest,1,0,False,False,False,False,False,False,NPORT-P,2026-10-30,,,recent_other_activity
-GOSS,0001728117,Gossamer Bio Inc.,9,4,False,True,True,False,True,False,EFFECT,2026-11-24,2834,Pharmaceutical Preparations,financing_or_registration_activity
-GOVX,0000832489,GeoVax Labs Inc. Common Stock,12,8,False,True,True,True,False,False,8-K,2026-11-19,2834,Pharmaceutical Preparations,financing_or_registration_activity
+GOSS,0001728117,Gossamer Bio Inc.,10,5,False,True,True,False,True,False,8-K,2026-11-30,2834,Pharmaceutical Preparations,financing_or_registration_activity
+GOVX,0000832489,GeoVax Labs Inc. Common Stock,14,10,False,True,True,True,False,False,S-1/A,2026-11-30,2834,Pharmaceutical Preparations,financing_or_registration_activity
 GPATW,0001834526,GP-Act III Acquisition Corp. Warrants,12,4,False,True,True,False,False,False,10-Q,2026-11-16,6770,Blank Checks,recent_event_activity
 GRCE,0001444192,Grace Therapeutics Inc. Common Stock,9,2,False,True,True,False,False,False,4,2026-11-23,2834,Pharmaceutical Preparations,recent_event_activity
 GRWG,0001604868,GrowGeneration Corp. Common Stock,5,2,False,True,True,False,False,False,4,2026-11-25,5200,"Retail-Building Materials, Hardware, Garden Supply",recent_event_activity
@@ -126,7 +126,7 @@ IPW,0001830072,iPower Inc. Common Stock,8,5,False,True,True,False,False,True,10-
 IRIX,0001006045,IRIDEX Corporation Common Stock,2,2,False,True,True,False,False,False,10-Q,2026-11-17,3845,Electromedical & Electrotherapeutic Apparatus,recent_event_activity
 ISPC,0001558569,iSpecimen Inc. Common Stock,10,6,False,True,True,False,False,False,PRER14A,2026-11-27,8731,Services-Commercial Physical & Biological Research,recent_event_activity
 JACS,0002039058,Jackson Acquisition Company II Class A Ordinary Shares,4,2,False,True,True,False,False,False,8-K,2026-11-25,6770,Blank Checks,recent_event_activity
-JCTC,0000885307,Jewett-Cameron Trading Company Common Shares,10,2,True,False,True,False,False,False,4,2026-11-24,5211,Retail-Lumber & Other Building Materials Dealers,recent_event_activity
+JCTC,0000885307,Jewett-Cameron Trading Company Common Shares,12,2,True,False,True,False,False,False,SCHEDULE 13D/A,2026-11-30,5211,Retail-Lumber & Other Building Materials Dealers,recent_event_activity
 JOB,0000040570,GEE Group Inc.,0,0,False,False,False,False,False,False,8-K,2026-10-09,7361,Services-Employment Agencies,quiet
 JPC,0001216583,Nuveen Preferred & Income Opportunities Fund,0,0,False,False,False,False,False,False,N-CEN,2026-10-14,,,quiet
 JTAI,0001861622,Jet.AI Inc. Common Stock,3,1,False,True,False,False,False,False,PRE 14A,2026-11-19,4522,"Air Transportation, Nonscheduled",recent_periodic_reporting
@@ -138,13 +138,13 @@ KGEI,0001477081,Kolibri Global Energy Inc. Common stock,2,0,False,False,False,Fa
 KITT,0001849820,Nauticus Robotics Inc. Common stock,3,3,False,True,True,True,False,False,8-K,2026-11-25,3569,"General Industrial Machinery & Equipment, NEC",financing_or_registration_activity
 KUST,0001342958,Kustom Entertainment Inc. Common Stock,4,4,False,True,True,False,False,False,8-K,2026-11-10,7990,Services-Miscellaneous Amusement & Recreation,recent_event_activity
 LABT,0002079272,Lakewood-Amedex Biotherapeutics Inc. Common Stock,3,3,False,True,True,False,False,False,10-Q,2026-11-16,2834,Pharmaceutical Preparations,recent_event_activity
-LCTX,0000876343,Lineage Cell Therapeutics Inc.,8,2,False,True,True,False,False,False,D,2026-11-27,2836,"Biological Products, (No Diagnostic Substances)",recent_event_activity
+LCTX,0000876343,Lineage Cell Therapeutics Inc.,9,2,False,True,True,False,False,False,4,2026-11-30,2836,"Biological Products, (No Diagnostic Substances)",recent_event_activity
 LHAI,0002017758,Linkhome Holdings Inc. Common stock,7,2,False,True,True,False,False,False,3,2026-11-27,6531,Real Estate Agents & Managers (For Others),recent_event_activity
 LNKS,0001972074,Linkers Industries Limited Class A Ordinary Shares,0,0,False,False,False,False,False,False,20-F,2026-10-08,3670,Electronic Components & Accessories,quiet
 LSF,0001650696,Laird Superfood Inc. Common Stock,2,2,False,True,True,False,False,False,10-Q,2026-11-13,2000,Food and Kindred Products,recent_event_activity
 MASK,0001993097,3 E Network Technology Group Ltd Class A Ordinary Shares,10,0,False,False,False,False,False,False,POS AM,2026-11-27,7371,Services-Computer Programming Services,recent_other_activity
 MBAI,0001610590,MBody AI Ltd. Ordinary Share,1,0,False,False,False,False,False,False,6-K,2026-11-18,7373,Services-Computer Integrated Systems Design,recent_other_activity
-MDCX,0001997296,Medicus Pharma Ltd. Common Stock  ,25,10,False,True,True,False,False,True,424B3,2026-11-19,2834,Pharmaceutical Preparations,financing_or_registration_activity
+MDCX,0001997296,Medicus Pharma Ltd. Common Stock  ,27,12,False,True,True,False,False,True,424B3,2026-11-30,2834,Pharmaceutical Preparations,financing_or_registration_activity
 MGN,0001995075,Megan Holdings Limited Class A Ordinary Shares,6,2,False,False,False,False,False,True,6-K,2026-11-20,0200,Agricultural Prod-Livestock & Animal Specialties,financing_or_registration_activity
 MI,0001958713,NFT Limited Class A Ordinary Share,4,0,False,False,False,False,False,False,6-K,2026-11-20,6199,Finance Services,recent_other_activity
 MMU,0000886043,Western Asset Managed Municipals Fund Inc. Common Stock,3,1,False,False,True,False,False,False,8-K,2026-11-20,,,recent_event_activity
@@ -176,17 +176,17 @@ ONCO,0001782107,Onconetix Inc. Common Stock,12,6,False,True,True,False,False,Fal
 ORKT,0001979407,Orangekloud Technology Inc. Class A Ordinary Shares,1,0,False,False,False,False,False,False,6-K,2026-10-22,7372,Services-Prepackaged Software,recent_other_activity
 OTLK,0001649989,Outlook Therapeutics Inc. Common Stock,1,0,False,False,False,False,False,False,SCHEDULE 13G/A,2026-11-16,2836,"Biological Products, (No Diagnostic Substances)",recent_other_activity
 PAVS,0001751876,Paranovus Entertainment Technology Ltd. Class A Ordinary Shares,0,0,False,False,False,False,False,False,20-F,2026-08-14,7374,Services-Computer Processing & Data Preparation,quiet
-PAXS,0001886878,PIMCO Access Income Fund Common Shares of Beneficial Interest,2,0,False,False,False,False,False,False,NPORT-P/A,2026-11-12,,,recent_other_activity
-PBM,0001985062,Psyence Biomedical Ltd. Common Shares,2,0,False,False,False,False,False,False,6-K,2026-11-19,2834,Pharmaceutical Preparations,recent_other_activity
-PDYN,0001826681,Palladyne AI Corp. Common Stock,12,3,False,True,True,False,False,False,4,2026-11-25,7372,Services-Prepackaged Software,recent_event_activity
+PAXS,0001886878,PIMCO Access Income Fund Common Shares of Beneficial Interest,3,0,False,False,False,False,False,False,NPORT-P,2026-11-30,,,recent_other_activity
+PBM,0001985062,Psyence Biomedical Ltd. Common Shares,6,3,False,False,False,False,False,True,424B3,2026-11-30,2834,Pharmaceutical Preparations,financing_or_registration_activity
+PDYN,0001826681,Palladyne AI Corp. Common Stock,13,3,False,True,True,False,False,False,4,2026-11-30,7372,Services-Prepackaged Software,recent_event_activity
 PED,0001141197,Pedevco Corp. Common Stock,20,2,False,True,True,False,False,False,4,2026-11-24,1311,Crude Petroleum & Natural Gas,recent_event_activity
 PGACR,0002030829,Pantages Capital Acquisition Corporation Right,4,2,False,True,True,False,False,False,PRE 14A,2026-11-25,6770,Blank Checks,recent_event_activity
-PHK,0001219360,Pimco High Income Fund,2,0,False,False,False,False,False,False,NPORT-P/A,2026-11-12,,,recent_other_activity
-PLRZ,0001893645,Polyrizon Ltd. Ordinary Shares,6,0,False,False,False,False,False,False,6-K,2026-11-24,3841,Surgical & Medical Instruments & Apparatus,recent_other_activity
+PHK,0001219360,Pimco High Income Fund,3,0,False,False,False,False,False,False,NPORT-P,2026-11-30,,,recent_other_activity
+PLRZ,0001893645,Polyrizon Ltd. Ordinary Shares,8,0,False,False,False,False,False,False,4,2026-11-30,3841,Surgical & Medical Instruments & Apparatus,recent_other_activity
 POCI,0000867840,Precision Optics Corporation Inc. Common stock,10,3,False,True,True,False,False,False,4,2026-11-20,3845,Electromedical & Electrotherapeutic Apparatus,recent_event_activity
 PRSO,0000890394,Peraso Inc. Common Stock,9,6,False,True,True,False,True,False,S-3,2026-11-25,3674,Semiconductors & Related Devices,financing_or_registration_activity
 PTN,0000911216,Palatin Technologies Inc. Common Stock,5,3,False,True,True,False,True,False,EFFECT,2026-11-25,2834,Pharmaceutical Preparations,financing_or_registration_activity
-PTY,0001190935,Pimco Corporate & Income Opportunity Fund,2,0,False,False,False,False,False,False,NPORT-P/A,2026-11-12,,,recent_other_activity
+PTY,0001190935,Pimco Corporate & Income Opportunity Fund,3,0,False,False,False,False,False,False,NPORT-P,2026-11-30,,,recent_other_activity
 QH,0001781193,Quhuo Limited Class A Ordinary Shares,2,0,False,False,False,False,False,False,6-K,2026-10-28,7389,"Services-Business Services, NEC",recent_other_activity
 QNTM,0001771885,Quantum Biopharma Ltd. Class B Subordinate Voting Shares,4,0,False,False,False,False,False,False,6-K,2026-11-13,2834,Pharmaceutical Preparations,recent_other_activity
 QSI,0001816431,Quantum-Si Incorporated Class A Common Stock,3,3,False,True,True,False,False,False,8-K,2026-11-18,3829,"Measuring & Controlling Devices, NEC",recent_event_activity
@@ -196,7 +196,7 @@ RA,0001655099,Brookfield Real Assets Income Fund Inc. Common Stock,1,0,False,Fal
 RAIL,0001320854,FreightCar America Inc. Common Stock,5,3,False,True,True,False,False,False,4,2026-11-18,3743,Railroad Equipment,recent_event_activity
 RAIN,0002028293,Rain Enhancement Technologies Holdco Inc. Class A Common Stock,8,4,False,True,True,False,False,False,SCHEDULE 13D/A,2026-11-16,3590,Misc Industrial & Commercial Machinery & Equipment,recent_event_activity
 RAVE,0000718332,Rave Restaurant Group Inc.,5,2,False,True,True,False,False,False,8-K,2026-11-09,5140,Wholesale-Groceries & Related Products,recent_event_activity
-RBNE,0002039060,Robin Energy Ltd. Common Stock,11,0,False,False,False,False,False,False,6-K,2026-11-24,4412,Deep Sea Foreign Transportation of  Freight,recent_other_activity
+RBNE,0002039060,Robin Energy Ltd. Common Stock,12,0,False,False,False,False,False,False,6-K,2026-11-30,4412,Deep Sea Foreign Transportation of  Freight,recent_other_activity
 RDAC,0002018145,Rising Dragon Acquisition Corp. Ordinary Shares,7,3,False,True,True,False,False,False,SCHEDULE 13G/A,2026-11-17,6770,Blank Checks,recent_event_activity
 RDGT,0001856084,Ridgetech Inc. Ordinary Shares,1,0,False,False,False,False,False,False,6-K,2026-11-06,5912,Retail-Drug Stores and Proprietary Stores,recent_other_activity
 RETO,0001687277,ReTo Eco-Solutions Inc. Class A Shares,3,1,False,False,False,False,False,True,6-K,2026-11-18,3290,"Abrasive, Asbestos & Misc Nonmetallic Mineral Prods",financing_or_registration_activity
@@ -216,7 +216,7 @@ SNAL,0001886894,Snail Inc. Class A Common Stock,5,2,False,True,True,False,False,
 SNGX,0000812796,Soligenix Inc. Common Stock,6,5,False,True,False,False,False,True,424B3,2026-11-06,2834,Pharmaceutical Preparations,financing_or_registration_activity
 SNOA,0001367083,Sonoma Pharmaceuticals Inc. Common Stock,2,2,False,True,False,False,True,False,S-3,2026-11-13,3841,Surgical & Medical Instruments & Apparatus,financing_or_registration_activity
 SOAR,0001853070,SOAR AI Inc. Class A Common Stock,9,5,False,True,True,False,True,False,S-3,2026-11-25,4522,"Air Transportation, Nonscheduled",financing_or_registration_activity
-SRTM,0001879403,Stratum Holdings Corp. Common Stock,11,6,False,False,True,True,False,True,8-K,2026-11-24,6531,Real Estate Agents & Managers (For Others),financing_or_registration_activity
+SRTM,0001879403,Stratum Holdings Corp. Common Stock,12,7,False,False,True,True,False,True,8-K,2026-11-30,6531,Real Estate Agents & Managers (For Others),financing_or_registration_activity
 STAK,0002002453,STAK Inc. Class A Ordinary Shares,5,0,False,False,False,False,False,False,3,2026-11-06,3533,Oil & Gas Field Machinery & Equipment,recent_other_activity
 STEX,0001530766,Streamex Corp. Common Stock,5,2,False,True,True,False,False,False,DEF 14A,2026-11-23,6200,"Security & Commodity Brokers, Dealers, Exchanges & Services",recent_event_activity
 SUNE,0000022701,SUNation Energy Inc. Common Stock,8,3,False,True,True,False,False,False,10-Q,2026-11-23,3674,Semiconductors & Related Devices,recent_event_activity
@@ -226,10 +226,10 @@ THEOR,0002080216,BOA Acquisition Corp. II Rights,7,1,False,True,False,False,Fals
 TMDE,0002009714,TMD Energy Limited Class A Ordinary Shares,4,0,False,False,False,False,False,False,20-F,2026-10-29,5172,Wholesale-Petroleum & Petroleum Products (No Bulk Stations),recent_other_activity
 TOVX,0000894158,Theriva Biologics Inc. Common Stock,7,6,False,True,True,False,False,False,8-K,2026-11-23,2834,Pharmaceutical Preparations,recent_event_activity
 TPET,0001898766,Trio Petroleum Corp. Common Stock,1,0,False,False,False,False,False,False,SCHEDULE 13G,2026-11-18,1311,Crude Petroleum & Natural Gas,recent_other_activity
-TRUG,0001857086,TruGolf Holdings Inc. Class A Common Stock,11,6,False,True,True,True,False,False,3,2026-11-24,3949,"Sporting & Athletic Goods, NEC",financing_or_registration_activity
+TRUG,0001857086,TruGolf Holdings Inc. Class A Common Stock,12,6,False,True,True,True,False,False,DEF 14A,2026-11-30,3949,"Sporting & Athletic Goods, NEC",financing_or_registration_activity
 TVA,0002033991,Texas Ventures Acquisition III Corp Class A Ordinary Share,14,6,False,True,True,False,False,False,S-4/A,2026-11-27,6770,Blank Checks,recent_event_activity
 TVACW,0002033991,Texas Ventures Acquisition III Corp Warrants,14,6,False,True,True,False,False,False,S-4/A,2026-11-27,6770,Blank Checks,recent_event_activity
-TVGN,0001860871,Tevogen Inc. Common Stock,7,5,False,True,True,False,True,True,424B3,2026-11-27,2836,"Biological Products, (No Diagnostic Substances)",financing_or_registration_activity
+TVGN,0001860871,Tevogen Inc. Common Stock,8,5,False,True,True,False,True,True,EFFECT,2026-11-27,2836,"Biological Products, (No Diagnostic Substances)",financing_or_registration_activity
 TWAV,0000746210,TaoWeave Inc. Common Stock,4,1,False,True,False,False,False,False,10-Q,2026-11-13,7370,"Services-Computer Programming, Data Processing, Etc.",recent_periodic_reporting
 USA,0000799195,Liberty All-Star Equity Fund Common Stock,2,0,False,False,False,False,False,False,NPORT-P,2026-11-25,,,recent_other_activity
 VBIO,0001787740,Valion Bio Inc. Common Stock,16,11,False,True,True,False,False,True,8-K,2026-11-25,2834,Pharmaceutical Preparations,financing_or_registration_activity
@@ -239,11 +239,11 @@ VNRX,0000093314,VolitionRX Limited Common Stock,8,4,False,True,True,False,False,
 VRAX,0001885827,Virax Biolabs Group Limited Ordinary Shares,5,0,False,False,False,False,False,False,6-K,2026-11-24,2835,In Vitro & In Vivo Diagnostic Substances,recent_other_activity
 WFCF,0001360565,Where Food Comes From Inc. Common Stock,2,2,False,True,True,False,False,False,8-K,2026-11-13,7372,Services-Prepackaged Software,recent_event_activity
 WIMI,0001770088,WiMi Hologram Cloud Inc. Class B Ordinary Shares,1,0,False,False,False,False,False,False,6-K,2026-11-02,7372,Services-Prepackaged Software,recent_other_activity
-WLDS,0001887673,Wearable Devices Ltd. Ordinary Share,9,0,False,False,False,False,False,False,6-K,2026-11-25,3576,Computer Communications Equipment,recent_other_activity
+WLDS,0001887673,Wearable Devices Ltd. Ordinary Share,10,0,False,False,False,False,False,False,6-K,2026-11-30,3576,Computer Communications Equipment,recent_other_activity
 WOK,0001929783,WORK Medical Technology Group LTD Class A Ordinary Shares,2,0,False,False,False,False,False,False,6-K,2026-11-23,3841,Surgical & Medical Instruments & Apparatus,recent_other_activity
 XAIR,0001641631,Beyond Air Inc. Common Stock,9,2,False,True,True,False,False,False,SCHEDULE 13G/A,2026-11-16,3841,Surgical & Medical Instruments & Apparatus,recent_event_activity
 XLABW,0002109869,Exascale Labs Holdings Inc. Warrant,8,6,False,True,True,True,False,True,424B3,2026-11-16,7372,Services-Prepackaged Software,financing_or_registration_activity
 XRPN,0002092592,Evernorth Holdings Inc. Class A Ordinary Shares,22,15,False,True,True,True,False,True,424B3,2026-11-17,6221,Commodity Contracts Brokers & Dealers,financing_or_registration_activity
 XXII,0001347858,22nd Century Group Inc. Common Stock,10,8,False,True,True,False,False,True,SCHEDULE 13G/A,2026-11-16,2111,Cigarettes,financing_or_registration_activity
-YYAI,0001674440,AiRWA Inc. Common Stock,2,1,False,False,True,False,False,False,PRE 14A,2026-11-20,7370,"Services-Computer Programming, Data Processing, Etc.",recent_event_activity
+YYAI,0001674440,AiRWA Inc. Common Stock,3,1,False,False,True,False,False,False,DEF 14A,2026-11-30,7370,"Services-Computer Programming, Data Processing, Etc.",recent_event_activity
 ZCMD,0001785566,Zhongchao Inc. Class A Ordinary Shares,1,0,False,False,False,False,False,False,6-K,2026-10-30,8200,Services-Educational Services,recent_other_activity
