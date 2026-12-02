@@ -79,13 +79,13 @@ ELPW,0002015691,Elong Power Holding Limited Class A Ordinary Shares,12,4,False,F
 ELTK,0001024672,Eltek Ltd.,10,0,False,False,False,False,False,False,4,2026-12-02,3672,Printed Circuit Boards,recent_other_activity
 ENSC,0001716947,Ensysce Biosciences Inc. Common Stock,7,4,False,True,True,False,True,False,DEFA14A,2026-11-18,2834,Pharmaceutical Preparations,financing_or_registration_activity
 ENVB,0000890821,Enveric Biosciences Inc. Common Stock,4,3,False,True,True,False,False,False,8-K,2026-12-01,2834,Pharmaceutical Preparations,recent_event_activity
-EONR,0001842556,EON Resources Inc. Class A Common Stock,11,6,False,True,True,False,False,False,4,2026-12-01,1311,Crude Petroleum & Natural Gas,recent_event_activity
+EONR,0001842556,EON Resources Inc. Class A Common Stock,14,6,False,True,True,False,False,False,4,2026-12-02,1311,Crude Petroleum & Natural Gas,recent_event_activity
 EPM,0001006655,Evolution Petroleum Corporation Inc. Common Stock,5,2,False,True,True,False,False,False,10-Q,2026-11-10,1311,Crude Petroleum & Natural Gas,recent_event_activity
 ERNA,0000748592,Ernexa Therapeutics Inc. Common Stock,4,2,False,True,True,False,False,False,8-K,2026-11-19,2834,Pharmaceutical Preparations,recent_event_activity
 ETRA,0002088082,Electra Therapeutics Inc. Common stock,8,2,False,True,True,False,False,False,SCHEDULE 13G,2026-11-16,2836,"Biological Products, (No Diagnostic Substances)",recent_event_activity
 EVGN,0001574565,Evogene Ltd Ordinary Shares,9,0,False,False,False,False,False,False,3,2026-11-25,2870,Agricultural Chemicals,recent_other_activity
 EVV,0001222922,Eaton Vance Limited Duration Income Fund Common Shares of Beneficial Interest,4,0,False,False,False,False,False,False,N-CSRS,2026-11-27,,,recent_other_activity
-EZGO,0001806904,EZGO Technologies Ltd. Ordinary Shares,1,0,False,False,False,False,False,False,6-K,2026-11-05,3751,"Motorcycles, Bicycles & Parts",recent_other_activity
+EZGO,0001806904,EZGO Technologies Ltd. Ordinary Shares,2,0,False,False,False,False,False,False,6-K,2026-12-02,3751,"Motorcycles, Bicycles & Parts",recent_other_activity
 FABC,0001086745,Fabric.AI Inc. Common Stock,3,1,False,True,False,False,False,False,SCHEDULE 13G/A,2026-11-16,4899,"Communications Services, NEC",recent_periodic_reporting
 FBGL,0001938534,FBS Global Limited Ordinary Shares,2,0,False,False,False,False,False,False,6-K,2026-11-30,1520,General Bldg Contractors - Residential Bldgs,recent_other_activity
 FBLG,0001958777,FibroBiologics Inc. Common Stock,5,2,False,True,True,False,False,False,8-K,2026-11-30,2834,Pharmaceutical Preparations,recent_event_activity
@@ -115,7 +115,7 @@ HUBC,0001905660,Hub Cyber Security Ltd.,7,0,False,False,False,False,False,False,
 HUMA,0001818382,Humacyte Inc.,2,2,False,True,True,False,False,False,10-Q,2026-11-10,2836,"Biological Products, (No Diagnostic Substances)",recent_event_activity
 HYAC,0002111838,Haymaker Acquisition Corp V Class A Ordinary Shares,8,2,False,True,True,False,False,False,SCHEDULE 13G,2026-11-16,6770,Blank Checks,recent_event_activity
 HYT,0001222401,Blackrock Corporate High Yield Fund Inc. Common Stock,1,0,False,False,False,False,False,False,NPORT-P,2026-11-25,,,recent_other_activity
-IDAI,0001718939,T Stamp Inc. Class A Common Stock,10,4,False,True,True,False,False,True,4,2026-12-01,7372,Services-Prepackaged Software,financing_or_registration_activity
+IDAI,0001718939,T Stamp Inc. Class A Common Stock,11,4,False,True,True,False,False,True,4,2026-12-02,7372,Services-Prepackaged Software,financing_or_registration_activity
 IGR,0001268884,CBRE Global Real Estate Income Fund Common Shares of Beneficial Interest,2,0,False,False,False,False,False,False,NPORT-P,2026-11-23,,,recent_other_activity
 IMDX,0001642380,Insight Molecular Diagnostics Inc. Common Stock,11,6,False,True,True,False,False,True,4,2026-11-25,2835,In Vitro & In Vivo Diagnostic Substances,financing_or_registration_activity
 INDO,0001757840,Indonesia Energy Corporation Limited Ordinary Shares,1,0,False,False,False,False,False,False,6-K,2026-10-27,1311,Crude Petroleum & Natural Gas,recent_other_activity
