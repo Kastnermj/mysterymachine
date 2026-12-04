@@ -1,14 +1,14 @@
 timestamp_utc,stage,provider,status,rows,fallback_used,detail
-2026-12-04T11:26:49+00:00,startup,pipeline,started,,False,Full refresh started.
-2026-12-04T11:26:56+00:00,universe,seed_nasdaq_sec_quote_sources,ok,4077,True,Universe rows=4077; missing price rows=60.
-2026-12-04T11:26:56+00:00,universe,multi_source_universe,ok,4077,False,
-2026-12-04T11:26:57+00:00,research_batch,prescreen,ok,250,False,
-2026-12-04T11:28:01+00:00,prices,history_provider_mix,ok,250,False,"no_history=2, yahoo_chart=248"
-2026-12-04T11:28:01+00:00,prices,history_providers,ok,235,False,235/250 tickers with usable history.
-2026-12-04T11:28:22+00:00,sec,sec_submissions,ok,248,False,19011 filing metadata rows; 248 ticker flags.
-2026-12-04T11:28:22+00:00,sec,sec_submissions,ok,248,False,
-2026-12-04T11:31:39+00:00,event_shocks,sec_8k_text_with_metadata_fallback,ok,248,True,"8k_text=165, metadata_none=22, metadata_only=61"
-2026-12-04T11:31:39+00:00,event_shocks,sec_8k_text_or_metadata,ok,248,False,
-2026-12-04T11:32:30+00:00,fundamentals,sec_companyfacts,ok,248,True,"companyfacts_ok=211, companyfacts_sparse=34, companyfacts_unavailable=3"
-2026-12-04T11:32:30+00:00,fundamentals,sec_companyfacts,ok,248,False,
-2026-12-04T11:32:31+00:00,scoring,local_model,ok,250,False,
+2026-12-04T21:38:55+00:00,startup,pipeline,started,,False,Full refresh started.
+2026-12-04T21:39:02+00:00,universe,seed_nasdaq_sec_quote_sources,ok,4069,True,Universe rows=4069; missing price rows=60.
+2026-12-04T21:39:02+00:00,universe,multi_source_universe,ok,4069,False,
+2026-12-04T21:39:02+00:00,research_batch,prescreen,ok,250,False,
+2026-12-04T21:39:45+00:00,prices,history_provider_mix,ok,250,False,"no_history=2, yahoo_chart=248"
+2026-12-04T21:39:45+00:00,prices,history_providers,ok,236,False,236/250 tickers with usable history.
+2026-12-04T21:40:46+00:00,sec,sec_submissions,ok,248,False,19015 filing metadata rows; 248 ticker flags.
+2026-12-04T21:40:46+00:00,sec,sec_submissions,ok,248,False,
+2026-12-04T21:44:24+00:00,event_shocks,sec_8k_text_with_metadata_fallback,ok,248,True,"8k_text=166, metadata_none=22, metadata_only=60"
+2026-12-04T21:44:24+00:00,event_shocks,sec_8k_text_or_metadata,ok,248,False,
+2026-12-04T21:46:13+00:00,fundamentals,sec_companyfacts,ok,248,True,"companyfacts_ok=211, companyfacts_sparse=34, companyfacts_unavailable=3"
+2026-12-04T21:46:13+00:00,fundamentals,sec_companyfacts,ok,248,False,
+2026-12-04T21:46:13+00:00,scoring,local_model,ok,250,False,
