@@ -1,26 +1,26 @@
-2026-12-09 00:18:55,800 | INFO | contrarian_flow_engine | Starting Contrarian Flow Engine pipeline
+2026-12-09 02:16:35,408 | INFO | contrarian_flow_engine | Starting Contrarian Flow Engine pipeline
 [  5%] Starting research engine
 [ 10%] Building broad 10-bagger candidate universe
-2026-12-09 00:18:55,801 | INFO | contrarian_flow_engine | Building starting universe
-2026-12-09 00:18:55,805 | INFO | contrarian_flow_engine | Loaded seed universe from /home/runner/work/mysterymachine/mysterymachine/data/raw/seed_universe.csv
-2026-12-09 00:18:55,806 | INFO | contrarian_flow_engine | Loaded ticker metadata from /home/runner/work/mysterymachine/mysterymachine/data/raw/ticker_metadata.csv
-2026-12-09 00:18:55,806 | INFO | contrarian_flow_engine | Loaded 65 configured tickers
-2026-12-09 00:18:55,812 | INFO | contrarian_flow_engine | Combined starting universe has 66 unique tickers
-2026-12-09 00:19:04,923 | INFO | contrarian_flow_engine | Universe after broad public screener merge has 7345 unique tickers
-2026-12-09 00:19:04,930 | INFO | contrarian_flow_engine | Applied hard price/market-cap/exchange filters: 7345 -> 4093 rows
-2026-12-09 00:19:05,109 | WARNING | contrarian_flow_engine | Yahoo quote enrichment failed without blocking universe build: [Errno 36] File name too long: '/home/runner/work/mysterymachine/mysterymachine/data/cache/yahoo_quote_ABEV_ADTX_AGRI_AMTX_AQMS_AREB_ASRT_ATOS_AULT_BBAI_BNGO_BTBT_CENN_CGTX_CLIR_CLNE_CRKN_CTMX_EOSE_FCEL_FFIE_FUBO_GERN_GOSS_GRAB_HITI_HIVE_HUMA_IDEX_INDI_INVZ_KULR_LAZR_LIDR_LUMN_MESA_MVIS_NKLA_NNDM_OPEN_OPTT_ORGN_PLUG_POWW_PSNY_REKR_RGTI_RKLB_SENS_SOUN_SPCE_TELL_TLRY_TOMZ_TRVG_VUZI_WATT_WULF_XELA_ZOM.json'
-2026-12-09 00:19:05,110 | INFO | contrarian_flow_engine | Stooq universe fallback disabled; leaving 60 missing-price rows for data-quality filters
-2026-12-09 00:19:05,113 | INFO | contrarian_flow_engine | Applied hard price/market-cap/exchange filters: 4093 -> 4093 rows
-2026-12-09 00:19:05,202 | INFO | contrarian_flow_engine | Universe saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/universe.csv with 4093 rows
-2026-12-09 00:19:05,203 | INFO | contrarian_flow_engine | Universe stage complete with 4093 candidates
-[ 30%] Universe built: 4093 candidates
+2026-12-09 02:16:35,408 | INFO | contrarian_flow_engine | Building starting universe
+2026-12-09 02:16:35,412 | INFO | contrarian_flow_engine | Loaded seed universe from /home/runner/work/mysterymachine/mysterymachine/data/raw/seed_universe.csv
+2026-12-09 02:16:35,413 | INFO | contrarian_flow_engine | Loaded ticker metadata from /home/runner/work/mysterymachine/mysterymachine/data/raw/ticker_metadata.csv
+2026-12-09 02:16:35,414 | INFO | contrarian_flow_engine | Loaded 65 configured tickers
+2026-12-09 02:16:35,421 | INFO | contrarian_flow_engine | Combined starting universe has 66 unique tickers
+2026-12-09 02:16:41,153 | INFO | contrarian_flow_engine | Universe after broad public screener merge has 7350 unique tickers
+2026-12-09 02:16:41,161 | INFO | contrarian_flow_engine | Applied hard price/market-cap/exchange filters: 7350 -> 4107 rows
+2026-12-09 02:16:41,341 | WARNING | contrarian_flow_engine | Yahoo quote enrichment failed without blocking universe build: [Errno 36] File name too long: '/home/runner/work/mysterymachine/mysterymachine/data/cache/yahoo_quote_ABEV_ADTX_AGRI_AMTX_AQMS_AREB_ASRT_ATOS_AULT_BBAI_BNGO_BTBT_CENN_CGTX_CLIR_CLNE_CRKN_CTMX_EOSE_FCEL_FFIE_FUBO_GERN_GOSS_GRAB_HITI_HIVE_HUMA_IDEX_INDI_INVZ_KULR_LAZR_LIDR_LUMN_MESA_MVIS_NKLA_NNDM_OPEN_OPTT_ORGN_PLUG_POWW_PSNY_REKR_RGTI_RKLB_SENS_SOUN_SPCE_TELL_TLRY_TOMZ_TRVG_VUZI_WATT_WULF_XELA_ZOM.json'
+2026-12-09 02:16:41,342 | INFO | contrarian_flow_engine | Stooq universe fallback disabled; leaving 60 missing-price rows for data-quality filters
+2026-12-09 02:16:41,345 | INFO | contrarian_flow_engine | Applied hard price/market-cap/exchange filters: 4107 -> 4107 rows
+2026-12-09 02:16:41,367 | INFO | contrarian_flow_engine | Universe saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/universe.csv with 4107 rows
+2026-12-09 02:16:41,368 | INFO | contrarian_flow_engine | Universe stage complete with 4107 candidates
+[ 30%] Universe built: 4107 candidates
 [ 32%] Pre-screening Top 250 10-bagger research batch
-2026-12-09 00:19:05,624 | INFO | contrarian_flow_engine | 10-bagger research batch selected with 250 tickers
+2026-12-09 02:16:41,740 | INFO | contrarian_flow_engine | 10-bagger research batch selected with 250 tickers
       Research batch: selected 250 best pre-screened 10-bagger candidates
-2026-12-09 00:19:05,627 | INFO | contrarian_flow_engine | 10-bagger research batch saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/research_batch.csv
+2026-12-09 02:16:41,742 | INFO | contrarian_flow_engine | 10-bagger research batch saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/research_batch.csv
 [ 34%] Research batch ready: 250 candidates
 [ 35%] Refreshing price and volume history for Top 250 batch
-2026-12-09 00:19:05,633 | INFO | contrarian_flow_engine | Selected 250 tickers for price-history refresh
+2026-12-09 02:16:41,745 | INFO | contrarian_flow_engine | Selected 250 tickers for price-history refresh
       Price history: 1/250 tickers checked
       Price history: 10/250 tickers checked
       Price history: 20/250 tickers checked
@@ -47,93 +47,138 @@
       Price history: 230/250 tickers checked
       Price history: 240/250 tickers checked
       Price history: 250/250 tickers checked
-2026-12-09 00:19:46,735 | INFO | contrarian_flow_engine | Price-history features saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/price_history_features.csv with 250 rows
-2026-12-09 00:19:46,736 | INFO | contrarian_flow_engine | Price-history stage complete with 250 rows
+2026-12-09 02:17:25,759 | INFO | contrarian_flow_engine | Price-history features saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/price_history_features.csv with 250 rows
+2026-12-09 02:17:25,760 | INFO | contrarian_flow_engine | Price-history stage complete with 250 rows
 [ 55%] Price-history features ready: 250 rows
 [ 60%] Checking SEC filing metadata and signals for Top 250 batch
       SEC metadata: 1/250 tickers checked
       SEC metadata: 25/250 tickers checked
-2026-12-09 00:19:52,731 | INFO | contrarian_flow_engine | No SEC CIK found for USEG
+2026-12-09 02:17:28,177 | INFO | contrarian_flow_engine | No SEC CIK found for USEG
       SEC metadata: 50/250 tickers checked
       SEC metadata: 75/250 tickers checked
       SEC metadata: 100/250 tickers checked
       SEC metadata: 125/250 tickers checked
       SEC metadata: 150/250 tickers checked
       SEC metadata: 175/250 tickers checked
+2026-12-09 02:17:38,845 | INFO | contrarian_flow_engine | SEC submissions skipped for JACS after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002039058.json
+2026-12-09 02:17:38,873 | INFO | contrarian_flow_engine | SEC submissions skipped for AGRZ after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002009233.json
+2026-12-09 02:17:38,932 | INFO | contrarian_flow_engine | SEC submissions skipped for AEHL after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0001470683.json
+2026-12-09 02:17:38,952 | INFO | contrarian_flow_engine | SEC submissions skipped for GHXI after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002086438.json
+2026-12-09 02:17:38,972 | INFO | contrarian_flow_engine | SEC submissions skipped for ALP after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0001095435.json
       SEC metadata: 200/250 tickers checked
+2026-12-09 02:17:38,989 | INFO | contrarian_flow_engine | SEC submissions skipped for CRF after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0000033934.json
+2026-12-09 02:17:39,012 | INFO | contrarian_flow_engine | SEC submissions skipped for PTY after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0001190935.json
+2026-12-09 02:17:39,032 | INFO | contrarian_flow_engine | SEC submissions skipped for CLM after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0000814083.json
+2026-12-09 02:17:39,075 | INFO | contrarian_flow_engine | SEC submissions skipped for USA after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0000799195.json
+2026-12-09 02:17:39,095 | INFO | contrarian_flow_engine | SEC submissions skipped for HYT after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0001222401.json
+2026-12-09 02:17:39,120 | INFO | contrarian_flow_engine | SEC submissions skipped for ACP after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0001503290.json
+2026-12-09 02:17:39,176 | INFO | contrarian_flow_engine | SEC submissions skipped for TVA after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002033991.json
+2026-12-09 02:17:39,214 | INFO | contrarian_flow_engine | SEC submissions skipped for XLABW after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002109869.json
+2026-12-09 02:17:39,235 | INFO | contrarian_flow_engine | SEC submissions skipped for NTWO after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002028027.json
+2026-12-09 02:17:39,275 | INFO | contrarian_flow_engine | SEC submissions skipped for HYAC after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002111838.json
+2026-12-09 02:17:39,295 | INFO | contrarian_flow_engine | SEC submissions skipped for NWAX after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002074878.json
+2026-12-09 02:17:39,317 | INFO | contrarian_flow_engine | SEC submissions skipped for EVV after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0001222922.json
+2026-12-09 02:17:39,341 | INFO | contrarian_flow_engine | SEC submissions skipped for NZF after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0001137887.json
+2026-12-09 02:17:39,365 | INFO | contrarian_flow_engine | SEC submissions skipped for BPRE after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0001551047.json
+2026-12-09 02:17:39,384 | INFO | contrarian_flow_engine | SEC submissions skipped for TCGX after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002137965.json
+2026-12-09 02:17:39,412 | INFO | contrarian_flow_engine | SEC submissions skipped for NTWOW after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002028027.json
+2026-12-09 02:17:39,429 | INFO | contrarian_flow_engine | SEC submissions skipped for PAXS after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0001886878.json
+2026-12-09 02:17:39,447 | INFO | contrarian_flow_engine | SEC submissions skipped for NAC after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0001074952.json
+2026-12-09 02:17:39,464 | INFO | contrarian_flow_engine | SEC submissions skipped for RTACW after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002035173.json
+2026-12-09 02:17:39,482 | INFO | contrarian_flow_engine | SEC submissions skipped for FGII after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002090452.json
+2026-12-09 02:17:39,529 | INFO | contrarian_flow_engine | SEC submissions skipped for IGR after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0001268884.json
+2026-12-09 02:17:39,568 | INFO | contrarian_flow_engine | SEC submissions skipped for OIM after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002088325.json
+2026-12-09 02:17:39,587 | INFO | contrarian_flow_engine | SEC submissions skipped for GOF after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0001380936.json
+2026-12-09 02:17:39,623 | INFO | contrarian_flow_engine | SEC submissions skipped for PHK after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0001219360.json
+2026-12-09 02:17:39,647 | INFO | contrarian_flow_engine | SEC submissions skipped for MMU after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0000886043.json
       SEC metadata: 225/250 tickers checked
+2026-12-09 02:17:39,672 | INFO | contrarian_flow_engine | SEC submissions skipped for NMZ after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0001266585.json
+2026-12-09 02:17:39,694 | INFO | contrarian_flow_engine | SEC submissions skipped for RA after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0001655099.json
+2026-12-09 02:17:39,731 | INFO | contrarian_flow_engine | SEC submissions skipped for CHW after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0001396277.json
+2026-12-09 02:17:39,748 | INFO | contrarian_flow_engine | SEC submissions skipped for BBN after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0001493683.json
+2026-12-09 02:17:39,765 | INFO | contrarian_flow_engine | SEC submissions skipped for NAD after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0001083839.json
+2026-12-09 02:17:39,784 | INFO | contrarian_flow_engine | SEC submissions skipped for NVG after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0001090116.json
+2026-12-09 02:17:39,831 | INFO | contrarian_flow_engine | SEC submissions skipped for NEA after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0001195737.json
+2026-12-09 02:17:39,867 | INFO | contrarian_flow_engine | SEC submissions skipped for BACC after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002059654.json
+2026-12-09 02:17:39,886 | INFO | contrarian_flow_engine | SEC submissions skipped for NUV after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0000812801.json
+2026-12-09 02:17:39,915 | INFO | contrarian_flow_engine | SEC submissions skipped for JPC after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0001216583.json
+2026-12-09 02:17:39,943 | INFO | contrarian_flow_engine | SEC submissions skipped for RFAIR after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002012807.json
+2026-12-09 02:17:39,963 | INFO | contrarian_flow_engine | SEC submissions skipped for TMTS after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002097364.json
+2026-12-09 02:17:39,993 | INFO | contrarian_flow_engine | SEC submissions skipped for TVACW after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002033991.json
+2026-12-09 02:17:40,024 | INFO | contrarian_flow_engine | SEC submissions skipped for GPATW after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0001834526.json
+2026-12-09 02:17:40,114 | INFO | contrarian_flow_engine | SEC submissions skipped for GIWWR after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002080019.json
+2026-12-09 02:17:40,133 | INFO | contrarian_flow_engine | SEC submissions skipped for KFIIR after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002029976.json
+2026-12-09 02:17:40,151 | INFO | contrarian_flow_engine | SEC submissions skipped for SVAQW after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002085659.json
+2026-12-09 02:17:40,170 | INFO | contrarian_flow_engine | SEC submissions skipped for BEAG after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0001852207.json
+2026-12-09 02:17:40,199 | INFO | contrarian_flow_engine | SEC submissions skipped for PGACR after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002030829.json
+2026-12-09 02:17:40,218 | INFO | contrarian_flow_engine | SEC submissions skipped for BACCR after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002059654.json
+2026-12-09 02:17:40,236 | INFO | contrarian_flow_engine | SEC submissions skipped for FCRS after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002074697.json
+2026-12-09 02:17:40,255 | INFO | contrarian_flow_engine | SEC submissions skipped for THEOR after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002080216.json
+2026-12-09 02:17:40,276 | INFO | contrarian_flow_engine | SEC submissions skipped for APXTW after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002079253.json
+2026-12-09 02:17:40,300 | INFO | contrarian_flow_engine | SEC submissions skipped for GHXIW after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002086438.json
+2026-12-09 02:17:40,322 | INFO | contrarian_flow_engine | SEC submissions skipped for ALISR after provider error: 429 Client Error: Too Many Requests for url: https://data.sec.gov/submissions/CIK0002026767.json
       SEC metadata: 250/250 tickers checked
-2026-12-09 00:20:15,968 | INFO | contrarian_flow_engine | No SEC CIK found for KRSP.WS
-2026-12-09 00:20:17,004 | INFO | contrarian_flow_engine | SEC filing metadata saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/sec_filings.csv with 18970 rows
-2026-12-09 00:20:17,004 | INFO | contrarian_flow_engine | SEC filing flags saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/sec_filing_flags.csv with 248 rows
-2026-12-09 00:20:17,004 | INFO | contrarian_flow_engine | SEC filing signals saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/sec_filing_signals.csv with 248 rows
-2026-12-09 00:20:17,011 | INFO | contrarian_flow_engine | SEC metadata stage complete with 18970 filings and 248 ticker flags
-[ 78%] SEC metadata ready: 18970 filings
+2026-12-09 02:17:40,323 | INFO | contrarian_flow_engine | No SEC CIK found for KRSP.WS
+2026-12-09 02:17:41,032 | INFO | contrarian_flow_engine | SEC filing metadata saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/sec_filings.csv with 15226 rows
+2026-12-09 02:17:41,033 | INFO | contrarian_flow_engine | SEC filing flags saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/sec_filing_flags.csv with 193 rows
+2026-12-09 02:17:41,033 | INFO | contrarian_flow_engine | SEC filing signals saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/sec_filing_signals.csv with 193 rows
+2026-12-09 02:17:41,037 | INFO | contrarian_flow_engine | SEC metadata stage complete with 15226 filings and 193 ticker flags
+[ 78%] SEC metadata ready: 15226 filings
 [ 80%] Scanning event-shock risk for Top 250 batch
-      Event shock scan: 1/248 tickers checked
-      Event shock scan: 10/248 tickers checked
-      Event shock scan: 20/248 tickers checked
-      Event shock scan: 30/248 tickers checked
-      Event shock scan: 40/248 tickers checked
-      Event shock scan: 50/248 tickers checked
-      Event shock scan: 60/248 tickers checked
-      Event shock scan: 70/248 tickers checked
-      Event shock scan: 80/248 tickers checked
-      Event shock scan: 90/248 tickers checked
-      Event shock scan: 100/248 tickers checked
-      Event shock scan: 110/248 tickers checked
-      Event shock scan: 120/248 tickers checked
-      Event shock scan: 130/248 tickers checked
-      Event shock scan: 140/248 tickers checked
-      Event shock scan: 150/248 tickers checked
-      Event shock scan: 160/248 tickers checked
-      Event shock scan: 170/248 tickers checked
-      Event shock scan: 180/248 tickers checked
-      Event shock scan: 190/248 tickers checked
-      Event shock scan: 200/248 tickers checked
-      Event shock scan: 210/248 tickers checked
-      Event shock scan: 220/248 tickers checked
-      Event shock scan: 230/248 tickers checked
-      Event shock scan: 240/248 tickers checked
-      Event shock scan: 248/248 tickers checked
-2026-12-09 00:23:00,760 | INFO | contrarian_flow_engine | Event shock output saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/event_shocks.csv with 248 rows
-2026-12-09 00:23:00,761 | INFO | contrarian_flow_engine | Event shock stage complete with 248 rows
-[ 81%] Event shock scan ready: 248 rows
+      Event shock scan: 1/193 tickers checked
+      Event shock scan: 10/193 tickers checked
+      Event shock scan: 20/193 tickers checked
+      Event shock scan: 30/193 tickers checked
+      Event shock scan: 40/193 tickers checked
+      Event shock scan: 50/193 tickers checked
+      Event shock scan: 60/193 tickers checked
+      Event shock scan: 70/193 tickers checked
+      Event shock scan: 80/193 tickers checked
+      Event shock scan: 90/193 tickers checked
+      Event shock scan: 100/193 tickers checked
+      Event shock scan: 110/193 tickers checked
+      Event shock scan: 120/193 tickers checked
+      Event shock scan: 130/193 tickers checked
+      Event shock scan: 140/193 tickers checked
+      Event shock scan: 150/193 tickers checked
+      Event shock scan: 160/193 tickers checked
+      Event shock scan: 170/193 tickers checked
+      Event shock scan: 180/193 tickers checked
+      Event shock scan: 190/193 tickers checked
+      Event shock scan: 193/193 tickers checked
+2026-12-09 02:19:55,869 | INFO | contrarian_flow_engine | Event shock output saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/event_shocks.csv with 193 rows
+2026-12-09 02:19:55,870 | INFO | contrarian_flow_engine | Event shock stage complete with 193 rows
+[ 81%] Event shock scan ready: 193 rows
 [ 82%] Extracting accounting fundamentals and ratios
-      Fundamentals: 1/248 tickers checked
-      Fundamentals: 10/248 tickers checked
-      Fundamentals: 20/248 tickers checked
-      Fundamentals: 30/248 tickers checked
-      Fundamentals: 40/248 tickers checked
-      Fundamentals: 50/248 tickers checked
-      Fundamentals: 60/248 tickers checked
-      Fundamentals: 70/248 tickers checked
-      Fundamentals: 80/248 tickers checked
-      Fundamentals: 90/248 tickers checked
-      Fundamentals: 100/248 tickers checked
-      Fundamentals: 110/248 tickers checked
-      Fundamentals: 120/248 tickers checked
-      Fundamentals: 130/248 tickers checked
-      Fundamentals: 140/248 tickers checked
-      Fundamentals: 150/248 tickers checked
-      Fundamentals: 160/248 tickers checked
-      Fundamentals: 170/248 tickers checked
-      Fundamentals: 180/248 tickers checked
-      Fundamentals: 190/248 tickers checked
-      Fundamentals: 200/248 tickers checked
-      Fundamentals: 210/248 tickers checked
-      Fundamentals: 220/248 tickers checked
-      Fundamentals: 230/248 tickers checked
-      Fundamentals: 240/248 tickers checked
-      Fundamentals: 248/248 tickers checked
-2026-12-09 00:24:27,454 | INFO | contrarian_flow_engine | Fundamentals saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/fundamentals_stub.csv with 248 rows
-2026-12-09 00:24:27,456 | INFO | contrarian_flow_engine | Fundamentals stage complete with 248 rows
-[ 88%] Fundamentals ready: 248 rows
+      Fundamentals: 1/193 tickers checked
+      Fundamentals: 10/193 tickers checked
+      Fundamentals: 20/193 tickers checked
+      Fundamentals: 30/193 tickers checked
+      Fundamentals: 40/193 tickers checked
+      Fundamentals: 50/193 tickers checked
+      Fundamentals: 60/193 tickers checked
+      Fundamentals: 70/193 tickers checked
+      Fundamentals: 80/193 tickers checked
+      Fundamentals: 90/193 tickers checked
+      Fundamentals: 100/193 tickers checked
+      Fundamentals: 110/193 tickers checked
+      Fundamentals: 120/193 tickers checked
+      Fundamentals: 130/193 tickers checked
+      Fundamentals: 140/193 tickers checked
+      Fundamentals: 150/193 tickers checked
+      Fundamentals: 160/193 tickers checked
+      Fundamentals: 170/193 tickers checked
+      Fundamentals: 180/193 tickers checked
+      Fundamentals: 190/193 tickers checked
+      Fundamentals: 193/193 tickers checked
+2026-12-09 02:20:01,303 | INFO | contrarian_flow_engine | Fundamentals saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/fundamentals_stub.csv with 193 rows
+2026-12-09 02:20:01,304 | INFO | contrarian_flow_engine | Fundamentals stage complete with 193 rows
+[ 88%] Fundamentals ready: 193 rows
 [ 92%] Scoring final Top 250 post-prescreen research board
-2026-12-09 00:24:27,456 | INFO | contrarian_flow_engine | Scoring final dashboard board from research batch: data/processed/research_batch.csv
-2026-12-09 00:24:28,090 | INFO | contrarian_flow_engine | Theory scores saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/theory_scores.csv with 250 rows
-2026-12-09 00:24:28,090 | INFO | contrarian_flow_engine | Ranked repricing watchlist saved to /home/runner/work/mysterymachine/mysterymachine/outputs/watchlists/repricing_sequence_watchlist.csv
-2026-12-09 00:24:28,090 | INFO | contrarian_flow_engine | Focused non-garbage watchlist saved to /home/runner/work/mysterymachine/mysterymachine/outputs/watchlists/focused_research_watchlist.csv with 145 rows
-2026-12-09 00:24:28,092 | INFO | contrarian_flow_engine | Theory scoring stage complete with 250 rows
+2026-12-09 02:20:01,304 | INFO | contrarian_flow_engine | Scoring final dashboard board from research batch: data/processed/research_batch.csv
+2026-12-09 02:20:01,822 | INFO | contrarian_flow_engine | Theory scores saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/theory_scores.csv with 250 rows
+2026-12-09 02:20:01,822 | INFO | contrarian_flow_engine | Ranked repricing watchlist saved to /home/runner/work/mysterymachine/mysterymachine/outputs/watchlists/repricing_sequence_watchlist.csv
+2026-12-09 02:20:01,822 | INFO | contrarian_flow_engine | Focused non-garbage watchlist saved to /home/runner/work/mysterymachine/mysterymachine/outputs/watchlists/focused_research_watchlist.csv with 65 rows
+2026-12-09 02:20:01,824 | INFO | contrarian_flow_engine | Theory scoring stage complete with 250 rows
 [100%] Watchlist complete: 250 scored candidates
-2026-12-09 00:24:28,092 | INFO | contrarian_flow_engine | Pipeline complete
+2026-12-09 02:20:01,824 | INFO | contrarian_flow_engine | Pipeline complete
