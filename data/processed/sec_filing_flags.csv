@@ -218,7 +218,7 @@ SRTM,0001879403,Stratum Holdings Corp. Common Stock,16,11,False,True,True,True,F
 STAK,0002002453,STAK Inc. Class A Ordinary Shares,3,0,False,False,False,False,False,False,3,2026-11-06,3533,Oil & Gas Field Machinery & Equipment,recent_other_activity
 STEX,0001530766,Streamex Corp. Common Stock,9,3,False,True,True,False,False,False,8-K,2026-12-09,6200,"Security & Commodity Brokers, Dealers, Exchanges & Services",recent_event_activity
 SUNE,0000022701,SUNation Energy Inc. Common Stock,10,4,False,True,True,False,False,False,425,2026-12-08,3674,Semiconductors & Related Devices,recent_event_activity
-SVAQW,0002085659,Silicon Valley Acquisition Corp. Warrants,24,6,False,True,True,False,False,True,425,2026-12-09,7372,Services-Prepackaged Software,financing_or_registration_activity
+SVAQW,0002085659,Silicon Valley Acquisition Corp. Warrants,25,6,False,True,True,False,False,True,425,2026-12-10,7372,Services-Prepackaged Software,financing_or_registration_activity
 TAOX,0001571934,Tao Synergies Inc. Common Stock,8,1,False,True,False,False,False,False,DEF 14A,2026-12-04,6199,Finance Services,recent_periodic_reporting
 TCGX,0002137965,TCGX Acquisition Corp. Class A Ordinary Shares,8,1,False,True,False,False,False,False,S-4,2026-12-07,6770,Blank Checks,recent_periodic_reporting
 THEOR,0002080216,BOA Acquisition Corp. II Rights,6,1,False,True,False,False,False,False,SCHEDULE 13G/A,2026-11-17,6770,Blank Checks,recent_periodic_reporting
@@ -243,7 +243,7 @@ WLDS,0001887673,Wearable Devices Ltd. Ordinary Share,10,0,False,False,False,Fals
 WOK,0001929783,WORK Medical Technology Group LTD Class A Ordinary Shares,2,0,False,False,False,False,False,False,6-K,2026-11-23,3841,Surgical & Medical Instruments & Apparatus,recent_other_activity
 XAIR,0001641631,Beyond Air Inc. Common Stock,7,2,False,True,True,False,False,False,SCHEDULE 13G/A,2026-11-16,3841,Surgical & Medical Instruments & Apparatus,recent_event_activity
 XLABW,0002109869,Exascale Labs Holdings Inc. Warrant,8,6,False,True,True,True,False,True,424B3,2026-11-16,7372,Services-Prepackaged Software,financing_or_registration_activity
-XRPN,0002092592,Evernorth Holdings Inc. Class A Ordinary Shares,17,11,False,True,False,True,False,True,S-8,2026-12-08,6221,Commodity Contracts Brokers & Dealers,financing_or_registration_activity
+XRPN,0002092592,Evernorth Holdings Inc. Class A Ordinary Shares,18,11,False,True,False,True,False,True,SCHEDULE 13D,2026-12-10,6221,Commodity Contracts Brokers & Dealers,financing_or_registration_activity
 XXII,0001347858,22nd Century Group Inc. Common Stock,7,5,False,True,True,False,False,True,SCHEDULE 13G/A,2026-11-16,2111,Cigarettes,financing_or_registration_activity
 YYAI,0001674440,AiRWA Inc. Common Stock,3,1,False,False,True,False,False,False,DEF 14A,2026-11-30,7370,"Services-Computer Programming, Data Processing, Etc.",recent_event_activity
 ZCMD,0001785566,Zhongchao Inc. Class A Ordinary Shares,5,2,False,False,False,False,False,True,6-K,2026-12-09,8200,Services-Educational Services,financing_or_registration_activity
