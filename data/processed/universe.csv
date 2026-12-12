@@ -255,7 +255,6 @@ TSI,TCW Strategic Income Fund Inc. Common Stock,4.2701,0.0,111550.0,,476329.655,
 CTGG,Qwest Corporation 6.500% Senior Notes due 2051,13.08,0.0,34833.0,,455615.64,NASDAQ,Telecommunications,Telecommunications Equipment,,True,Matched broad public screener and configured penny/microcap filters.
 FLC,Flaherty & Crumrine Total Return Fund Inc Common Stock,15.21,0.0,29627.0,,450626.67000000004,NYSE,Finance,Trusts Except Educational Religious and Charitable,,True,Matched broad public screener and configured penny/microcap filters.
 AEXA,American Exceptionalism Acquisition Corp. A Class A Ordinary Shares,10.65,0.0,40997.0,,436618.05,NYSE,,,,True,Matched broad public screener and configured penny/microcap filters.
-AOMC,American Ocean Minerals Corporation Common Stock,12.4001,0.0,34988.0,,433854.6988,NASDAQ,Consumer Discretionary,Marine Transportation,,True,Matched broad public screener and configured penny/microcap filters.
 VNME,Vendome Acquisition Corporation I Class A Ordinary Shares,10.39,0.0,39100.0,,406249.0,NASDAQ,Finance,Blank Checks,,True,Matched broad public screener and configured penny/microcap filters.
 PAI,Western Asset Investment Grade Income Fund Inc.,11.26,0.0,35678.0,,401734.27999999997,NYSE,Finance,Trusts Except Educational Religious and Charitable,,True,Matched broad public screener and configured penny/microcap filters.
 CEPO,Cantor Equity Partners I Inc. Class A Ordinary Shares,10.865,0.0,36963.0,,401602.995,NASDAQ,Finance,Blank Checks,,True,Matched broad public screener and configured penny/microcap filters.
@@ -1088,8 +1087,8 @@ KIDZW,KIDZ AI Inc. Warrants,0.008,8202.0,2148.0,,17.184,NASDAQ,Real Estate,Other
 HUBCZ,Hub Cyber Security Ltd. Warrant ,0.01,9650.0,6449.0,,64.49,NASDAQ,Telecommunications,Computer Communications Equipment,,True,Matched broad public screener and configured penny/microcap filters.
 VWAVW,VisionWave Holdings Inc. Warrant,0.009,9963.0,68446.0,,616.014,NASDAQ,Technology,Computer Software: Prepackaged Software,,True,Matched broad public screener and configured penny/microcap filters.
 EDBLW,Edible Garden AG Incorporated Warrant,0.0198,9982.0,7630.0,,151.074,NASDAQ,Consumer Staples,Farming/Seeds/Milling,,True,Matched broad public screener and configured penny/microcap filters.
-PARAW,Banzai International Inc. Warrant,0.012,10541.0,8971.0,,107.652,NASDAQ,Technology,Computer Software: Prepackaged Software,,True,Matched broad public screener and configured penny/microcap filters.
-TNONW,Tenon Medical Inc. Warrant,0.0043,11536.0,9050.0,,38.915,NASDAQ,Health Care,Medical/Dental Instruments,,True,Matched broad public screener and configured penny/microcap filters.
+PARAW,Banzai International Inc. Warrant,0.012,10543.0,8971.0,,107.652,NASDAQ,Technology,Computer Software: Prepackaged Software,,True,Matched broad public screener and configured penny/microcap filters.
+TNONW,Tenon Medical Inc. Warrant,0.0043,11562.0,9050.0,,38.915,NASDAQ,Health Care,Medical/Dental Instruments,,True,Matched broad public screener and configured penny/microcap filters.
 SQFTW,Presidio Property Trust Inc. Series A Common Stock Purchase Warrants,0.0052,11733.0,20107.0,,104.5564,NASDAQ,Real Estate,Real Estate Investment Trusts,,True,Matched broad public screener and configured penny/microcap filters.
 CDTTW,CDT Equity Inc. Warrant,0.0064,12161.0,12363.0,,79.1232,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 DFLIW,Dragonfly Energy Holdings Corp. Warrant,0.008,15591.0,29529.0,,236.232,NASDAQ,Miscellaneous,Industrial Machinery/Components,,True,Matched broad public screener and configured penny/microcap filters.
@@ -1130,7 +1129,6 @@ PBMWW,Psyence Biomedical Ltd. Warrant,0.0126,66977.0,1710.0,,21.546,NASDAQ,Healt
 BNCWW,BNB Standard Corporation Warrant,0.0014,68282.0,90638.0,,126.8932,NASDAQ,Consumer Staples,Farming/Seeds/Milling,,True,Matched broad public screener and configured penny/microcap filters.
 SKYAW,SkyAI Inc. Warrant,0.0252,90720.0,3912.0,,98.5824,NASDAQ,Technology,EDP Services,,True,Matched broad public screener and configured penny/microcap filters.
 PRENW,Prenetics Global Limited Warrant,0.0054,91464.0,85311.0,,460.67940000000004,NASDAQ,Finance,Blank Checks,,True,Matched broad public screener and configured penny/microcap filters.
-RUBI,Rubico Inc. Common Stock,0.0534,92026.0,77427235.0,,4134614.3490000004,NASDAQ,Consumer Discretionary,Marine Transportation,,True,Matched broad public screener and configured penny/microcap filters.
 ZOOZW,ZOOZ Strategy Ltd. Warrant,0.0115,92110.0,66571.0,,765.5665,NASDAQ,Technology,Industrial Machinery/Components,,True,Matched broad public screener and configured penny/microcap filters.
 BFRGW,Bullfrog AI Holdings Inc. Warrants,0.0501,93653.0,6753.0,,338.32529999999997,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 SWVLW,Swvl Holdings Corp Warrant,0.0056,100281.0,1047.0,,5.8632,NASDAQ,Consumer Discretionary,Business Services,,True,Matched broad public screener and configured penny/microcap filters.
@@ -1145,12 +1143,10 @@ BENFW,Beneficient Warrant,0.0082,157249.0,699.0,,5.731800000000001,NASDAQ,Financ
 MOBXW,Mobix Labs Inc Warrants,0.0511,172620.0,72091.0,,3683.8501,NASDAQ,Technology,Semiconductors,,True,Matched broad public screener and configured penny/microcap filters.
 ONMDW,OneMedNet Corp Warrant,0.0288,178612.0,800.0,,23.04,NASDAQ,Health Care,Biotechnology: Commercial Physical & Biological Resarch,,True,Matched broad public screener and configured penny/microcap filters.
 FUSEW,Fusemachines Inc. Warrants,0.0059,192014.0,27331.0,,161.25289999999998,NASDAQ,Technology,EDP Services,,True,Matched broad public screener and configured penny/microcap filters.
-WFF,WF Holding Limited Ordinary Shares,0.081,203699.0,108692374.0,,8804082.294,NASDAQ,Consumer Discretionary,Miscellaneous manufacturing industries,,True,Matched broad public screener and configured penny/microcap filters.
 DAVEW,Dave Inc. Warrants,0.016,204689.0,21864.0,,349.824,NASDAQ,Finance,Finance: Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
 COCHW,Envoy Medical Inc Warrant,0.027,209101.0,90612.0,,2446.524,NASDAQ,Health Care,Industrial Specialties,,True,Matched broad public screener and configured penny/microcap filters.
 UK,Ucommune International Ltd Class A Ordinary Shares,0.3215,217961.0,229867.0,,73902.2405,NASDAQ,Consumer Discretionary,Business Services,,True,Matched broad public screener and configured penny/microcap filters.
 AIXI,XIAO-I Corporation American Depositary Shares,1.66,218312.0,52091.0,,86471.06,NASDAQ,Technology,Computer Software: Prepackaged Software,,True,Matched broad public screener and configured penny/microcap filters.
-ZCMD,Zhongchao Inc. Class A Ordinary Shares,0.0507,224943.0,386504739.0,,19595790.267300002,NASDAQ,Real Estate,Other Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
 IMCC,IM Cannabis Corp. Common Shares,0.395,242815.0,649890.0,,256706.55000000002,NASDAQ,Health Care, Medicinal Chemicals and Botanical Products ,,True,Matched broad public screener and configured penny/microcap filters.
 SPWRW,SunPower Inc. Warrants,0.0279,260955.0,2080.0,,58.032000000000004,NASDAQ,Technology,Semiconductors,,True,Matched broad public screener and configured penny/microcap filters.
 RETO,ReTo Eco-Solutions Inc. Class A Shares,0.1796,261426.0,62876383.0,,11292598.3868,NASDAQ,Industrials,Industrial Machinery/Components,,True,Matched broad public screener and configured penny/microcap filters.
@@ -1171,8 +1167,8 @@ AIMDW,Ainos Inc. Warrants,0.0598,452422.0,2400.0,,143.52,NASDAQ,Technology,Compu
 CODX,Co-Diagnostics Inc. Common Stock,0.87,453948.0,3879774.0,,3375403.38,NASDAQ,Health Care,Medical/Dental Instruments,,True,Matched broad public screener and configured penny/microcap filters.
 HOLOW,MicroCloud Hologram Inc. Warrant,0.02,458247.0,6195.0,,123.9,NASDAQ,Technology,Computer Software: Programming Data Processing,,True,Matched broad public screener and configured penny/microcap filters.
 RMSGW,Real Messenger Corporation Warrants,0.0285,460807.0,4965.0,,141.5025,NASDAQ,Technology,Computer Software: Programming Data Processing,,True,Matched broad public screener and configured penny/microcap filters.
-FMFC,Kandal M Venture Limited Class A Ordinary Shares,0.9546,470020.0,22516.0,,21493.7736,NASDAQ,Consumer Discretionary,Apparel,,True,Matched broad public screener and configured penny/microcap filters.
 VRAX,Virax Biolabs Group Limited Ordinary Shares,0.3561,478950.0,2216080.0,,789146.0880000001,NASDAQ,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances,,True,Matched broad public screener and configured penny/microcap filters.
+RUBI,Rubico Inc. Common Stock,0.0534,491458.0,77427235.0,,4134614.3490000004,NASDAQ,Consumer Discretionary,Marine Transportation,,True,Matched broad public screener and configured penny/microcap filters.
 OGEN,Oragenics Inc. Common Stock,0.7182,498536.0,64178.0,,46092.639599999995,AMEX,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 KIDZ,KIDZ AI Inc. Class B Common Stock,0.488,500327.0,32726.0,,15970.288,NASDAQ,Real Estate,Other Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
 ZTG,Zenta Group Company Limited Class A Ordinary Shares,0.256,513863.0,20660.0,,5288.96,NASDAQ,Consumer Discretionary,Professional Services,,True,Matched broad public screener and configured penny/microcap filters.
@@ -1202,7 +1198,6 @@ SVRE,SaverOne 2014 Ltd. American Depositary Shares,0.88,733285.0,32700.0,,28776.
 DRMA,Dermata Therapeutics Inc. Common Stock,0.1504,741503.0,3316484.0,,498799.1936,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 GMEX,GMEX ROBOTICS CORPORATION Class A Ordinary Shares,1.12,752097.0,106833.0,,119652.96,NASDAQ,Consumer Discretionary,Recreational Games/Products/Toys,,True,Matched broad public screener and configured penny/microcap filters.
 RMCOW,Royalty Management Holding Corporation Warrant,0.0501,760877.0,76025.0,,3808.8525,NASDAQ,Miscellaneous,Multi-Sector Companies,,True,Matched broad public screener and configured penny/microcap filters.
-JDZG,JIADE LIMITED Class A Ordinary Shares,0.0738,766153.0,7187584.0,,530443.6992,NASDAQ,Real Estate,Other Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
 WHLR,Wheeler Real Estate Investment Trust Inc. Common Stock,0.4154,773851.0,20278014.0,,8423487.0156,NASDAQ,Real Estate,Real Estate Investment Trusts,,True,Matched broad public screener and configured penny/microcap filters.
 DCX,Digital Currency X Technology Inc. Class A Ordinary Shares,0.1842,787350.0,1310327.0,,241362.2334,NASDAQ,Industrials,Auto Manufacturing,,True,Matched broad public screener and configured penny/microcap filters.
 AMODW,Alpha Modus Holdings Inc. Warrant,0.0124,792555.0,6709.0,,83.1916,NASDAQ,Miscellaneous,Multi-Sector Companies,,True,Matched broad public screener and configured penny/microcap filters.
@@ -1216,6 +1211,7 @@ ABLVW,Able View Global Inc. Warrant,0.0156,861445.0,144.0,,2.2464,NASDAQ,Consume
 FCHL,Fitness Champs Holdings Limited Common Stock,0.7498,861858.0,736319.0,,552091.9862,NASDAQ,Consumer Discretionary,Services-Misc. Amusement & Recreation,,True,Matched broad public screener and configured penny/microcap filters.
 SCNI,Scinai Immunotherapeutics Ltd. American Depositary Shares,1.34,881192.0,11198.0,,15005.320000000002,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),,True,Matched broad public screener and configured penny/microcap filters.
 IPW,iPower Inc. Common Stock,1.1,882558.0,46288.0,,50916.8,NASDAQ,Consumer Discretionary,RETAIL: Building Materials,,True,Matched broad public screener and configured penny/microcap filters.
+JDZG,JIADE LIMITED Class A Ordinary Shares,0.0738,892846.0,7187584.0,,530443.6992,NASDAQ,Real Estate,Other Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
 BBLG,Bone Biologics Corp Common Stock,0.2697,914029.0,43971.0,,11858.9787,NASDAQ,Health Care,Industrial Specialties,,True,Matched broad public screener and configured penny/microcap filters.
 MYSZ,My Size Inc. Common Stock,0.6975,915299.0,475289.0,,331514.0775,NASDAQ,Technology,Computer Software: Prepackaged Software,,True,Matched broad public screener and configured penny/microcap filters.
 CAPS,Capstone Holding Corp. Common Stock,0.9787,915461.0,20180.0,,19750.166,NASDAQ,Consumer Discretionary,RETAIL: Building Materials,,True,Matched broad public screener and configured penny/microcap filters.
@@ -1223,6 +1219,7 @@ BNAIW,Brand Engagement Network Inc. Warrant,0.12,918586.0,295013.0,,35401.56,NAS
 SGRX,SANGRIX INC. Class A Ordinary Shares,1.8,929529.0,6298.0,,11336.4,NASDAQ,Finance,Finance: Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
 LNKS,Linkers Industries Limited Class A Ordinary Shares,0.53,938816.0,73179.0,,38784.87,NASDAQ,Technology,Electrical Products,,True,Matched broad public screener and configured penny/microcap filters.
 HSCSW,HeartSciences Inc. Warrant,0.1687,956279.0,7000.0,,1180.8999999999999,NASDAQ,Health Care,Industrial Specialties,,True,Matched broad public screener and configured penny/microcap filters.
+BLNK,Blink Energy Co. Common Stock,0.2014,974784.0,2799245.0,,563767.943,NASDAQ,Miscellaneous,Industrial Machinery/Components,,True,Matched broad public screener and configured penny/microcap filters.
 SLND.WS,Southland Holdings Inc. Warrants,0.0179,975821.0,4199.0,,75.1621,AMEX,Industrials,Military/Government/Technical,,True,Matched broad public screener and configured penny/microcap filters.
 SRTM,Stratum Holdings Corp. Common Stock,0.0993,977302.0,1219308.0,,121077.2844,NASDAQ,Finance,Real Estate,,True,Matched broad public screener and configured penny/microcap filters.
 SMTK,SmartKem Inc. Common Stock,0.97,977658.0,19005.0,,18434.85,NASDAQ,Technology,Semiconductors,,True,Matched broad public screener and configured penny/microcap filters.
@@ -1236,12 +1233,13 @@ EDBL,Edible Garden AG Incorporated Common Stock,2.015,1015832.0,132428.0,,266842
 AUUD,Auddia Inc. Common Stock,2.03,1017134.0,9399.0,,19079.969999999998,NASDAQ,Technology,EDP Services,,True,Matched broad public screener and configured penny/microcap filters.
 LICN,Lichen International Limited Class A Ordinary Shares,1.97,1019727.0,15478097.0,,30491851.09,NASDAQ,Consumer Discretionary,Professional Services,,True,Matched broad public screener and configured penny/microcap filters.
 HDRNW,Hadron Energy Inc. Warrant,0.0144,1022026.0,324687.0,,4675.4928,NASDAQ,Utilities,Electric Utilities: Central,,True,Matched broad public screener and configured penny/microcap filters.
-RIME,Algorhythm Holdings Inc. Common Stock,0.2548,1040832.0,423187.0,,107828.0476,NASDAQ,Technology,EDP Services,,True,Matched broad public screener and configured penny/microcap filters.
+RIME,Algorhythm Holdings Inc. Common Stock,0.2548,1046696.0,423187.0,,107828.0476,NASDAQ,Technology,EDP Services,,True,Matched broad public screener and configured penny/microcap filters.
 HAO,Haoxi Health Technology Limited Class A Ordinary Shares,1.65,1052096.0,46258.0,,76325.7,NASDAQ,Consumer Discretionary,Advertising,,True,Matched broad public screener and configured penny/microcap filters.
 MOBBW,Mobilicom Limited Warrants,0.0821,1056434.0,18281.0,,1500.8701,NASDAQ,Industrials,Aerospace,,True,Matched broad public screener and configured penny/microcap filters.
 OXBRW,Oxbridge Re Holdings Limited Warrant expiring 3/26/2029,0.13,1063215.0,106.0,,13.780000000000001,NASDAQ,Finance,Property-Casualty Insurers,,True,Matched broad public screener and configured penny/microcap filters.
 RBNE,Robin Energy Ltd. Common Stock,0.9821,1072314.0,145567.0,,142961.3507,NASDAQ,Consumer Discretionary,Marine Transportation,,True,Matched broad public screener and configured penny/microcap filters.
 ABTS,Abits Group Inc Ordinary Shares,1.05,1076343.0,316269.0,,332082.45,NASDAQ,Finance,Finance: Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
+FMFC,Kandal M Venture Limited Class A Ordinary Shares,0.9546,1094640.0,22516.0,,21493.7736,NASDAQ,Consumer Discretionary,Apparel,,True,Matched broad public screener and configured penny/microcap filters.
 VIVK,Vivakor Inc. Common Stock,0.8604,1117383.0,320559.0,,275808.9636,NASDAQ,Utilities,Environmental Services,,True,Matched broad public screener and configured penny/microcap filters.
 IMTE,Integrated Media Technology Limited Ordinary Shares,0.3291,1134221.0,5619.0,,1849.2129,NASDAQ,Consumer Staples,Consumer Electronics/Appliances,,True,Matched broad public screener and configured penny/microcap filters.
 ZBAO,Zhibao Technology Inc. Class A Ordinary Shares,0.1166,1156803.0,3198385.0,,372931.691,NASDAQ,Finance,Specialty Insurers,,True,Matched broad public screener and configured penny/microcap filters.
@@ -1253,6 +1251,7 @@ ITP,IT Tech Packaging Inc. Common Stock,2.3799,1187996.0,7623.0,,18141.9777,AMEX
 INLF,INLIF LIMITED Class A Ordinary Shares,1.61,1190320.0,150929.0,,242995.69,NASDAQ,Industrials,Industrial Machinery/Components,,True,Matched broad public screener and configured penny/microcap filters.
 BCGWW,Binah Capital Group Inc. Warrants,0.0701,1195915.0,200.0,,14.02,NASDAQ,Finance,Finance: Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
 TNMG,TNL Mediagene Ordinary Shares,1.595,1213114.0,16593.0,,26465.835,NASDAQ,Consumer Discretionary,Advertising,,True,Matched broad public screener and configured penny/microcap filters.
+WFF,WF Holding Limited Ordinary Shares,0.081,1229335.0,108692374.0,,8804082.294,NASDAQ,Consumer Discretionary,Miscellaneous manufacturing industries,,True,Matched broad public screener and configured penny/microcap filters.
 ONFO,Onfolio Holdings Inc. Common Stock,0.4998,1249124.0,129928.0,,64938.0144,NASDAQ,Technology,EDP Services,,True,Matched broad public screener and configured penny/microcap filters.
 APVO,Aptevo Therapeutics Inc. Common Stock,0.3522,1264371.0,289234.0,,101868.2148,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 FFAI,Faraday Future Intelligent Electric Inc. Class A Common Stock,0.1,1277181.0,35675347.0,,3567534.7,NASDAQ,Industrials,Auto Manufacturing,,True,Matched broad public screener and configured penny/microcap filters.
@@ -1333,7 +1332,7 @@ ISPC,iSpecimen Inc. Common Stock,1.985,1915340.0,59670.0,,118444.95000000001,NAS
 TWG,Top Wealth Group Holding Limited Class A Ordinary Shares,1.6999,1916625.0,362362.0,,615979.1638,NASDAQ,Consumer Staples,Packaged Foods,,True,Matched broad public screener and configured penny/microcap filters.
 MKZR,MacKenzie Realty Capital Inc. Common Stock,0.7003,1943114.0,33194.0,,23245.7582,NASDAQ,Real Estate,Real Estate Investment Trusts,,True,Matched broad public screener and configured penny/microcap filters.
 PPCB,Propanc Biopharma Inc. Common Stock,1.86,1949739.0,3821.0,,7107.06,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
-PARA,Parabolic Technologies Inc. Class A Common Stock,2.24,1967605.0,119014.0,,266591.36000000004,NASDAQ,Technology,Computer Software: Prepackaged Software,,True,Matched broad public screener and configured penny/microcap filters.
+PARA,Parabolic Technologies Inc. Class A Common Stock,2.24,1967941.0,119014.0,,266591.36000000004,NASDAQ,Technology,Computer Software: Prepackaged Software,,True,Matched broad public screener and configured penny/microcap filters.
 EOCN,Eocene Ltd. Ordinary Shares,1.91,1989389.0,3980.0,,7601.799999999999,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 ELPW,Elong Power Holding Limited Class A Ordinary Shares,0.7786,1991446.0,187371.0,,145887.0606,NASDAQ,Miscellaneous,Industrial Machinery/Components,,True,Matched broad public screener and configured penny/microcap filters.
 CTNT,Cheetah Net Supply Chain Service Inc Class A Common Stock,1.39,1992489.0,13395.0,,18619.05,NASDAQ,Consumer Discretionary,Motor Vehicles,,True,Matched broad public screener and configured penny/microcap filters.
@@ -1353,7 +1352,6 @@ SEGG,Sports Entertainment Gaming Global Corporation Common Stock,0.5266,2214736.
 BGL,Blue Gold Limited Class A Ordinary Shares,0.0487,2217211.0,35635267.0,,1735437.5029,NASDAQ,Basic Materials,Metal Mining,,True,Matched broad public screener and configured penny/microcap filters.
 IZM,ICZOOM Group Inc. Class A Ordinary Shares,0.93,2235368.0,38237.0,,35560.41,NASDAQ,Consumer Discretionary,Consumer Electronics/Video Chains,,True,Matched broad public screener and configured penny/microcap filters.
 AMIX,Autonomix Medical Inc. Common Stock,1.1,2249712.0,149111.0,,164022.1,NASDAQ,Health Care,Medical/Dental Instruments,,True,Matched broad public screener and configured penny/microcap filters.
-CYAB,Cyabra Inc. Common Stock,1.63,2268362.0,84248.0,,137324.24,NASDAQ,Technology,Computer Software: Prepackaged Software,,True,Matched broad public screener and configured penny/microcap filters.
 YHC,LQR House Inc. Common Stock,1.74,2268805.0,7619.0,,13257.06,NASDAQ,Consumer Staples,Beverages (Production/Distribution),,True,Matched broad public screener and configured penny/microcap filters.
 CLDI,Calidi Biotherapeutics Inc. Common Stock,0.6593,2274047.0,43786.0,,28868.1098,AMEX,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),,True,Matched broad public screener and configured penny/microcap filters.
 ASPSW,Altisource Portfolio Solutions S.A. Net Settle Stakeholder Warrants,0.2001,2287684.0,586.0,,117.2586,NASDAQ,Consumer Discretionary,Other Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
@@ -1372,10 +1370,10 @@ GELS,Gelteq Limited Ordinary Shares,0.2103,2420170.0,49560.0,,10422.467999999999
 ILAG,Intelligent Living Application Group Inc. Ordinary Shares,1.17,2430029.0,3926.0,,4593.42,NASDAQ,Consumer Discretionary,Office Equipment/Supplies/Services,,True,Matched broad public screener and configured penny/microcap filters.
 AIDX,20/20 Biolabs Inc. Common Stock,0.174,2434637.0,115213.0,,20047.061999999998,NASDAQ,Health Care,Precision Instruments,,True,Matched broad public screener and configured penny/microcap filters.
 ERNA,Ernexa Therapeutics Inc. Common Stock,1.445,2445735.0,34532.0,,49898.740000000005,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
+CYAB,Cyabra Inc. Common Stock,1.63,2447662.0,84248.0,,137324.24,NASDAQ,Technology,Computer Software: Prepackaged Software,,True,Matched broad public screener and configured penny/microcap filters.
 UPLD,Upland Software Inc. Common Stock,0.8673,2462002.0,150999.0,,130961.43269999999,NASDAQ,Technology,Computer Software: Prepackaged Software,,True,Matched broad public screener and configured penny/microcap filters.
 TVGNW,Tevogen Inc. Warrant,0.036,2472435.0,1090331.0,,39251.916,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),,True,Matched broad public screener and configured penny/microcap filters.
 AGMH,AGM Group Holdings Inc. Class A Ordinary Shares,0.4825,2492955.0,23063.0,,11127.8975,NASDAQ,Technology,EDP Services,,True,Matched broad public screener and configured penny/microcap filters.
-XGPU,Reliance Global Group Inc. Common Stock,1.42,2506820.0,73012.0,,103677.04,NASDAQ,Finance,Specialty Insurers,,True,Matched broad public screener and configured penny/microcap filters.
 DUKRW,DUKE Robotics Corp. Warrant,0.74,2535224.0,389.0,,287.86,NASDAQ,Industrials,Aerospace,,True,Matched broad public screener and configured penny/microcap filters.
 SDOT,Sadot Group Inc. Common Stock,1.485,2540785.0,288790.0,,428853.15,NASDAQ,Consumer Discretionary,Restaurants,,True,Matched broad public screener and configured penny/microcap filters.
 ESLAW,Estrella Immunopharma Inc. Warrant,0.0581,2554662.0,9504.0,,552.1824,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),,True,Matched broad public screener and configured penny/microcap filters.
@@ -1385,6 +1383,7 @@ SONM,DNA X Inc. Common Stock,1.69,2575034.0,3198.0,,5404.62,NASDAQ,Utilities,Tel
 AIRI,Air Industries Group Common Stock,2.66,2583488.0,39474.0,,105000.84000000001,AMEX,Industrials,Military/Government/Technical,,True,Matched broad public screener and configured penny/microcap filters.
 DETX,Liberty Defense Holdings Ltd. Common Shares,0.4551,2585870.0,1233520.0,,561374.952,NASDAQ,Industrials,Industrial Machinery/Components,,True,Matched broad public screener and configured penny/microcap filters.
 HCWB,HCW Biologics Inc. Common Stock,0.8375,2629698.0,78163.0,,65461.512500000004,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
+XGPU,Reliance Global Group Inc. Common Stock,1.42,2636978.0,73012.0,,103677.04,NASDAQ,Finance,Specialty Insurers,,True,Matched broad public screener and configured penny/microcap filters.
 HIHO,Highway Holdings Limited Common Stock,0.572,2646459.0,41708.0,,23856.976,NASDAQ,Industrials,Metal Fabrications,,True,Matched broad public screener and configured penny/microcap filters.
 AXG,Solowin Holdings Class A Ordinary Share,0.8476,2722792.0,1417387.0,,1201377.2212,NASDAQ,Finance,Investment Bankers/Brokers/Service,,True,Matched broad public screener and configured penny/microcap filters.
 FLYE,Fly-E Group Inc. Common Stock,1.69,2758732.0,6611.0,,11172.59,NASDAQ,Industrials,Aerospace,,True,Matched broad public screener and configured penny/microcap filters.
@@ -1410,23 +1409,23 @@ WXM,WF International Limited Ordinary Shares,0.95,2961708.0,42064.0,,39960.79999
 ICON,Icon Energy Corp. Common stock,0.819,2966281.0,15173.0,,12426.687,NASDAQ,Consumer Discretionary,Marine Transportation,,True,Matched broad public screener and configured penny/microcap filters.
 NTCL,NETCLASS TECHNOLOGY INC Class A Ordinary Shares,1.765,2974043.0,31420.0,,55456.299999999996,NASDAQ,Technology,Computer Software: Prepackaged Software,,True,Matched broad public screener and configured penny/microcap filters.
 XTLB,XTL Biopharmaceuticals Ltd. American Depositary Shares,1.22,2998105.0,10506.0,,12817.32,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
-TNON,Tenon Medical Inc. Common Stock,1.12,3004655.0,36477.0,,40854.240000000005,NASDAQ,Health Care,Medical/Dental Instruments,,True,Matched broad public screener and configured penny/microcap filters.
+TNON,Tenon Medical Inc. Common Stock,1.12,3011391.0,36477.0,,40854.240000000005,NASDAQ,Health Care,Medical/Dental Instruments,,True,Matched broad public screener and configured penny/microcap filters.
 GVH,Globavend Holdings Limited Ordinary Shares,0.6999,3012493.0,6306.0,,4413.569399999999,NASDAQ,Industrials,Integrated Freight & Logistics,,True,Matched broad public screener and configured penny/microcap filters.
 SMX,SMX (Security Matters) Public Limited Company Ordinary Shares,3.08,3014113.0,391859.0,,1206925.72,NASDAQ,Technology,Industrial Machinery/Components,,True,Matched broad public screener and configured penny/microcap filters.
 XELB,Xcel Brands Inc. Common Stock,0.4001,3046448.0,8083.0,,3234.0083,NASDAQ,Miscellaneous,Multi-Sector Companies,,True,Matched broad public screener and configured penny/microcap filters.
 NRSN,NeuroSense Therapeutics Ltd. Ordinary Shares,0.8199,3062158.0,165602.0,,135777.0798,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 RENX,RenX Enterprises Corp. Common Stock,0.8945,3106158.0,158829.0,,142072.5405,NASDAQ,Utilities,Environmental Services,,True,Matched broad public screener and configured penny/microcap filters.
 CWD,CaliberCos Inc. Class A Common Stock,0.2817,3108113.0,47666.0,,13427.512200000001,NASDAQ,Finance,Real Estate,,True,Matched broad public screener and configured penny/microcap filters.
-ADVB,Advanced Biomed Inc. Common Stock,1.58,3115970.0,34145.0,,53949.100000000006,NASDAQ,Health Care,Medical Specialities,,True,Matched broad public screener and configured penny/microcap filters.
 CNET,ZW Data Action Technologies Inc. Common Stock,0.85,3118165.0,34013.0,,28911.05,NASDAQ,Technology,Computer Software: Programming Data Processing,,True,Matched broad public screener and configured penny/microcap filters.
 FMSTW,Foremost Clean Energy Ltd. Warrant,0.18,3123386.0,105.0,,18.9,NASDAQ,Basic Materials,Other Metals and Minerals,,True,Matched broad public screener and configured penny/microcap filters.
-WBUY,WEBUY GLOBAL LTD. Class A Ordinary Shares,0.557,3130047.0,116471.0,,64874.34700000001,NASDAQ,Consumer Discretionary,Other Specialty Stores,,True,Matched broad public screener and configured penny/microcap filters.
+WBUY,WEBUY GLOBAL LTD. Class A Ordinary Shares,0.557,3157897.0,116471.0,,64874.34700000001,NASDAQ,Consumer Discretionary,Other Specialty Stores,,True,Matched broad public screener and configured penny/microcap filters.
 DFLI,Dragonfly Energy Holdings Corp. Common Stock (NV),1.64,3196135.0,18006.0,,29529.839999999997,NASDAQ,Miscellaneous,Industrial Machinery/Components,,True,Matched broad public screener and configured penny/microcap filters.
 AGRZ,Agroz Inc. Class A Ordinary Shares,1.7,3217546.0,14176.0,,24099.2,NASDAQ,Consumer Staples,Farming/Seeds/Milling,,True,Matched broad public screener and configured penny/microcap filters.
 BBCIW,Bradbury Capital Inc. Warrants,0.08,3220664.0,62705.0,,5016.400000000001,NASDAQ,Consumer Discretionary,Business Services,,True,Matched broad public screener and configured penny/microcap filters.
 YYAI,AiRWA Inc. Common Stock,0.703,3221088.0,39978.0,,28104.534,NASDAQ,Technology,Computer Software: Programming Data Processing,,True,Matched broad public screener and configured penny/microcap filters.
 RDZNW,Roadzen Inc. Warrants,0.0376,3238058.0,609.0,,22.898400000000002,NASDAQ,Finance,Specialty Insurers,,True,Matched broad public screener and configured penny/microcap filters.
 RDGT,Ridgetech Inc. Ordinary Shares,0.9,3266586.0,16541.0,,14886.9,NASDAQ,Consumer Staples,Retail-Drug Stores and Proprietary Stores,,True,Matched broad public screener and configured penny/microcap filters.
+ZCMD,Zhongchao Inc. Class A Ordinary Shares,0.0507,3266943.0,386504739.0,,19595790.267300002,NASDAQ,Real Estate,Other Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
 CJMB,Callan JMB Inc. Common Stock,0.2722,3273466.0,117304.0,,31930.1488,NASDAQ,Consumer Discretionary,Business Services,,True,Matched broad public screener and configured penny/microcap filters.
 CGTL,Creative Global Technology Holdings Limited Class A Ordinary Shares,1.92,3300970.0,3869.0,,7428.48,NASDAQ,Technology,Retail: Computer Software & Peripheral Equipment,,True,Matched broad public screener and configured penny/microcap filters.
 PRPL,Purple Innovation Inc. Common Stock,0.76,3313320.0,48598.0,,36934.48,NASDAQ,Consumer Discretionary,Home Furnishings,,True,Matched broad public screener and configured penny/microcap filters.
@@ -1457,6 +1456,7 @@ GYGY,Game Your Game Inc. Common Stock,0.2495,3590804.0,827433.0,,206444.5335,NAS
 NCI,Neo-Concept International Group Holdings Limited Class A Ordinary Shares,3.4001,3604936.0,3333.0,,11332.533300000001,NASDAQ,Consumer Discretionary,Apparel,,True,Matched broad public screener and configured penny/microcap filters.
 OLB,The OLB Group Inc. Common Stock,0.1156,3605176.0,260864.0,,30155.878399999998,NASDAQ,Consumer Discretionary,Business Services,,True,Matched broad public screener and configured penny/microcap filters.
 QNME,Quanome Technologies Inc. Common Stock,0.1033,3612341.0,3375419.0,,348680.7827,NASDAQ,Industrials,Integrated Freight & Logistics,,True,Matched broad public screener and configured penny/microcap filters.
+ADVB,Advanced Biomed Inc. Common Stock,1.58,3621570.0,34145.0,,53949.100000000006,NASDAQ,Health Care,Medical Specialities,,True,Matched broad public screener and configured penny/microcap filters.
 ICCM,IceCure Medical Ltd. Ordinary Shares,1.06,3631958.0,78008045.0,,82688527.7,NASDAQ,Health Care,Medical/Dental Instruments,,True,Matched broad public screener and configured penny/microcap filters.
 VEEE,Twin Vee PowerCats Co. Common Stock,6.2317,3639151.0,18332.0,,114239.5244,NASDAQ,Industrials,Marine Transportation,,True,Matched broad public screener and configured penny/microcap filters.
 FCUV,Focus Universal Inc. Common Stock,3.71,3643265.0,17192.0,,63782.32,NASDAQ,Industrials,Industrial Machinery/Components,,True,Matched broad public screener and configured penny/microcap filters.
@@ -1571,8 +1571,8 @@ INUV,Inuvo Inc.,0.314,5608910.0,77622.0,,24373.308,AMEX,Consumer Discretionary,A
 CYCU,Cycurion Inc. Common Stock,1.48,5617521.0,52199.0,,77254.52,NASDAQ,Technology,EDP Services,,True,Matched broad public screener and configured penny/microcap filters.
 REBN,Reborn Coffee Inc. Common Stock,0.6549,5645318.0,13062.0,,8554.3038,NASDAQ,Consumer Discretionary,Restaurants,,True,Matched broad public screener and configured penny/microcap filters.
 NUCLW,Eagle Nuclear Energy Corp. Warrants,0.1904,5651827.0,32536.0,,6194.8544,NASDAQ,Basic Materials,Other Metals and Minerals,,True,Matched broad public screener and configured penny/microcap filters.
-OPNW,OpenWorld Inc. Common Stock,3.63,5668318.0,30871.0,,112061.73,NASDAQ,Technology,EDP Services,,True,Matched broad public screener and configured penny/microcap filters.
 XWEL,XWELL Inc. Common Stock,0.5388,5722532.0,38347.0,,20661.363599999997,NASDAQ,Consumer Discretionary,Other Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
+OPNW,OpenWorld Inc. Common Stock,3.63,5745938.0,30871.0,,112061.73,NASDAQ,Technology,EDP Services,,True,Matched broad public screener and configured penny/microcap filters.
 ECXWW,ECARX Holdings Inc. Warrants,0.0151,5754006.0,16700.0,,252.17000000000002,NASDAQ,Technology,EDP Services,,True,Matched broad public screener and configured penny/microcap filters.
 VNRX,VolitionRX Limited Common Stock,0.1599,5769656.0,664149.0,,106197.4251,AMEX,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances,,True,Matched broad public screener and configured penny/microcap filters.
 TDIC,Dreamland Limited Class A Ordinary Shares,1.53,5791942.0,28524.0,,43641.72,NASDAQ,Consumer Discretionary,Other Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
@@ -1615,7 +1615,6 @@ MIRA,MIRA Pharmaceuticals Inc. Common Stock,0.152,6387357.0,19181991.0,,2915662.
 DFNS,T3 Defense Inc. Common Stock,1.13,6390527.0,653422.0,,738366.86,NASDAQ,Consumer Discretionary,Professional Services,,True,Matched broad public screener and configured penny/microcap filters.
 RAIN,Rain Enhancement Technologies Holdco Inc. Class A Common Stock,0.5424,6395920.0,42063.0,,22814.9712,NASDAQ,Technology,Industrial Machinery/Components,,True,Matched broad public screener and configured penny/microcap filters.
 BTCT,BTC Digital Ltd. Ordinary Shares,0.5428,6405348.0,86291.0,,46838.754799999995,NASDAQ,Finance,Finance: Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
-CURX,Curanex Pharmaceuticals Inc Common Stock,4.09,6414003.0,3045.0,,12454.05,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 HUDI,Huadi International Group Co. Ltd. Ordinary Shares,3.6,6443633.0,23981.0,,86331.6,NASDAQ,Industrials,Steel/Iron Ore,,True,Matched broad public screener and configured penny/microcap filters.
 HTOO,Fusion Fuel Green PLC Class A Ordinary Shares,0.8594,6459473.0,15917.0,,13679.069800000001,NASDAQ,Technology,Industrial Machinery/Components,,True,Matched broad public screener and configured penny/microcap filters.
 PDC,Perpetuals.com Ltd American Depositary Shares,0.8,6491310.0,185638479.0,,148510783.20000002,NASDAQ,Technology,EDP Services,,True,Matched broad public screener and configured penny/microcap filters.
@@ -1636,6 +1635,7 @@ MEDS,DataMeds AI Inc. Common Stock,1.2,6869828.0,737175.0,,884610.0,NASDAQ,Healt
 BQ,Boqii Holding Limited Class A Ordinary Shares,0.4631,6886118.0,51927.0,,24047.3937,AMEX,Consumer Discretionary,Other Specialty Stores,,True,Matched broad public screener and configured penny/microcap filters.
 MWG,Multi Ways Holdings Limited Class A Ordinary Shares,1.35,6941732.0,20549.0,,27741.15,AMEX,Consumer Discretionary,Miscellaneous manufacturing industries,,True,Matched broad public screener and configured penny/microcap filters.
 PLSM,Pulsenmore Ltd. Ordinary Shares,1.07,6958043.0,10951.0,,11717.570000000002,NASDAQ,Health Care,Medical/Dental Instruments,,True,Matched broad public screener and configured penny/microcap filters.
+CURX,Curanex Pharmaceuticals Inc Common Stock,4.09,6966153.0,3045.0,,12454.05,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 TKLF,Tokyo Lifestyle Co. Ltd. American Depositary Shares,1.25,6978931.0,5125.0,,6406.25,NASDAQ,Consumer Discretionary,Other Specialty Stores,,True,Matched broad public screener and configured penny/microcap filters.
 ENGNW,enGene Therapeutics Inc. Warrants,0.1042,6983100.0,2699.0,,281.2358,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),,True,Matched broad public screener and configured penny/microcap filters.
 MOBX,Mobix Labs Inc. Class A Common Stock,2.0699,6992290.0,40809667.0,,84471929.72330001,NASDAQ,Technology,Semiconductors,,True,Matched broad public screener and configured penny/microcap filters.
@@ -1786,9 +1786,9 @@ ANNAW,AleAnna Inc. Warrant,0.1754,11778416.0,4899.0,,859.2846,NASDAQ,Energy,Oil 
 CUPR,Cuprina Holdings (Cayman) Limited Class A Ordinary Shares,1.54,11784282.0,26273.0,,40460.42,NASDAQ,Health Care,Industrial Specialties,,True,Matched broad public screener and configured penny/microcap filters.
 ZDAI,DirectBooking Technology Co. Ltd. Class A Ordinary Shares,1.4275,11974545.0,4003.0,,5714.2825,NASDAQ,Consumer Discretionary,General Bldg Contractors - Nonresidential Bldgs,,True,Matched broad public screener and configured penny/microcap filters.
 AEON,AEON Biopharma Inc. Class A Common Stock,0.1427,12004159.0,264231.0,,37705.763699999996,AMEX,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
-CHOW,ChowChow Cloud International Holdings Limited Ordinary Shares,3.305,12014359.0,16428.0,,54294.54,AMEX,Technology,Computer Software: Prepackaged Software,,True,Matched broad public screener and configured penny/microcap filters.
 FABC,Fabric.AI Inc. Common Stock,1.59,12070401.0,81569.0,,129694.71,NASDAQ,Consumer Discretionary,Telecommunications Equipment,,True,Matched broad public screener and configured penny/microcap filters.
 LOTWW,Lotus Technology Inc. Warrants,0.0188,12071290.0,4205.0,,79.054,NASDAQ,Industrials,Auto Manufacturing,,True,Matched broad public screener and configured penny/microcap filters.
+CHOW,ChowChow Cloud International Holdings Limited Ordinary Shares,3.305,12134440.0,16428.0,,54294.54,AMEX,Technology,Computer Software: Prepackaged Software,,True,Matched broad public screener and configured penny/microcap filters.
 UCL,uCloudlink Group Inc. American Depositary Shares,0.32,12189520.0,226189.0,,72380.48,NASDAQ,Consumer Discretionary,Telecommunications Equipment,,True,Matched broad public screener and configured penny/microcap filters.
 BGDE,Big Digital Energy Inc. Common Stock,1.9,12196560.0,85671.0,,162774.9,NASDAQ,Finance,Finance: Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
 ACTU,Actuate Therapeutics Inc. Common stock,0.2024,12221484.0,278320.0,,56331.968,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
@@ -1881,9 +1881,9 @@ SNWV,SANUWAVE Health Inc. Common Stock,1.77,15226087.0,20431.0,,36162.87,NASDAQ,
 FENG,Phoenix New Media Limited American Depositary Shares each representing 48 Class A ordinary shares.,1.27,15253686.0,8144.0,,10342.880000000001,NYSE,Industrials,Broadcasting,,True,Matched broad public screener and configured penny/microcap filters.
 AIFF,Firefly Neuroscience Inc. Common Stock,0.97,15276538.0,117460.0,,113936.2,NASDAQ,Technology,Computer Software: Prepackaged Software,,True,Matched broad public screener and configured penny/microcap filters.
 CNTX,Context Therapeutics Inc. Common Stock,0.1663,15279507.0,808153.0,,134395.8439,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
-SKIL,Skillsoft Corp. Class A Common Stock,1.68,15288746.0,262279.0,,440628.72,NYSE,Technology,Computer Software: Prepackaged Software,,True,Matched broad public screener and configured penny/microcap filters.
 CMCT,Creative Media & Community Trust Corporation Common stock,4.4399,15297822.0,37951.0,,168498.64489999998,NASDAQ,Real Estate,Real Estate Investment Trusts,,True,Matched broad public screener and configured penny/microcap filters.
 CNCKW,Coincheck Group N.V. Warrants,0.0798,15305478.0,4811.0,,383.9178,NASDAQ,Finance,Finance: Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
+SKIL,Skillsoft Corp. Class A Common Stock,1.68,15423499.0,262279.0,,440628.72,NYSE,Technology,Computer Software: Prepackaged Software,,True,Matched broad public screener and configured penny/microcap filters.
 DTSS,Datasea Intelligent Technology Ltd. Class A Ordinary Shares,1.07,15434623.0,1564740.0,,1674271.8,NASDAQ,Technology,Computer Software: Prepackaged Software,,True,Matched broad public screener and configured penny/microcap filters.
 SEAT,Vivid Seats Inc. Class A Common Stock,1.365,15640820.0,177334.0,,242060.91,NASDAQ,Consumer Discretionary,Services-Misc. Amusement & Recreation,,True,Matched broad public screener and configured penny/microcap filters.
 CCM,Concord Medical Services Holdings Limited American Depositary Shares (Each represents thirty (30) Class A ordinary shares),3.61,15673620.0,6521.0,,23540.809999999998,NYSE,Health Care,Medical/Nursing Services,,True,Matched broad public screener and configured penny/microcap filters.
@@ -1919,6 +1919,7 @@ BZAI,Blaize Holdings Inc. Common Stock,0.12,17401610.0,1710018.0,,205202.16,NASD
 PAAI,Paradium.AI Inc. Common Stock,0.3661,17430260.0,233876.0,,85622.0036,AMEX,Technology,EDP Services,,True,Matched broad public screener and configured penny/microcap filters.
 TLF,Tandy Leather Factory Inc. Common Stock,2.13,17449120.0,1276.0,,2717.8799999999997,NASDAQ,Consumer Discretionary,Apparel,,True,Matched broad public screener and configured penny/microcap filters.
 XHLD,TEN Holdings Inc. Common Stock,1.03,17457654.0,1998662.0,,2058621.86,NASDAQ,Consumer Discretionary,Business Services,,True,Matched broad public screener and configured penny/microcap filters.
+CYPH,Cypherpunk Technologies Inc. Common Stock,1.175,17512387.0,10186565.0,,11969213.875,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 FTCI,FTC Solar Inc. Common Stock,0.9573,17512638.0,754794.0,,722564.2962,NASDAQ,Technology,Semiconductors,,True,Matched broad public screener and configured penny/microcap filters.
 NXPL,NextPlat Corp Common Stock,6.3864,17531185.0,4173.0,,26650.4472,NASDAQ,Telecommunications,Telecommunications Equipment,,True,Matched broad public screener and configured penny/microcap filters.
 GIFT,Giftify Inc. Common Stock,0.4899,17538908.0,28870.0,,14143.413,NASDAQ,Consumer Discretionary,Catalog/Specialty Distribution,,True,Matched broad public screener and configured penny/microcap filters.
@@ -2039,10 +2040,10 @@ NCT,Intercont (Cayman) Limited Class A Ordinary shares,6.55,25331889.0,957934.0,
 SOWG,Sow Good Inc. Common Stock,1.21,25551843.0,36448.0,,44102.08,NASDAQ,Consumer Staples,Packaged Foods,,True,Matched broad public screener and configured penny/microcap filters.
 FGC,FG Communities Holdings Inc. Common Stock ,5.59,25575927.0,67777.0,,378873.43,NASDAQ,Finance,Property-Casualty Insurers,,True,Matched broad public screener and configured penny/microcap filters.
 ORIO,Orion Digital Corp. Common Shares,1.08,25593840.0,18678.0,,20172.24,NASDAQ,Finance,Finance: Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
-DLHC,DLH Holdings Corp.,1.77,25652672.0,59503.0,,105320.31,NASDAQ,Consumer Discretionary,Professional Services,,True,Matched broad public screener and configured penny/microcap filters.
 HYFT,MindWalk Holdings Corp. Common Stock,0.5401,25694994.0,327677.0,,176978.3477,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 ELTX,Elicio Therapeutics Inc. Common Stock,0.9111,25790713.0,335130.0,,305336.943,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 NSRX,Nasus Pharma Ltd. Ordinary Shares,2.21,25880886.0,6554.0,,14484.34,AMEX,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
+DLHC,DLH Holdings Corp.,1.77,26033312.0,59503.0,,105320.31,NASDAQ,Consumer Discretionary,Professional Services,,True,Matched broad public screener and configured penny/microcap filters.
 YQ,17 Education & Technology Group Inc. American Depositary Shares,2.4,26053651.0,3669.0,,8805.6,NASDAQ,Real Estate,Other Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
 ATNM,Actinium Pharmaceuticals Inc. (Delaware) Common Stock,0.8294,26077527.0,178010.0,,147641.494,AMEX,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 RYM,RYTHM Inc. Common Stock,12.0,26161536.0,10820.0,,129840.0,NASDAQ,Consumer Staples,Farming/Seeds/Milling,,True,Matched broad public screener and configured penny/microcap filters.
@@ -2081,6 +2082,7 @@ ABVC,ABVC BioPharma Inc. Common Stock,1.02,27516158.0,36736.0,,37470.72,NASDAQ,H
 FTFT,Future FinTech Group Inc. Common Stock,3.02,27686732.0,26004.0,,78532.08,NASDAQ,Consumer Discretionary,Business Services,,True,Matched broad public screener and configured penny/microcap filters.
 NEXM,NexMetals Mining Corp. Common Shares,0.78,27810248.0,138737.0,,108214.86,NASDAQ,Basic Materials,Metal Mining,,True,Matched broad public screener and configured penny/microcap filters.
 XTIA,XTI Aerospace Inc. Common Stock,0.675,27889973.0,362255.0,,244522.12500000003,NASDAQ,Technology,EDP Services,,True,Matched broad public screener and configured penny/microcap filters.
+MIND,MIND Technology Inc. Common Stock (DE),3.22,27925630.0,63369.0,,204048.18000000002,NASDAQ,Industrials,Industrial Machinery/Components,,True,Matched broad public screener and configured penny/microcap filters.
 EYPT,EyePoint Inc. Common Stock,0.247,28104301.0,1781848.0,,440116.456,NASDAQ,Industrials,Biotechnology: Laboratory Analytical Instruments,,True,Matched broad public screener and configured penny/microcap filters.
 WBX,Wallbox N.V. Class A Ordinary Shares,1.18,28191497.0,21787.0,,25708.66,NYSE,Consumer Discretionary,Industrial Specialties,,True,Matched broad public screener and configured penny/microcap filters.
 YRD,Yiren Digital Ltd. American Depositary Shares each representing two ordinary shares,0.3236,28311266.0,21892.0,,7084.2512,NYSE,Finance,Finance: Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
@@ -2100,12 +2102,11 @@ SCWO,374Water Inc. Common Stock,1.61,28885194.0,49072.0,,79005.92,NASDAQ,Consume
 AAME,Atlantic American Corporation Common Stock,1.42,28964149.0,23797.0,,33791.74,NASDAQ,Finance,Life Insurance,,True,Matched broad public screener and configured penny/microcap filters.
 CKX,CKX Lands Inc. Common Stock,14.135,29020978.0,13455.0,,190186.425,AMEX,Energy,Oil & Gas Production,,True,Matched broad public screener and configured penny/microcap filters.
 TOON,Kartoon Studios Inc. Common Stock,0.465,29038267.0,362988.0,,168789.42,AMEX,Consumer Discretionary,Movies/Entertainment,,True,Matched broad public screener and configured penny/microcap filters.
+AOMC,American Ocean Minerals Corporation Common Stock,12.4001,29110078.0,34988.0,,433854.6988,NASDAQ,Consumer Discretionary,Marine Transportation,,True,Matched broad public screener and configured penny/microcap filters.
 AYTU,Aytu BioPharma Inc.  Common Stock,2.68,29126797.0,37324.0,,100028.32,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 CRGO,Freightos Limited Ordinary shares,0.56,29161152.0,28537.0,,15980.720000000001,NASDAQ,Industrials,Integrated Freight & Logistics,,True,Matched broad public screener and configured penny/microcap filters.
 CRVO,CervoMed Inc. Common Stock,1.9299,29196569.0,476999.0,,920560.3701,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
-BLNK,Blink Energy Co. Common Stock,0.2014,29243514.0,2799245.0,,563767.943,NASDAQ,Miscellaneous,Industrial Machinery/Components,,True,Matched broad public screener and configured penny/microcap filters.
 SVRN,SVRN Inc. Common Stock,15.6,29262730.0,18017.0,,281065.2,NASDAQ,Consumer Discretionary,Marine Transportation,,True,Matched broad public screener and configured penny/microcap filters.
-MIND,MIND Technology Inc. Common Stock (DE),3.22,29266757.0,63369.0,,204048.18000000002,NASDAQ,Industrials,Industrial Machinery/Components,,True,Matched broad public screener and configured penny/microcap filters.
 BCG,Binah Capital Group Inc. Common Stock,1.72,29343425.0,26490.0,,45562.8,NASDAQ,Finance,Finance: Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
 QTI,QT Imaging Holdings Inc. Common Stock,2.005,29457893.0,6681.0,,13395.404999999999,NASDAQ,Health Care,Biotechnology: Electromedical & Electrotherapeutic Apparatus,,True,Matched broad public screener and configured penny/microcap filters.
 PTHS,Pelthos Therapeutics Inc. Common Stock,7.54,29645991.0,18243.0,,137552.22,AMEX,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),,True,Matched broad public screener and configured penny/microcap filters.
@@ -2131,7 +2132,6 @@ SPHL,Springview Holdings Ltd Class A Ordinary Shares,2.54,31145429.0,3131.0,,795
 MI,NFT Limited Class A Ordinary Share,0.3644,31153466.0,558207.0,,203410.6308,AMEX,Finance,Finance: Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
 EHLD,Euroholdings Ltd. Common Stock ,11.1,31264427.0,1295.0,,14374.5,NASDAQ,Consumer Discretionary,Marine Transportation,,True,Matched broad public screener and configured penny/microcap filters.
 KOSS,Koss Corporation Common Stock,3.3103,31336750.0,15844.0,,52448.3932,NASDAQ,Consumer Staples,Consumer Electronics/Appliances,,True,Matched broad public screener and configured penny/microcap filters.
-VERU,Veru Inc. Common Stock,1.84,31372589.0,724199.0,,1332526.1600000001,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 GAIA,Gaia Inc. Class A Common Stock,1.25,31782241.0,79270.0,,99087.5,NASDAQ,Consumer Discretionary,Movies/Entertainment,,True,Matched broad public screener and configured penny/microcap filters.
 WSHP,WeShop Holdings Limited Class A Ordinary Shares,1.32,31966616.0,42335.0,,55882.200000000004,NASDAQ,Consumer Discretionary,Other Specialty Stores,,True,Matched broad public screener and configured penny/microcap filters.
 GPUS,Hyperscale Data Inc. Common Stock,0.1227,31970146.0,17757066.0,,2178791.9982000003,AMEX,Technology,Industrial Machinery/Components,,True,Matched broad public screener and configured penny/microcap filters.
@@ -2167,6 +2167,7 @@ AIB,AIB Data Centers Inc. Common Stock,0.4426,33798547.0,223130.0,,98757.338,AME
 CCG,Cheche Group Inc. Class A Ordinary Shares,13.5,33823251.0,8345.0,,112657.5,NASDAQ,Finance,Specialty Insurers,,True,Matched broad public screener and configured penny/microcap filters.
 CAN,Canaan Inc. American Depositary Shares,1.1905,33875399.0,1252493.0,,1491092.9164999998,NASDAQ,Finance,Finance: Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
 IDN,Intellicheck Inc. Common Stock,1.66,33894461.0,232095.0,,385277.69999999995,NASDAQ,Technology,Computer Software: Prepackaged Software,,True,Matched broad public screener and configured penny/microcap filters.
+VERU,Veru Inc. Common Stock,1.84,33897152.0,724199.0,,1332526.1600000001,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 SRTS,Sensus Healthcare Inc. Common Stock,2.07,34076462.0,96864.0,,200508.47999999998,NASDAQ,Health Care,Medical/Dental Instruments,,True,Matched broad public screener and configured penny/microcap filters.
 CCEL,Cryo-Cell International Inc. Common Stock,4.23,34105010.0,1196.0,,5059.080000000001,AMEX,Health Care,Misc Health and Biotechnology Services,,True,Matched broad public screener and configured penny/microcap filters.
 CNTB,Connect Biopharma Holdings Limited Ordinary Shares,0.5289,34107858.0,740901.0,,391862.53890000004,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
@@ -2308,7 +2309,6 @@ SRL,Scully Royalty Ltd.,3.1501,47964528.0,3339.0,,10518.1839,NYSE,Industrials,Pr
 OESX,Orion Energy Systems Inc. Common Stock,11.705,48043769.0,18873.0,,220908.465,NASDAQ,Consumer Discretionary,Building Products,,True,Matched broad public screener and configured penny/microcap filters.
 TACT,TransAct Technologies Incorporated Common Stock,4.65,48072728.0,6176.0,,28718.4,NASDAQ,Technology,Computer peripheral equipment,,True,Matched broad public screener and configured penny/microcap filters.
 RGS,Regis Corporation Common Stock,19.09,48085820.0,12303.0,,234864.27,NASDAQ,Consumer Discretionary,Other Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
-CTOR,Citius Oncology Inc. Common Stock,0.52,48350226.0,97176.0,,50531.520000000004,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 HOWL,Werewolf Therapeutics Inc. Common Stock,0.9966,48433829.0,213939.0,,213211.6074,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 APLM,Apollomics Inc. Class A Ordinary Shares,16.73,48450967.0,4225.0,,70684.25,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 DTCX,Datacentrex Inc. Common Stock,1.0301,48558546.0,214504.0,,220960.5704,NASDAQ,Technology,EDP Services,,True,Matched broad public screener and configured penny/microcap filters.
@@ -2319,6 +2319,7 @@ LFVN,Lifevantage Corporation Common Stock (Delaware),3.87,49080195.0,57301.0,,22
 PODC,PodcastOne Inc. Common Stock,1.57,49164063.0,26881.0,,42203.17,NASDAQ,Technology,Computer Software: Programming Data Processing,,True,Matched broad public screener and configured penny/microcap filters.
 EDHL,Everbright Digital Holding Limited Ordinary Shares,8.26,49223612.0,1564915.0,,12926197.9,NASDAQ,Consumer Discretionary,Advertising,,True,Matched broad public screener and configured penny/microcap filters.
 YTRA,Yatra Online Inc. Ordinary Shares,0.77,49257890.0,30019.0,,23114.63,NASDAQ,Consumer Discretionary,Transportation Services,,True,Matched broad public screener and configured penny/microcap filters.
+CTOR,Citius Oncology Inc. Common Stock,0.52,49375666.0,97176.0,,50531.520000000004,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 TENX,Tenax Therapeutics Inc. Common Stock,1.085,49407046.0,1274982.0,,1383355.47,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 CMCM,Cheetah Mobile Inc. American Depositary Shares each representing fifty (50) Class A Ordinary Shares,1.61,50193099.0,2783.0,,4480.63,NYSE,Technology,Computer Software: Prepackaged Software,,True,Matched broad public screener and configured penny/microcap filters.
 NRDY,Nerdy Inc. Class A Common Stock,3.91,50233788.0,11727.0,,45852.57,NYSE,Real Estate,Other Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
@@ -2343,8 +2344,8 @@ NAKA,Nakamoto Inc. Common Stock,2.89,53021307.0,167682.0,,484600.98000000004,NAS
 LITB,LightInTheBox Holding Co. Ltd. American Depositary Shares each representing twelve ordinary shares,2.7,53261771.0,15565.0,,42025.5,NYSE,Consumer Discretionary,Catalog/Specialty Distribution,,True,Matched broad public screener and configured penny/microcap filters.
 GFUZW,General Fusion Group Ltd. Warrant,0.84,53380926.0,469.0,,393.96,NASDAQ,Utilities,Electric Utilities: Central,,True,Matched broad public screener and configured penny/microcap filters.
 AMPG,Amplitech Group Inc. Common Stock,1.765,53449444.0,438764.0,,774418.46,NASDAQ,Telecommunications,Telecommunications Equipment,,True,Matched broad public screener and configured penny/microcap filters.
-SPWH,Sportsman's Warehouse Holdings Inc. Common Stock,1.37,53623807.0,1041858.0,,1427345.4600000002,NASDAQ,Consumer Discretionary,Other Specialty Stores,,True,Matched broad public screener and configured penny/microcap filters.
 CRDF,Cardiff Oncology Inc. Common Stock,0.6907,53733178.0,388431.0,,268289.2917,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),,True,Matched broad public screener and configured penny/microcap filters.
+SPWH,Sportsman's Warehouse Holdings Inc. Common Stock,1.37,53740820.0,1041858.0,,1427345.4600000002,NASDAQ,Consumer Discretionary,Other Specialty Stores,,True,Matched broad public screener and configured penny/microcap filters.
 COCH,Envoy Medical Inc. Class A Common Stock,6.955,53862914.0,8237.0,,57288.335,NASDAQ,Health Care,Industrial Specialties,,True,Matched broad public screener and configured penny/microcap filters.
 MB,MasterBeef Group Ordinary Shares,3.16,54209800.0,1132.0,,3577.1200000000003,NASDAQ,Consumer Discretionary,Restaurants,,True,Matched broad public screener and configured penny/microcap filters.
 SELF,Global Self Storage Inc. Common Stock,4.7862,54666780.0,11226.0,,53729.8812,NASDAQ,Real Estate,Real Estate Investment Trusts,,True,Matched broad public screener and configured penny/microcap filters.
@@ -2517,7 +2518,6 @@ UBCP,United Bancorp Inc. Common Stock,13.75,78564241.0,3664.0,,50380.0,NASDAQ,Fi
 ASRV,AmeriServ Financial Inc. Common Stock,4.635,78745253.0,5488.0,,25436.879999999997,NASDAQ,Finance,Major Banks,,True,Matched broad public screener and configured penny/microcap filters.
 HKD,AMTD Digital Inc. American Depositary Shares (every five of which represent two Class A Ordinary Shares),0.6248,78827249.0,189296.0,,118272.14080000001,NYSE,Finance,Finance: Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
 ZKIN,ZK International Group Co. Ltd Ordinary Share,1.3799,79085254.0,134436.0,,185508.2364,NASDAQ,Industrials,Metal Fabrications,,True,Matched broad public screener and configured penny/microcap filters.
-HNNA,Hennessy Advisors Inc. Common Stock,10.02,79202188.0,3958.0,,39659.159999999996,NASDAQ,Finance,Investment Managers,,True,Matched broad public screener and configured penny/microcap filters.
 HSDT,Solana Company Class A Common Stock (DE),1.26,79237083.0,321030.0,,404497.8,NASDAQ,Health Care,Biotechnology: Electromedical & Electrotherapeutic Apparatus,,True,Matched broad public screener and configured penny/microcap filters.
 HOST,Host Digital Inc. Class A Common Stock,2.81,79243059.0,46734.0,,131322.54,AMEX,Consumer Staples,Food Chains,,True,Matched broad public screener and configured penny/microcap filters.
 PLYX,Polaryx Therapeutics Inc. Common Stock,1.59,79255129.0,83215.0,,132311.85,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
@@ -2530,6 +2530,7 @@ LAKE,Lakeland Industries Inc. Common Stock,8.01,79550081.0,168208.0,,1347346.08,
 NYXH,Nyxoah SA Ordinary Shares,0.7979,79848099.0,20321.0,,16214.125900000001,NASDAQ,Health Care,Medical/Dental Instruments,,True,Matched broad public screener and configured penny/microcap filters.
 BARK,BARK Inc. Class A Common Stock,8.98,80024704.0,18589.0,,166929.22,NYSE,Consumer Discretionary,Other Specialty Stores,,True,Matched broad public screener and configured penny/microcap filters.
 DTF,DTF Tax-Free Income 2028 Term Fund Inc. Common Stock,11.42,80277655.0,5979.0,,68280.18,NYSE,Finance,Investment Managers,,True,Matched broad public screener and configured penny/microcap filters.
+HNNA,Hennessy Advisors Inc. Common Stock,10.02,80299819.0,3958.0,,39659.159999999996,NASDAQ,Finance,Investment Managers,,True,Matched broad public screener and configured penny/microcap filters.
 NICM,Nicola Mining Inc. American Depositary Shares,4.2,80386496.0,322.0,,1352.4,NASDAQ,Basic Materials,Metal Mining,,True,Matched broad public screener and configured penny/microcap filters.
 MNOV,Medicinova Inc Common Stock,1.57,80435289.0,23254.0,,36508.78,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 SIEB,Siebert Financial Corp. Common Stock,1.905,80437551.0,8182.0,,15586.710000000001,NASDAQ,Finance,Investment Bankers/Brokers/Service,,True,Matched broad public screener and configured penny/microcap filters.
@@ -2848,7 +2849,7 @@ ESOA,Energy Services of America Corporation Common Stock,8.205,153098580.0,96580
 BYND,Beyond Meat Inc. Common Stock,8.165,153140568.0,4761205.0,,38875238.824999996,NASDAQ,Consumer Staples,Packaged Foods,,True,Matched broad public screener and configured penny/microcap filters.
 TUSK,Mammoth Energy Services Inc. Common Stock,3.185,153286358.0,447440.0,,1425096.4000000001,NASDAQ,Energy,Oilfield Services/Equipment,,True,Matched broad public screener and configured penny/microcap filters.
 OPAL,OPAL Fuels Inc. Class A Common Stock,0.88,153810590.0,379872.0,,334287.36,NASDAQ,Utilities,Natural Gas Distribution,,True,Matched broad public screener and configured penny/microcap filters.
-MEI,Methode Electronics Inc. Common Stock,4.3201,153990193.0,13533122.0,,58464440.3522,NYSE,Technology,Electrical Products,,True,Matched broad public screener and configured penny/microcap filters.
+MEI,Methode Electronics Inc. Common Stock,4.3201,154198755.0,13533122.0,,58464440.3522,NYSE,Technology,Electrical Products,,True,Matched broad public screener and configured penny/microcap filters.
 NVA.WS,Nova Minerals Corp Warrants to Purchase Common Stock,4.04,154305247.0,14151.0,,57170.04,AMEX,Basic Materials,Precious Metals,,True,Matched broad public screener and configured penny/microcap filters.
 SUPX,SuperX AI Technology Limited Ordinary Shares,3.345,154666147.0,180373.0,,603347.685,NASDAQ,,,,True,Matched broad public screener and configured penny/microcap filters.
 RAIL,FreightCar America Inc. Common Stock,4.72,154791409.0,216469.0,,1021733.6799999999,NASDAQ,Industrials,Railroads,,True,Matched broad public screener and configured penny/microcap filters.
@@ -2912,16 +2913,15 @@ AMWL,American Well Corporation Class A Common Stock,10.1,173925495.0,187598.0,,1
 NXDT,NexPoint Diversified Real Estate Trust Common Stock,3.4,174283521.0,180332.0,,613128.7999999999,NYSE,Real Estate,Real Estate Investment Trusts,,True,Matched broad public screener and configured penny/microcap filters.
 PAMT,PAMT CORP Common Stock,8.33,174339178.0,17140.0,,142776.2,NASDAQ,Industrials,Trucking Freight/Courier Services,,True,Matched broad public screener and configured penny/microcap filters.
 RNTZ,Rantizo Class A Ordinary Shares,2.9278,174398761.0,111450.0,,326303.31,NASDAQ,Industrials,Water Sewer Pipeline Comm & Power Line Construction,,True,Matched broad public screener and configured penny/microcap filters.
-CYPH,Cypherpunk Technologies Inc. Common Stock,1.175,175123872.0,10186565.0,,11969213.875,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 ZUMZ,Zumiez Inc. Common Stock,11.48,175258341.0,420265.0,,4824642.2,NASDAQ,Consumer Discretionary,Clothing/Shoe/Accessory Stores,,True,Matched broad public screener and configured penny/microcap filters.
 GRX,The Gabelli Healthcare & Wellness Trust Common Shares of Beneficial Interest,10.2556,175298694.0,5525.0,,56662.189999999995,NYSE,Finance,Finance/Investors Services,,True,Matched broad public screener and configured penny/microcap filters.
 QUIK,QuickLogic Corporation Common Stock,9.34,175426075.0,130435.0,,1218262.9,NASDAQ,Technology,Semiconductors,,True,Matched broad public screener and configured penny/microcap filters.
 LMNR,Limoneira Co Common Stock,9.68,175517828.0,119291.0,,1154736.88,NASDAQ,Consumer Staples,Farming/Seeds/Milling,,True,Matched broad public screener and configured penny/microcap filters.
 VRA,Vera Bradley Inc. Common Stock,6.12,175574624.0,2107150.0,,12895758.0,NASDAQ,Consumer Discretionary,Apparel,,True,Matched broad public screener and configured penny/microcap filters.
+JILL,J. Jill Inc. Common Stock,11.95,175923168.0,644808.0,,7705455.6,NYSE,Consumer Discretionary,Apparel,,True,Matched broad public screener and configured penny/microcap filters.
 LTRX,Lantronix Inc. Common Stock,3.76,176510226.0,392701.0,,1476555.76,NASDAQ,Telecommunications,Computer Communications Equipment,,True,Matched broad public screener and configured penny/microcap filters.
 BRCC,BRC Inc. Class A Common Stock,7.06,176981068.0,57258.0,,404241.48,NYSE,Consumer Staples,Beverages (Production/Distribution),,True,Matched broad public screener and configured penny/microcap filters.
 RDCM,Radcom Ltd. Ordinary Shares,10.63,177419558.0,35135.0,,373485.05000000005,NASDAQ,Technology,Computer peripheral equipment,,True,Matched broad public screener and configured penny/microcap filters.
-JILL,J. Jill Inc. Common Stock,11.95,177612575.0,644808.0,,7705455.6,NYSE,Consumer Discretionary,Apparel,,True,Matched broad public screener and configured penny/microcap filters.
 VOGX,Vogenx Inc Common Stock,12.01,178409595.0,85704.0,,1029305.04,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 MSB,Mesabi Trust Common Stock,13.6,178432136.0,87882.0,,1195195.2,NYSE,Industrials,Precious Metals,,True,Matched broad public screener and configured penny/microcap filters.
 RUMBW,RUM Group Inc. Warrant,0.3599,178500380.0,88998.0,,32030.3802,NASDAQ,Technology,Computer Software: Programming Data Processing,,True,Matched broad public screener and configured penny/microcap filters.
@@ -3060,7 +3060,7 @@ OFIX,Orthofix Medical Inc. Common Stock (DE),5.755,234572655.0,472317.0,,2718184
 YSG,Yatsen Holding Limited American Depositary Shares each representing twenty (20) Class A Ordinary Shares,2.5,234663505.0,82817.0,,207042.5,NYSE,Consumer Discretionary,Package Goods/Cosmetics,,True,Matched broad public screener and configured penny/microcap filters.
 TMQ,Trilogy Metals Inc. Common Stock,1.295,234862766.0,1634663.0,,2116888.585,AMEX,Basic Materials,Precious Metals,,True,Matched broad public screener and configured penny/microcap filters.
 KWY,Kingsway Corporation Common Stock,8.15,235787650.0,101518.0,,827371.7000000001,NYSE,Finance,Property-Casualty Insurers,,True,Matched broad public screener and configured penny/microcap filters.
-KRUS,Kura Sushi USA Inc. Class A Common Stock,19.41,235903608.0,304520.0,,5910733.2,NASDAQ,Consumer Discretionary,Restaurants,,True,Matched broad public screener and configured penny/microcap filters.
+KRUS,Kura Sushi USA Inc. Class A Common Stock,19.41,235904190.0,304520.0,,5910733.2,NASDAQ,Consumer Discretionary,Restaurants,,True,Matched broad public screener and configured penny/microcap filters.
 XPOF,Xponential Fitness Inc. Class A Common Stock,4.79,236587680.0,651066.0,,3118606.14,NYSE,Consumer Discretionary,Services-Misc. Amusement & Recreation,,True,Matched broad public screener and configured penny/microcap filters.
 RMM,RiverNorth Managed Duration Municipal Income Fund Inc. Common Stock,11.99,236678140.0,191852.0,,2300305.48,NYSE,Finance,Trusts Except Educational Religious and Charitable,,True,Matched broad public screener and configured penny/microcap filters.
 AENT,Alliance Entertainment Holding Corporation Class A Common Stock,4.645,236800381.0,29942.0,,139080.59,NASDAQ,Consumer Discretionary,Durable Goods,,True,Matched broad public screener and configured penny/microcap filters.
@@ -3116,7 +3116,7 @@ RCKT,Rocket Pharmaceuticals Inc. Common Stock,2.315,258493555.0,998345.0,,231116
 GLSI,Greenwich LifeSciences Inc. Common Stock,17.66,259217153.0,164816.0,,2910650.56,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 BAK,Braskem SA ADR,0.6515,259690452.0,218201.0,,142157.9515,NYSE,Industrials,Major Chemicals,,True,Matched broad public screener and configured penny/microcap filters.
 EVI,EVI Industries Inc.  Common Stock,17.7,259843965.0,56338.0,,997182.6,AMEX,Consumer Discretionary,Other Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
-JACK,Jack In The Box Inc. Common Stock,13.555,259975818.0,1178253.0,,15971219.415,NASDAQ,Consumer Discretionary,Restaurants,,True,Matched broad public screener and configured penny/microcap filters.
+JACK,Jack In The Box Inc. Common Stock,13.555,261547236.0,1178253.0,,15971219.415,NASDAQ,Consumer Discretionary,Restaurants,,True,Matched broad public screener and configured penny/microcap filters.
 ULBI,Ultralife Corporation Common Stock,15.695,261605029.0,78250.0,,1228133.75,NASDAQ,Miscellaneous,Industrial Machinery/Components,,True,Matched broad public screener and configured penny/microcap filters.
 MEC,Mayville Engineering Company Inc. Common Stock,10.27,261895784.0,1053610.0,,10820574.7,NYSE,Industrials,Industrial Specialties,,True,Matched broad public screener and configured penny/microcap filters.
 EDIT,Editas Medicine Inc. Common Stock,1.705,263149270.0,1999035.0,,3408354.6750000003,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),,True,Matched broad public screener and configured penny/microcap filters.
@@ -3315,7 +3315,6 @@ BWAY,BrainsWay Ltd. American Depositary Shares,9.245,370996386.0,68948.0,,637424
 ECX,ECARX Holdings Inc. Class A Ordinary shares,0.978,372676664.0,3032557.0,,2965840.746,NASDAQ,Technology,EDP Services,,True,Matched broad public screener and configured penny/microcap filters.
 GILT,Gilat Satellite Networks Ltd. Ordinary Shares,4.94,372826483.0,657012.0,,3245639.2800000003,NASDAQ,Technology,Radio And Television Broadcasting And Communications Equipment,,True,Matched broad public screener and configured penny/microcap filters.
 GUT,Gabelli Utility Trust (The) Common Stock,5.08,372867067.0,219876.0,,1116970.08,NYSE,Finance,Trusts Except Educational Religious and Charitable,,True,Matched broad public screener and configured penny/microcap filters.
-ASPN,Aspen Aerogels Inc. Common Stock,4.505,374493613.0,2048137.0,,9226857.185,NYSE,Consumer Discretionary,RETAIL: Building Materials,,True,Matched broad public screener and configured penny/microcap filters.
 BLDP,Ballard Power Systems Inc. Common Shares,1.065,374502023.0,1934125.0,,2059843.125,NASDAQ,Energy,Industrial Machinery/Components,,True,Matched broad public screener and configured penny/microcap filters.
 GEVO,Gevo Inc. Common Stock,1.52,376011885.0,2414478.0,,3670006.56,NASDAQ,Industrials,Major Chemicals,,True,Matched broad public screener and configured penny/microcap filters.
 WYFI,WhiteFiber Inc. Ordinary Shares,8.34,377699843.0,1506012.0,,12560140.08,NASDAQ,Finance,Finance: Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
@@ -3333,7 +3332,6 @@ SDHC,Smith Douglas Homes Corp. Class A Common Stock,7.61,386650082.0,52878.0,,40
 CTNM,Contineum Therapeutics Inc. Class A Common Stock,9.85,386768258.0,246618.0,,2429187.3,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 CLB,Core Laboratories Inc. Common Stock,8.46,387664297.0,814219.0,,6888292.740000001,NYSE,Energy,Oilfield Services/Equipment,,True,Matched broad public screener and configured penny/microcap filters.
 MBUU,Malibu Boats Inc. Class A Common Stock,19.78,388742769.0,433469.0,,8574016.82,NASDAQ,Industrials,Marine Transportation,,True,Matched broad public screener and configured penny/microcap filters.
-PHOE,Phoenix Asia Holdings Limited Ordinary Shares,18.0,388800000.0,541.0,,9738.0,NASDAQ,Consumer Discretionary,Engineering & Construction,,True,Matched broad public screener and configured penny/microcap filters.
 PRAA,PRA Group Inc. Common Stock,10.33,389052675.0,590191.0,,6096673.03,NASDAQ,Finance,Finance Companies,,True,Matched broad public screener and configured penny/microcap filters.
 LAW,CS Disco Inc. Common Stock,5.93,389530605.0,334126.0,,1981367.18,NYSE,Technology,Computer Software: Prepackaged Software,,True,Matched broad public screener and configured penny/microcap filters.
 CD,Chaince Digital Holdings Inc. Ordinary Shares,3.55,390513490.0,711999.0,,2527596.4499999997,NASDAQ,Finance,Finance: Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
@@ -3379,6 +3377,7 @@ GRPN,Groupon Inc. Common Stock,10.55,422065494.0,1413008.0,,14907234.4,NASDAQ,Co
 LPTH,LightPath Technologies Inc. Class A Common Stock,6.03,422630797.0,1623279.0,,9788372.370000001,NASDAQ,Technology,Semiconductors,,True,Matched broad public screener and configured penny/microcap filters.
 FPI,Farmland Partners Inc. Common Stock,10.08,423140377.0,1045407.0,,10537702.56,NYSE,Real Estate,Real Estate Investment Trusts,,True,Matched broad public screener and configured penny/microcap filters.
 RXT,Rackspace Technology Inc. Common Stock,1.61,423508658.0,2886170.0,,4646733.7,NASDAQ,Technology,Computer Software: Programming Data Processing,,True,Matched broad public screener and configured penny/microcap filters.
+ASPN,Aspen Aerogels Inc. Common Stock,4.505,424048613.0,2048137.0,,9226857.185,NYSE,Consumer Discretionary,RETAIL: Building Materials,,True,Matched broad public screener and configured penny/microcap filters.
 YDES,YD Bio Limited Ordinary Shares,5.99,424279763.0,13380.0,,80146.2,NASDAQ,Health Care,Medical Specialities,,True,Matched broad public screener and configured penny/microcap filters.
 CHCT,Community Healthcare Trust Incorporated Common Stock,14.79,425055475.0,188364.0,,2785903.56,NYSE,Real Estate,Real Estate Investment Trusts,,True,Matched broad public screener and configured penny/microcap filters.
 GOOD,Gladstone Commercial Corporation Real Estate Investment Trust,8.75,425074353.0,465678.0,,4074682.5,NASDAQ,Real Estate,Real Estate,,True,Matched broad public screener and configured penny/microcap filters.
@@ -3428,7 +3427,6 @@ WTI,W&T Offshore Inc. Common Stock,2.94,455392194.0,2715517.0,,7983619.979999999
 ATER,Aterian Inc. Common Stock,1.74,455675414.0,384117.0,,668363.58,NASDAQ,Consumer Discretionary,Home Furnishings,,True,Matched broad public screener and configured penny/microcap filters.
 NMCO,Nuveen Municipal Credit Opportunities Fund Common Shares,8.32,455698664.0,675921.0,,5623662.72,NYSE,Finance,Finance/Investors Services,,True,Matched broad public screener and configured penny/microcap filters.
 RZLV,Rezolve AI PLC Ordinary Shares,1.14,456446613.0,7128509.0,,8126500.259999999,NASDAQ,Technology,Computer Software: Programming Data Processing,,True,Matched broad public screener and configured penny/microcap filters.
-SWRD,Stewards Inc Common Stock,2.08,457336518.0,906012.0,,1884504.96,NASDAQ,Finance,Finance Companies,,True,Matched broad public screener and configured penny/microcap filters.
 CWH,Camping World Holdings Inc. Class A Common Stock,4.44,458905488.0,1276525.0,,5667771.000000001,NYSE,Consumer Discretionary,Retail-Auto Dealers and Gas Stations,,True,Matched broad public screener and configured penny/microcap filters.
 LWLG,Lightwave Logic Inc. Common Stock,2.97,458991641.0,2048855.0,,6085099.350000001,NASDAQ,Industrials,Containers/Packaging,,True,Matched broad public screener and configured penny/microcap filters.
 MTC,MMTec Inc. Common Shares,4.62,460095687.0,56473.0,,260905.26,NASDAQ,Technology,Computer Software: Prepackaged Software,,True,Matched broad public screener and configured penny/microcap filters.
@@ -3442,6 +3440,7 @@ HUYA,HUYA Inc. American depositary shares each  representing one Class A ordinar
 VALN,Valneva SE American Depositary Shares,4.91,465888389.0,13020.0,,63928.200000000004,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),,True,Matched broad public screener and configured penny/microcap filters.
 ZOAR,Zoar Limited Ordinary Shares,2.61,466318260.0,40355.0,,105326.54999999999,AMEX,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 EVH,Evolent Health Inc Class A Common Stock,4.135,467691321.0,1400863.0,,5792568.505,NYSE,Consumer Discretionary,Other Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
+CDLR,Cadeler plc Ordinary Shares,5.28,469134389.0,100671.0,,531542.88,NYSE,Consumer Discretionary,Marine Transportation,,True,Matched broad public screener and configured penny/microcap filters.
 TITN,Titan Machinery Inc. Common Stock,19.96,469735347.0,145190.0,,2897992.4,NASDAQ,Consumer Discretionary,Other Specialty Stores,,True,Matched broad public screener and configured penny/microcap filters.
 CERS,Cerus Corporation Common Stock,2.33,470553249.0,1648734.0,,3841550.22,NASDAQ,Health Care,Medical/Dental Instruments,,True,Matched broad public screener and configured penny/microcap filters.
 BBCP,Concrete Pumping Holdings Inc. Common Stock,9.36,471682411.0,76890.0,,719690.3999999999,NASDAQ,Consumer Discretionary,Engineering & Construction,,True,Matched broad public screener and configured penny/microcap filters.
@@ -3494,7 +3493,6 @@ OPFI,OppFi Inc. Class A Common Stock,5.985,507106303.0,639476.0,,3827263.8600000
 TBLA,Taboola.com Ltd. Ordinary Shares,1.905,507250638.0,2150666.0,,4097018.73,NASDAQ,Technology,Computer Software: Programming Data Processing,,True,Matched broad public screener and configured penny/microcap filters.
 NFGC,New Found Gold Corp Common Shares,1.315,507498956.0,1072840.0,,1410784.5999999999,AMEX,Basic Materials,Precious Metals,,True,Matched broad public screener and configured penny/microcap filters.
 IQ,iQIYI Inc. American Depositary Shares,0.5269,508471533.0,12384978.0,,6525644.9082,NASDAQ,Consumer Discretionary,Consumer Electronics/Video Chains,,True,Matched broad public screener and configured penny/microcap filters.
-CDLR,Cadeler plc Ordinary Shares,5.28,509471619.0,100671.0,,531542.88,NYSE,Consumer Discretionary,Marine Transportation,,True,Matched broad public screener and configured penny/microcap filters.
 NDMO,Nuveen Dynamic Municipal Opportunities Fund Common Shares of Beneficial Interest,8.61,511995665.0,573049.0,,4933951.89,NYSE,Finance,Trusts Except Educational Religious and Charitable,,True,Matched broad public screener and configured penny/microcap filters.
 KOPN,Kopin Corporation Common Stock,2.775,516165579.0,2456336.0,,6816332.399999999,NASDAQ,Technology,Semiconductors,,True,Matched broad public screener and configured penny/microcap filters.
 RMR,The RMR Group Inc. Class A Common Stock,16.03,516244948.0,132010.0,,2116120.3000000003,NASDAQ,Consumer Discretionary,Professional Services,,True,Matched broad public screener and configured penny/microcap filters.
@@ -3507,6 +3505,7 @@ MYGN,Myriad Genetics Inc. Common Stock,5.44,521816746.0,792244.0,,4309807.36,NAS
 DBVT,DBV Technologies S.A. American Depositary Shares,8.3,521885416.0,773557.0,,6420523.100000001,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),,True,Matched broad public screener and configured penny/microcap filters.
 MATV,Mativ Holdings Inc. Common Stock,9.46,522116292.0,366590.0,,3467941.4000000004,NYSE,Basic Materials,Paper,,True,Matched broad public screener and configured penny/microcap filters.
 FENC,Fennec Pharmaceuticals Inc. Common Stock,14.8,522515732.0,260545.0,,3856066.0,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),,True,Matched broad public screener and configured penny/microcap filters.
+PHOE,Phoenix Asia Holdings Limited Ordinary Shares,18.0,523800000.0,541.0,,9738.0,NASDAQ,Consumer Discretionary,Engineering & Construction,,True,Matched broad public screener and configured penny/microcap filters.
 NCDL,Nuveen Churchill Direct Lending Corp. Common Stock,10.67,523990587.0,295968.0,,3157978.56,NYSE,,,,True,Matched broad public screener and configured penny/microcap filters.
 AGCC,Agencia Comercial Spirits Ltd Class A Ordinary Shares,9.21,527608665.0,506506.0,,4664920.260000001,NASDAQ,Consumer Staples,Beverages (Production/Distribution),,True,Matched broad public screener and configured penny/microcap filters.
 BRCB,Black Rock Coffee Bar Inc. Class A Common Stock,10.56,529575985.0,283612.0,,2994942.72,NASDAQ,Consumer Discretionary,Restaurants,,True,Matched broad public screener and configured penny/microcap filters.
@@ -3520,8 +3519,8 @@ ELMT,The Elmet Group Co. Common Stock,17.43,534420219.0,259495.0,,4522997.85,NAS
 QDEL,QuidelOrtho Corporation Common Stock,7.79,534492061.0,3799639.0,,29599187.81,NASDAQ,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances,,True,Matched broad public screener and configured penny/microcap filters.
 DC,Dakota Gold Corp. Common Stock,3.985,534778157.0,1094512.0,,4361630.32,AMEX,Basic Materials,Metal Mining,,True,Matched broad public screener and configured penny/microcap filters.
 NRGV,Energy Vault Holdings Inc. Common Stock,2.905,535770794.0,2725061.0,,7916302.204999999,NYSE,Miscellaneous,Industrial Machinery/Components,,True,Matched broad public screener and configured penny/microcap filters.
-BNED,Barnes & Noble Education Inc Common Stock,15.565,539560414.0,684651.0,,10656592.815,NYSE,Consumer Discretionary,Other Specialty Stores,,True,Matched broad public screener and configured penny/microcap filters.
 EVO,Evotec SE American Depositary Shares,1.52,540748457.0,84843.0,,128961.36,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
+BNED,Barnes & Noble Education Inc Common Stock,15.565,541061549.0,684651.0,,10656592.815,NYSE,Consumer Discretionary,Other Specialty Stores,,True,Matched broad public screener and configured penny/microcap filters.
 ZVRA,Zevra Therapeutics Inc. Common Stock,9.13,543277190.0,471638.0,,4306054.94,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 SHEN,Shenandoah Telecommunications Co Common Stock,9.815,543413865.0,409457.0,,4018820.4549999996,NASDAQ,Telecommunications,Telecommunications Equipment,,True,Matched broad public screener and configured penny/microcap filters.
 GAU,Galiano Gold Inc.,2.075,543762942.0,1403343.0,,2911936.725,AMEX,Industrials,Mining & Quarrying of Nonmetallic Minerals (No Fuels),,True,Matched broad public screener and configured penny/microcap filters.
@@ -3542,7 +3541,6 @@ AVR,Anteris Technologies Global Corp. Common Stock,5.705,556200012.0,563988.0,,3
 PZZA,Papa John's International Inc. Common Stock,16.885,556248330.0,1608933.0,,27166833.705000002,NASDAQ,Consumer Discretionary,Restaurants,,True,Matched broad public screener and configured penny/microcap filters.
 BW,Babcock & Wilcox Enterprises Inc. Common Stock,3.825,556330958.0,3567993.0,,13647573.225000001,NYSE,Industrials,Building Products,,True,Matched broad public screener and configured penny/microcap filters.
 SLRC,SLR Investment Corp. Common Stock,10.37,556564454.0,497409.0,,5158131.33,NASDAQ,Finance,Finance/Investors Services,,True,Matched broad public screener and configured penny/microcap filters.
-WOOF,Petco Health and Wellness Company Inc. Class A Common Stock,1.745,557178500.0,14927132.0,,26047845.34,NASDAQ,Consumer Discretionary,Other Specialty Stores,,True,Matched broad public screener and configured penny/microcap filters.
 MOBI,Mobia Medical Inc. Common Stock,16.74,557909247.0,137177.0,,2296342.98,NASDAQ,Health Care,Medical/Dental Instruments,,True,Matched broad public screener and configured penny/microcap filters.
 NUAI,New Era Energy & Digital Inc. Common Stock,3.985,560169318.0,19705855.0,,78527832.175,NASDAQ,Energy,Oil & Gas Production,,True,Matched broad public screener and configured penny/microcap filters.
 GPRK,Geopark Ltd Common Shares,8.64,560699306.0,390465.0,,3373617.6,NYSE,Energy,Oil & Gas Production,,True,Matched broad public screener and configured penny/microcap filters.
@@ -3556,6 +3554,7 @@ BLZE,Backblaze Inc. Class A Common Stock,8.96,566272000.0,1641852.0,,14710993.92
 DSGN,Design Therapeutics Inc. Common Stock,8.85,566721078.0,691206.0,,6117173.1,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 ACRS,Aclaris Therapeutics Inc. Common Stock,3.58,567831493.0,1051276.0,,3763568.08,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 RMT,Royce Micro-Cap Trust Inc. Common Stock,12.28,568184634.0,195282.0,,2398062.96,NYSE,Finance,Investment Managers,,True,Matched broad public screener and configured penny/microcap filters.
+WOOF,Petco Health and Wellness Company Inc. Class A Common Stock,1.745,568677546.0,14927132.0,,26047845.34,NASDAQ,Consumer Discretionary,Other Specialty Stores,,True,Matched broad public screener and configured penny/microcap filters.
 EDN,Empresa Distribuidora Y Comercializadora Norte S.A. (Edenor) American Depositary Shares,12.635,571644319.0,114726.0,,1449563.01,NYSE,Utilities,Electric Utilities: Central,,True,Matched broad public screener and configured penny/microcap filters.
 VINP,Vinci Compass Investments Ltd. Class A Common Shares,8.76,573097578.0,50229.0,,440006.04,NASDAQ,Finance,Investment Managers,,True,Matched broad public screener and configured penny/microcap filters.
 FOF,Cohen & Steers Closed-End Opportunity Fund Inc. Common Stock,11.67,573447789.0,152364.0,,1778087.88,NYSE,Finance,Investment Managers,,True,Matched broad public screener and configured penny/microcap filters.
@@ -3588,6 +3587,7 @@ DLY,DoubleLine Yield Opportunities Fund Common Shares of Beneficial Interest,12.
 SPT,Sprout Social Inc Class A Common Stock,10.29,605460163.0,823297.0,,8471726.129999999,NASDAQ,Technology,Computer Software: Prepackaged Software,,True,Matched broad public screener and configured penny/microcap filters.
 IVR,INVESCO MORTGAGE CAPITAL INC Common Stock,5.555,606070954.0,3453275.0,,19182942.625,NYSE,Real Estate,Real Estate Investment Trusts,,True,Matched broad public screener and configured penny/microcap filters.
 SVC,Service Properties Trust Common Shares of Beneficial Interest,4.675,606880011.0,1343763.0,,6282092.024999999,NASDAQ,Real Estate,Real Estate Investment Trusts,,True,Matched broad public screener and configured penny/microcap filters.
+SWRD,Stewards Inc Common Stock,2.08,607286948.0,906012.0,,1884504.96,NASDAQ,Finance,Finance Companies,,True,Matched broad public screener and configured penny/microcap filters.
 NWCL,newcleo plc Ordinary Shares,2.165,609523167.0,399891.0,,865764.015,NASDAQ,Industrials,Metal Fabrications,,True,Matched broad public screener and configured penny/microcap filters.
 PFLT,PennantPark Floating Rate Capital Ltd. Common Stock,6.15,610190060.0,912669.0,,5612914.350000001,NYSE,Finance,Finance: Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
 TIPT,Tiptree Inc. Common Stock,16.8,611944973.0,276804.0,,4650307.2,NASDAQ,Finance,Property-Casualty Insurers,,True,Matched broad public screener and configured penny/microcap filters.
@@ -3633,13 +3633,13 @@ PSEC,Prospect Capital Corporation Common Stock,1.175,668415275.0,4415543.0,,5188
 CARS,Cars.com Inc. Common Stock ,12.84,668655159.0,711072.0,,9130164.48,NYSE,Technology,EDP Services,,True,Matched broad public screener and configured penny/microcap filters.
 BHFAP,Brighthouse Financial Inc. Depositary Shares 6.6% Non-Cumulative Preferred Stock Series A,11.64,669442637.0,151483.0,,1763262.12,NASDAQ,Finance,Life Insurance,,True,Matched broad public screener and configured penny/microcap filters.
 GDRX,GoodRx Holdings Inc. Class A Common Stock,1.95,671466272.0,3122146.0,,6088184.7,NASDAQ,Technology,EDP Services,,True,Matched broad public screener and configured penny/microcap filters.
-KURA,Kura Oncology Inc. Common Stock,7.32,672552040.0,1006882.0,,7370376.24,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 ADIG,ADI Global Distribution Inc. Common Stock,8.85,672619072.0,678444.0,,6004229.399999999,NYSE,Industrials,Wholesale Distributors,,True,Matched broad public screener and configured penny/microcap filters.
 CPAC,Cementos Pacasmayo S.A.A. American Depositary Shares (Each representing five Common Shares),7.94,673103099.0,86922.0,,690160.68,NYSE,Industrials,Building Materials,,True,Matched broad public screener and configured penny/microcap filters.
 GOOS,Canada Goose Holdings Inc. Subordinate Voting Shares,7.14,674911949.0,1164177.0,,8312223.779999999,NYSE,Consumer Discretionary,Apparel,,True,Matched broad public screener and configured penny/microcap filters.
 APMD,Apnimed Inc. Common Stock,16.24,676083851.0,425356.0,,6907781.4399999995,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 CLYM,Climb Bio Inc. Common Stock,11.53,677251192.0,703715.0,,8113833.949999999,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 DCTH,Delcath Systems Inc. Common Stock,19.53,679410968.0,290803.0,,5679382.590000001,NASDAQ,Health Care,Medical/Dental Instruments,,True,Matched broad public screener and configured penny/microcap filters.
+KURA,Kura Oncology Inc. Common Stock,7.32,680335484.0,1006882.0,,7370376.24,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 OABI,OmniAb Inc. Common Stock,4.665,680438383.0,912952.0,,4258921.08,NASDAQ,Health Care,Biotechnology: Commercial Physical & Biological Resarch,,True,Matched broad public screener and configured penny/microcap filters.
 POET,POET Technologies Inc. Common Shares,3.91,681184314.0,7068035.0,,27636016.85,NASDAQ,Technology,Semiconductors,,True,Matched broad public screener and configured penny/microcap filters.
 SGHT,Sight Sciences Inc. Common Stock,12.29,683065627.0,237758.0,,2922045.82,NASDAQ,Health Care,Medical/Dental Instruments,,True,Matched broad public screener and configured penny/microcap filters.
@@ -3656,11 +3656,10 @@ RSVR,Reservoir Media Inc. Common Stock,10.52,694439160.0,72432.0,,761984.64,NASD
 LTGO,Latigo Biotherapeutics Inc. Common Stock,10.49,695480150.0,425664.0,,4465215.36,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 SABR,Sabre Corporation Common Stock,1.725,696535578.0,4390713.0,,7573979.925000001,NASDAQ,Technology,Computer Software: Programming Data Processing,,True,Matched broad public screener and configured penny/microcap filters.
 TXO,TXO Partners L.P. Common Units Representing Limited Partner Interests,12.605,698901960.0,153784.0,,1938447.32,NYSE,Energy,Oil & Gas Production,,True,Matched broad public screener and configured penny/microcap filters.
+DAKT,Daktronics Inc. Common Stock,14.6,699206191.0,3827403.0,,55880083.8,NASDAQ,Consumer Discretionary,Miscellaneous manufacturing industries,,True,Matched broad public screener and configured penny/microcap filters.
 SMWB,Similarweb Ltd. Ordinary Shares,7.82,700943510.0,469160.0,,3668831.2,NYSE,Technology,Computer Software: Programming Data Processing,,True,Matched broad public screener and configured penny/microcap filters.
-DAKT,Daktronics Inc. Common Stock,14.6,702152690.0,3827403.0,,55880083.8,NASDAQ,Consumer Discretionary,Miscellaneous manufacturing industries,,True,Matched broad public screener and configured penny/microcap filters.
 BUUU,BUUU Group Limited Class A Ordinary Share,3.545,704675100.0,113463.0,,402226.335,NASDAQ,Consumer Discretionary,Services-Misc. Amusement & Recreation,,True,Matched broad public screener and configured penny/microcap filters.
 TLS,Telos Corporation Common Stock,9.59,705181192.0,1096340.0,,10513900.6,NASDAQ,Technology,EDP Services,,True,Matched broad public screener and configured penny/microcap filters.
-BBTX,Bambusa Therapeutics Inc. Common stock,17.48,705962575.0,179241.0,,3133132.68,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),,True,Matched broad public screener and configured penny/microcap filters.
 NPKI,NPK International Inc. Common Stock,8.42,706632679.0,589591.0,,4964356.22,NYSE,Industrials,Misc Corporate Leasing Services,,True,Matched broad public screener and configured penny/microcap filters.
 LXU,LSB Industries Inc. Common Stock,9.825,707426233.0,647095.0,,6357708.375,NYSE,Basic Materials,Major Chemicals,,True,Matched broad public screener and configured penny/microcap filters.
 INMD,InMode Ltd. Ordinary Shares,12.315,707875707.0,546254.0,,6727118.01,NASDAQ,Health Care,Biotechnology: Electromedical & Electrotherapeutic Apparatus,,True,Matched broad public screener and configured penny/microcap filters.
@@ -3695,6 +3694,7 @@ PAYS,Paysign Inc. Common Stock,13.25,753319926.0,1236637.0,,16385440.25,NASDAQ,T
 GTN,Gray Media Inc. Common Stock,7.33,754875527.0,2066745.0,,15149240.85,NYSE,Industrials,Broadcasting,,True,Matched broad public screener and configured penny/microcap filters.
 TRON,Tron Inc. Common Stock,1.595,756719142.0,1212817.0,,1934443.115,NASDAQ,Finance,Finance: Consumer Services,,True,Matched broad public screener and configured penny/microcap filters.
 LAES,SEALSQ Corp Ordinary Shares,3.3702,756814862.0,65347331.0,,220233574.9362,NASDAQ,Technology,Semiconductors,,True,Matched broad public screener and configured penny/microcap filters.
+BV,BrightView Holdings Inc. Common Stock,9.33,757596000.0,1279793.0,,11940468.69,NYSE,Consumer Staples,Farming/Seeds/Milling,,True,Matched broad public screener and configured penny/microcap filters.
 ARDX,Ardelyx Inc. Common Stock,3.015,757888247.0,4726193.0,,14249471.895000001,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 INR,Infinity Natural Resources Inc. Class A Common Stock,11.98,759798651.0,277303.0,,3322089.94,NYSE,Energy,Oil & Gas Production,,True,Matched broad public screener and configured penny/microcap filters.
 KBDC,Kayne Anderson BDC Inc. Common Stock,11.555,760371679.0,853844.0,,9866167.42,NYSE,,,,True,Matched broad public screener and configured penny/microcap filters.
@@ -3747,7 +3747,6 @@ RERE,ATRenew Inc. American Depositary Shares (every three of which representing 
 IAM,Iambic Therapeutics Inc. Common Stock,17.2499,844104502.0,470241.0,,8111610.2259,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),,True,Matched broad public screener and configured penny/microcap filters.
 SIGIP,Selective Insurance Group Inc. Depositary Shares each representing a 1/1000th interest in a share of 4.60% Non-Cumulative Preferred Stock Series B,14.4,849545698.0,7488.0,,107827.2,NASDAQ,Finance,Property-Casualty Insurers,,True,Matched broad public screener and configured penny/microcap filters.
 AI,C3.ai Inc. Class A Common Stock,5.2899,850509360.0,6831273.0,,36136751.0427,NYSE,Technology,Computer Software: Prepackaged Software,,True,Matched broad public screener and configured penny/microcap filters.
-BV,BrightView Holdings Inc. Common Stock,9.33,850896000.0,1279793.0,,11940468.69,NYSE,Consumer Staples,Farming/Seeds/Milling,,True,Matched broad public screener and configured penny/microcap filters.
 SVRA,Savara Inc. Common Stock,3.86,851606752.0,2779453.0,,10728688.58,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 ODTX,Odyssey Therapeutics Inc. Common Stock,17.77,854166174.0,197196.0,,3504172.92,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),,True,Matched broad public screener and configured penny/microcap filters.
 FMN,Federated Hermes Premier Municipal Income Fund,9.95,858235758.0,235674.0,,2344956.3,NYSE,Finance,Investment Managers,,True,Matched broad public screener and configured penny/microcap filters.
@@ -3786,6 +3785,7 @@ TUYA,Tuya Inc. American Depositary Shares each representing one Class A Ordinary
 AKTS,Aktis Oncology Inc. Common stock,16.125,899740251.0,163646.0,,2638791.75,NASDAQ,Health Care,Biotechnology: Pharmaceutical Preparations,,True,Matched broad public screener and configured penny/microcap filters.
 PTA,Cohen & Steers Tax-Advantaged Preferred Securities and Income Fund Common Shares of Beneficial Interest,16.36,904273757.0,568423.0,,9299400.28,NYSE,Finance,Trusts Except Educational Religious and Charitable,,True,Matched broad public screener and configured penny/microcap filters.
 IMTX,Immatics N.V. Ordinary Shares,6.05,905271640.0,503196.0,,3044335.8,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),,True,Matched broad public screener and configured penny/microcap filters.
+BBTX,Bambusa Therapeutics Inc. Common stock,17.48,908518158.0,179241.0,,3133132.68,NASDAQ,Health Care,Biotechnology: Biological Products (No Diagnostic Substances),,True,Matched broad public screener and configured penny/microcap filters.
 CFFN,Capitol Federal Financial Inc. Common Stock,7.42,910185897.0,942044.0,,6989966.4799999995,NASDAQ,Finance,Savings Institutions,,True,Matched broad public screener and configured penny/microcap filters.
 COUR,Coursera Inc. Common Stock,3.6,911880000.0,6568283.0,,23645818.8,NYSE,Technology,Computer Software: Prepackaged Software,,True,Matched broad public screener and configured penny/microcap filters.
 ORC,Orchid Island Capital Inc. Common Stock,5.185,912693566.0,8494012.0,,44041452.22,NYSE,Real Estate,Real Estate Investment Trusts,,True,Matched broad public screener and configured penny/microcap filters.
