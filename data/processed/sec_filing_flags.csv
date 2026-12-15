@@ -38,7 +38,7 @@ BGM,0001779578,BGM Group Ltd. Class A Ordinary Shares,0,0,False,False,False,Fals
 BGMS,0001130166,Bio Green Med Solution Inc. Common Stock,8,5,False,True,True,False,False,True,25-NSE,2026-12-07,5099,"Wholesale-Durable Goods, NEC",financing_or_registration_activity
 BIAF,0001712762,bioAffinity Technologies Inc. Common Stock,19,13,False,True,True,True,True,True,8-K,2026-12-08,8731,Services-Commercial Physical & Biological Research,financing_or_registration_activity
 BIYA,0001944712,Baiya International Group Inc Class A Ordinary Shares,2,1,False,False,False,False,False,False,EFFECT,2026-12-10,7361,Services-Employment Agencies,recent_other_activity
-BPRE,0001551047,Bluerock Private Real Estate Fund Common Shares of Beneficial Interest,11,0,False,False,False,False,False,False,N-CEN,2026-12-14,,,recent_other_activity
+BPRE,0001551047,Bluerock Private Real Estate Fund Common Shares of Beneficial Interest,12,0,False,False,False,False,False,False,24F-2NT,2026-12-15,,,recent_other_activity
 BRN,0000010048,Barnwell Industries Inc. Common Stock,7,1,False,False,True,False,False,False,8-K,2026-12-03,1311,Crude Petroleum & Natural Gas,recent_event_activity
 BTTC,0002034400,Black Titan Corporation Ordinary Shares,6,0,False,False,False,False,False,False,6-K,2026-12-02,7371,Services-Computer Programming Services,recent_other_activity
 CAPS,0000887151,Capstone Holding Corp. Common Stock,12,4,False,True,True,False,False,False,8-K,2026-12-14,5030,Wholesale-Lumber & Other Construction Materials,recent_event_activity
@@ -50,7 +50,7 @@ CHSN,0001825349,Chanson International Holding Class A Ordinary Shares,2,0,False,
 CHW,0001396277,Calamos Global Dynamic Income Fund Common Stock,1,0,False,False,False,False,False,False,40-17G/A,2026-12-07,,,recent_other_activity
 CIIT,0001557798,Tianci International Inc. Common Stock,5,5,True,True,True,False,False,False,8-K,2026-12-14,3576,Computer Communications Equipment,recent_event_activity
 CING,0001862150,Cingulate Inc. Common Stock,7,4,False,True,True,False,False,True,4,2026-12-10,2834,Pharmaceutical Preparations,financing_or_registration_activity
-CISS,0001951067,C3is Inc. Common Stock,19,9,False,False,False,False,False,True,SCHEDULE 13G,2026-11-24,4412,Deep Sea Foreign Transportation of  Freight,financing_or_registration_activity
+CISS,0001951067,C3is Inc. Common Stock,23,12,False,False,False,False,False,True,424B3,2026-12-15,4412,Deep Sea Foreign Transportation of  Freight,financing_or_registration_activity
 CKX,0000352955,CKX Lands Inc. Common Stock,12,3,False,True,True,False,False,False,DEFA14A,2026-11-30,1311,Crude Petroleum & Natural Gas,recent_event_activity
 CLDI,0001855485,Calidi Biotherapeutics Inc. Common Stock,3,3,False,True,True,False,False,False,8-K,2026-12-11,2836,"Biological Products, (No Diagnostic Substances)",recent_event_activity
 CLM,0000814083,Cornerstone Strategic Investment Fund Inc. Common Shares,1,0,False,False,False,False,False,False,NPORT-P,2026-11-20,,,recent_other_activity
@@ -112,7 +112,7 @@ HBIO,0001123494,Harvard Bioscience Inc. Common Stock,3,3,False,True,True,False,F
 HCAI,0001958399,Huachen AI Parking Management Technology Holding Co. Ltd. Class A Ordinary Shares,1,0,False,False,False,False,False,False,6-K,2026-11-03,3990,Miscellaneous Manufacturing Industries,recent_other_activity
 HCWB,0001828673,HCW Biologics Inc. Common Stock,6,4,False,True,True,False,False,False,8-K,2026-11-20,2834,Pharmaceutical Preparations,recent_event_activity
 HPAI,0002001699,Helport AI Limited Ordinary Shares,4,0,False,False,False,False,False,False,6-K,2026-12-09,7372,Services-Prepackaged Software,recent_other_activity
-HUBC,0001905660,Hub Cyber Security Ltd.,6,0,False,False,False,False,False,False,6-K,2026-12-09,3576,Computer Communications Equipment,recent_other_activity
+HUBC,0001905660,Hub Cyber Security Ltd.,12,0,False,False,False,False,False,False,4,2026-12-15,3576,Computer Communications Equipment,recent_other_activity
 HUMA,0001818382,Humacyte Inc.,4,3,False,True,True,False,False,False,4,2026-12-10,2836,"Biological Products, (No Diagnostic Substances)",recent_event_activity
 HYAC,0002111838,Haymaker Acquisition Corp V Class A Ordinary Shares,7,2,False,True,True,False,False,False,SCHEDULE 13G,2026-11-16,6770,Blank Checks,recent_event_activity
 HYT,0001222401,Blackrock Corporate High Yield Fund Inc. Common Stock,1,0,False,False,False,False,False,False,NPORT-P,2026-11-25,,,recent_other_activity
