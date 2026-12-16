@@ -22,7 +22,7 @@ APXTW,0002079253,Apex Treasury Corporation Warrants,3,1,False,True,False,False,F
 ARTL,0001621221,Artelo Biosciences Inc. Common Stock,1,1,False,True,False,False,False,False,10-Q,2026-11-12,2834,Pharmaceutical Preparations,recent_periodic_reporting
 ASBP,0001847345,Aspire-Lakewood Holdings Inc. Common Stock,9,4,False,True,True,False,False,False,8-K,2026-12-07,2834,Pharmaceutical Preparations,recent_event_activity
 ATRA,0001604464,Atara Biotherapeutics Inc. Common Stock,8,4,False,True,True,False,True,True,EFFECT,2026-12-10,2836,"Biological Products, (No Diagnostic Substances)",financing_or_registration_activity
-AUUD,0001554818,Auddia Inc. Common Stock,10,6,False,True,True,True,False,False,EFFECT,2026-12-15,7374,Services-Computer Processing & Data Preparation,financing_or_registration_activity
+AUUD,0001554818,Auddia Inc. Common Stock,12,8,False,True,True,True,False,True,424B4,2026-12-16,7374,Services-Computer Processing & Data Preparation,financing_or_registration_activity
 AVAT,0002092446,Avalanche Treasury Corporation Class A Common Stock,6,6,False,True,True,False,False,True,8-K,2026-12-16,6199,Finance Services,financing_or_registration_activity
 BACC,0002059654,Blue Acquisition Corp. Class A Ordinary Shares,13,5,False,True,True,False,False,False,8-K,2026-12-02,6770,Blank Checks,recent_event_activity
 BACCR,0002059654,Blue Acquisition Corp. Right ,13,5,False,True,True,False,False,False,8-K,2026-12-02,6770,Blank Checks,recent_event_activity
@@ -48,7 +48,7 @@ CETX,0001435064,Cemtrex Inc. Common Stock,3,1,False,False,True,False,False,False
 CGTL,0001967822,Creative Global Technology Holdings Limited Class A Ordinary Shares,1,1,False,False,False,False,False,False,F-1,2026-11-13,5045,Wholesale-Computers & Peripheral Equipment & Software,recent_other_activity
 CHSN,0001825349,Chanson International Holding Class A Ordinary Shares,2,0,False,False,False,False,False,False,6-K,2026-12-10,2000,Food and Kindred Products,recent_other_activity
 CHW,0001396277,Calamos Global Dynamic Income Fund Common Stock,1,0,False,False,False,False,False,False,40-17G/A,2026-12-07,,,recent_other_activity
-CIIT,0001557798,Tianci International Inc. Common Stock,5,5,True,True,True,False,False,False,8-K,2026-12-14,3576,Computer Communications Equipment,recent_event_activity
+CIIT,0001557798,Tianci International Inc. Common Stock,6,6,True,True,True,False,False,False,8-K,2026-12-16,3576,Computer Communications Equipment,recent_event_activity
 CING,0001862150,Cingulate Inc. Common Stock,10,4,False,True,True,False,False,True,4,2026-12-15,2834,Pharmaceutical Preparations,financing_or_registration_activity
 CISS,0001951067,C3is Inc. Common Stock,23,12,False,False,False,False,False,True,424B3,2026-12-15,4412,Deep Sea Foreign Transportation of  Freight,financing_or_registration_activity
 CKX,0000352955,CKX Lands Inc. Common Stock,12,3,False,True,True,False,False,False,DEFA14A,2026-11-30,1311,Crude Petroleum & Natural Gas,recent_event_activity
