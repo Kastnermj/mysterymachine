@@ -1,64 +1,52 @@
-2026-12-17 18:38:33,444 | INFO | contrarian_flow_engine | Starting Contrarian Flow Engine pipeline
+2026-12-17 20:56:30,094 | INFO | contrarian_flow_engine | Starting Contrarian Flow Engine pipeline
 [  5%] Starting research engine
 [ 10%] Building broad 10-bagger candidate universe
-2026-12-17 18:38:33,445 | INFO | contrarian_flow_engine | Building starting universe
-2026-12-17 18:38:33,449 | INFO | contrarian_flow_engine | Loaded seed universe from /home/runner/work/mysterymachine/mysterymachine/data/raw/seed_universe.csv
-2026-12-17 18:38:33,451 | INFO | contrarian_flow_engine | Loaded ticker metadata from /home/runner/work/mysterymachine/mysterymachine/data/raw/ticker_metadata.csv
-2026-12-17 18:38:33,452 | INFO | contrarian_flow_engine | Loaded 65 configured tickers
-2026-12-17 18:38:33,461 | INFO | contrarian_flow_engine | Combined starting universe has 66 unique tickers
-2026-12-17 18:38:53,500 | WARNING | contrarian_flow_engine | Nasdaq screener fetch failed for nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)
-2026-12-17 18:39:13,542 | WARNING | contrarian_flow_engine | Nasdaq screener fetch failed for nyse: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)
-2026-12-17 18:39:33,575 | WARNING | contrarian_flow_engine | Nasdaq screener fetch failed for amex: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)
-2026-12-17 18:39:33,576 | WARNING | contrarian_flow_engine | Broad Nasdaq screener source returned no rows; using seed/config universe only
-2026-12-17 18:39:33,583 | INFO | contrarian_flow_engine | Applied hard price/market-cap/exchange filters: 66 -> 65 rows
-2026-12-17 18:39:34,027 | WARNING | contrarian_flow_engine | Yahoo quote enrichment failed without blocking universe build: [Errno 36] File name too long: '/home/runner/work/mysterymachine/mysterymachine/data/cache/yahoo_quote_ABEV_ADTX_AGRI_AMTX_AQMS_AREB_ASRT_ATOS_AULT_BBAI_BNGO_BTBT_CENN_CGTX_CLIR_CLNE_CRKN_CTMX_EOSE_FCEL_FFIE_FUBO_GERN_GOSS_GRAB_HITI_HIVE_HUMA_IDEX_INDI_INVZ_KULR_LAZR_LIDR_LUMN_MESA_MVIS_NKLA_NNDM_OPEN_OPTT_ORGN_PLUG_POWW_PSNY_REKR_RGTI_RKLB_SENS_SOUN_SPCE_TELL_TLRY_TOMZ_TRVG_VUZI_WATT_WULF_XELA_ZOM.json'
-2026-12-17 18:39:34,028 | INFO | contrarian_flow_engine | Stooq universe fallback disabled; leaving 60 missing-price rows for data-quality filters
-2026-12-17 18:39:34,031 | INFO | contrarian_flow_engine | Applied hard price/market-cap/exchange filters: 65 -> 65 rows
-2026-12-17 18:39:34,035 | INFO | contrarian_flow_engine | Universe saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/universe.csv with 65 rows
-2026-12-17 18:39:34,036 | INFO | contrarian_flow_engine | Universe stage complete with 65 candidates
+2026-12-17 20:56:30,095 | INFO | contrarian_flow_engine | Building starting universe
+2026-12-17 20:56:30,097 | INFO | contrarian_flow_engine | Loaded seed universe from /home/runner/work/mysterymachine/mysterymachine/data/raw/seed_universe.csv
+2026-12-17 20:56:30,098 | INFO | contrarian_flow_engine | Loaded ticker metadata from /home/runner/work/mysterymachine/mysterymachine/data/raw/ticker_metadata.csv
+2026-12-17 20:56:30,099 | INFO | contrarian_flow_engine | Loaded 65 configured tickers
+2026-12-17 20:56:30,103 | INFO | contrarian_flow_engine | Combined starting universe has 66 unique tickers
+2026-12-17 20:56:50,260 | WARNING | contrarian_flow_engine | Nasdaq screener fetch failed for nasdaq: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)
+2026-12-17 20:57:10,387 | WARNING | contrarian_flow_engine | Nasdaq screener fetch failed for nyse: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)
+2026-12-17 20:57:30,506 | WARNING | contrarian_flow_engine | Nasdaq screener fetch failed for amex: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)
+2026-12-17 20:57:30,507 | WARNING | contrarian_flow_engine | Broad Nasdaq screener source returned no rows; using seed/config universe only
+2026-12-17 20:57:30,512 | INFO | contrarian_flow_engine | Applied hard price/market-cap/exchange filters: 66 -> 65 rows
+2026-12-17 20:57:30,728 | WARNING | contrarian_flow_engine | Yahoo quote enrichment failed without blocking universe build: [Errno 36] File name too long: '/home/runner/work/mysterymachine/mysterymachine/data/cache/yahoo_quote_ABEV_ADTX_AGRI_AMTX_AQMS_AREB_ASRT_ATOS_AULT_BBAI_BNGO_BTBT_CENN_CGTX_CLIR_CLNE_CRKN_CTMX_EOSE_FCEL_FFIE_FUBO_GERN_GOSS_GRAB_HITI_HIVE_HUMA_IDEX_INDI_INVZ_KULR_LAZR_LIDR_LUMN_MESA_MVIS_NKLA_NNDM_OPEN_OPTT_ORGN_PLUG_POWW_PSNY_REKR_RGTI_RKLB_SENS_SOUN_SPCE_TELL_TLRY_TOMZ_TRVG_VUZI_WATT_WULF_XELA_ZOM.json'
+2026-12-17 20:57:30,729 | INFO | contrarian_flow_engine | Stooq universe fallback disabled; leaving 60 missing-price rows for data-quality filters
+2026-12-17 20:57:30,731 | INFO | contrarian_flow_engine | Applied hard price/market-cap/exchange filters: 65 -> 65 rows
+2026-12-17 20:57:30,733 | INFO | contrarian_flow_engine | Universe saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/universe.csv with 65 rows
+2026-12-17 20:57:30,734 | INFO | contrarian_flow_engine | Universe stage complete with 65 candidates
 [ 30%] Universe built: 65 candidates
 [ 32%] Pre-screening Top 250 10-bagger research batch
-2026-12-17 18:39:34,060 | INFO | contrarian_flow_engine | 10-bagger research batch selected with 65 tickers
-      Research batch: selected 65 best pre-screened 10-bagger candidates
-2026-12-17 18:39:34,062 | INFO | contrarian_flow_engine | 10-bagger research batch saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/research_batch.csv
-[ 34%] Research batch ready: 65 candidates
+2026-12-17 20:57:30,745 | INFO | contrarian_flow_engine | 10-bagger research batch selected with 54 tickers
+      Research batch: selected 54 best pre-screened 10-bagger candidates
+2026-12-17 20:57:30,746 | INFO | contrarian_flow_engine | 10-bagger research batch saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/research_batch.csv
+[ 34%] Research batch ready: 54 candidates
 [ 35%] Refreshing price and volume history for Top 250 batch
-2026-12-17 18:39:34,063 | INFO | contrarian_flow_engine | Selected 65 tickers for price-history refresh
-      Price history: 1/65 tickers checked
-      Price history: 10/65 tickers checked
-      Price history: 20/65 tickers checked
-      Price history: 30/65 tickers checked
-      Price history: 40/65 tickers checked
-      Price history: 50/65 tickers checked
-      Price history: 60/65 tickers checked
-      Price history: 65/65 tickers checked
-2026-12-17 18:39:44,507 | INFO | contrarian_flow_engine | Price-history features saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/price_history_features.csv with 65 rows
-2026-12-17 18:39:44,508 | INFO | contrarian_flow_engine | Price-history stage complete with 65 rows
-[ 55%] Price-history features ready: 65 rows
+2026-12-17 20:57:30,747 | INFO | contrarian_flow_engine | Selected 54 tickers for price-history refresh
+      Price history: 1/54 tickers checked
+      Price history: 10/54 tickers checked
+      Price history: 20/54 tickers checked
+      Price history: 30/54 tickers checked
+      Price history: 40/54 tickers checked
+      Price history: 50/54 tickers checked
+      Price history: 54/54 tickers checked
+2026-12-17 20:57:42,110 | INFO | contrarian_flow_engine | Price-history features saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/price_history_features.csv with 54 rows
+2026-12-17 20:57:42,110 | INFO | contrarian_flow_engine | Price-history stage complete with 54 rows
+[ 55%] Price-history features ready: 54 rows
 [ 60%] Checking SEC filing metadata and signals for Top 250 batch
-      SEC metadata: 1/65 tickers checked
-2026-12-17 18:39:44,968 | INFO | contrarian_flow_engine | No SEC CIK found for USEG
-2026-12-17 18:39:46,073 | INFO | contrarian_flow_engine | No SEC CIK found for ADTX
-2026-12-17 18:39:46,073 | INFO | contrarian_flow_engine | No SEC CIK found for AGRI
-2026-12-17 18:39:46,345 | INFO | contrarian_flow_engine | No SEC CIK found for ASRT
-2026-12-17 18:39:46,422 | INFO | contrarian_flow_engine | No SEC CIK found for AULT
-      SEC metadata: 25/65 tickers checked
-2026-12-17 18:39:47,059 | INFO | contrarian_flow_engine | No SEC CIK found for CRKN
-2026-12-17 18:39:47,282 | INFO | contrarian_flow_engine | No SEC CIK found for FFIE
-2026-12-17 18:39:47,671 | INFO | contrarian_flow_engine | No SEC CIK found for IDEX
-2026-12-17 18:39:47,941 | INFO | contrarian_flow_engine | No SEC CIK found for LAZR
-2026-12-17 18:39:48,284 | INFO | contrarian_flow_engine | No SEC CIK found for MESA
-2026-12-17 18:39:48,355 | INFO | contrarian_flow_engine | No SEC CIK found for NKLA
-2026-12-17 18:39:48,518 | INFO | contrarian_flow_engine | No SEC CIK found for ORGN
-      SEC metadata: 50/65 tickers checked
-2026-12-17 18:39:49,378 | INFO | contrarian_flow_engine | No SEC CIK found for TELL
-2026-12-17 18:39:49,818 | INFO | contrarian_flow_engine | No SEC CIK found for XELA
-      SEC metadata: 65/65 tickers checked
-2026-12-17 18:39:49,819 | INFO | contrarian_flow_engine | No SEC CIK found for ZOM
-2026-12-17 18:39:50,094 | INFO | contrarian_flow_engine | SEC filing metadata saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/sec_filings.csv with 4000 rows
-2026-12-17 18:39:50,094 | INFO | contrarian_flow_engine | SEC filing flags saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/sec_filing_flags.csv with 50 rows
-2026-12-17 18:39:50,094 | INFO | contrarian_flow_engine | SEC filing signals saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/sec_filing_signals.csv with 50 rows
-2026-12-17 18:39:50,096 | INFO | contrarian_flow_engine | SEC metadata stage complete with 4000 filings and 50 ticker flags
+      SEC metadata: 1/54 tickers checked
+2026-12-17 20:57:43,046 | INFO | contrarian_flow_engine | No SEC CIK found for USEG
+      SEC metadata: 25/54 tickers checked
+2026-12-17 20:57:47,351 | INFO | contrarian_flow_engine | No SEC CIK found for CRKN
+      SEC metadata: 50/54 tickers checked
+2026-12-17 20:57:47,505 | INFO | contrarian_flow_engine | No SEC CIK found for LAZR
+2026-12-17 20:57:47,620 | INFO | contrarian_flow_engine | No SEC CIK found for XELA
+      SEC metadata: 54/54 tickers checked
+2026-12-17 20:57:47,905 | INFO | contrarian_flow_engine | SEC filing metadata saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/sec_filings.csv with 4000 rows
+2026-12-17 20:57:47,905 | INFO | contrarian_flow_engine | SEC filing flags saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/sec_filing_flags.csv with 50 rows
+2026-12-17 20:57:47,905 | INFO | contrarian_flow_engine | SEC filing signals saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/sec_filing_signals.csv with 50 rows
+2026-12-17 20:57:47,906 | INFO | contrarian_flow_engine | SEC metadata stage complete with 4000 filings and 50 ticker flags
 [ 78%] SEC metadata ready: 4000 filings
 [ 80%] Scanning event-shock risk for Top 250 batch
       Event shock scan: 1/50 tickers checked
@@ -67,8 +55,8 @@
       Event shock scan: 30/50 tickers checked
       Event shock scan: 40/50 tickers checked
       Event shock scan: 50/50 tickers checked
-2026-12-17 18:41:01,025 | INFO | contrarian_flow_engine | Event shock output saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/event_shocks.csv with 50 rows
-2026-12-17 18:41:01,027 | INFO | contrarian_flow_engine | Event shock stage complete with 50 rows
+2026-12-17 20:58:56,432 | INFO | contrarian_flow_engine | Event shock output saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/event_shocks.csv with 50 rows
+2026-12-17 20:58:56,433 | INFO | contrarian_flow_engine | Event shock stage complete with 50 rows
 [ 81%] Event shock scan ready: 50 rows
 [ 82%] Extracting accounting fundamentals and ratios
       Fundamentals: 1/50 tickers checked
@@ -77,14 +65,14 @@
       Fundamentals: 30/50 tickers checked
       Fundamentals: 40/50 tickers checked
       Fundamentals: 50/50 tickers checked
-2026-12-17 18:41:19,913 | INFO | contrarian_flow_engine | Fundamentals saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/fundamentals_stub.csv with 50 rows
-2026-12-17 18:41:19,920 | INFO | contrarian_flow_engine | Fundamentals stage complete with 50 rows
+2026-12-17 20:59:11,162 | INFO | contrarian_flow_engine | Fundamentals saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/fundamentals_stub.csv with 50 rows
+2026-12-17 20:59:11,165 | INFO | contrarian_flow_engine | Fundamentals stage complete with 50 rows
 [ 88%] Fundamentals ready: 50 rows
 [ 92%] Scoring final Top 250 post-prescreen research board
-2026-12-17 18:41:19,920 | INFO | contrarian_flow_engine | Scoring final dashboard board from research batch: data/processed/research_batch.csv
-2026-12-17 18:41:20,225 | INFO | contrarian_flow_engine | Theory scores saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/theory_scores.csv with 65 rows
-2026-12-17 18:41:20,225 | INFO | contrarian_flow_engine | Ranked repricing watchlist saved to /home/runner/work/mysterymachine/mysterymachine/outputs/watchlists/repricing_sequence_watchlist.csv
-2026-12-17 18:41:20,225 | INFO | contrarian_flow_engine | Focused non-garbage watchlist saved to /home/runner/work/mysterymachine/mysterymachine/outputs/watchlists/focused_research_watchlist.csv with 32 rows
-2026-12-17 18:41:20,227 | INFO | contrarian_flow_engine | Theory scoring stage complete with 65 rows
-[100%] Watchlist complete: 65 scored candidates
-2026-12-17 18:41:20,227 | INFO | contrarian_flow_engine | Pipeline complete
+2026-12-17 20:59:11,165 | INFO | contrarian_flow_engine | Scoring final dashboard board from research batch: data/processed/research_batch.csv
+2026-12-17 20:59:11,326 | INFO | contrarian_flow_engine | Theory scores saved to /home/runner/work/mysterymachine/mysterymachine/data/processed/theory_scores.csv with 54 rows
+2026-12-17 20:59:11,326 | INFO | contrarian_flow_engine | Ranked repricing watchlist saved to /home/runner/work/mysterymachine/mysterymachine/outputs/watchlists/repricing_sequence_watchlist.csv
+2026-12-17 20:59:11,326 | INFO | contrarian_flow_engine | Focused non-garbage watchlist saved to /home/runner/work/mysterymachine/mysterymachine/outputs/watchlists/focused_research_watchlist.csv with 32 rows
+2026-12-17 20:59:11,327 | INFO | contrarian_flow_engine | Theory scoring stage complete with 54 rows
+[100%] Watchlist complete: 54 scored candidates
+2026-12-17 20:59:11,327 | INFO | contrarian_flow_engine | Pipeline complete
