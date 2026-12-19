@@ -1,6 +1,6 @@
-last_refresh_utc=2026-12-19T17:56:59Z
-matched_window=8:45 AM ET
-local_time=2026-12-19 12:54:19 EST
-github_run_id=50520048850
-github_sha=36c6a0b050b58f4e606f57ccd7c3fd5cd063760f
-redeploy_nonce=50520048850-1
+last_refresh_utc=2026-12-19T20:04:07Z
+matched_window=12:00 PM ET
+local_time=2026-12-19 15:01:11 EST
+github_run_id=50533095685
+github_sha=a8acbadfc0d610bfc420ae2c1193c40ecf672748
+redeploy_nonce=50533095685-1
