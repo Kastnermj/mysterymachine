@@ -53,3 +53,14 @@ LAZR,Luminar Technologies Inc.,,,,,,Consumer Cyclical,Auto Parts,77.7,36.5,seed 
 ABEV,Ambev S.A.,,,,,,Consumer Defensive,Beverages,76.4,42.5,seed ticker; narrative hook; company_name present; sector present; industry present
 XELA,Exela Technologies Inc.,,,,,,Technology,Information Technology Services,75.8,36.5,seed ticker; company_name present; sector present; industry present
 HITI,High Tide Inc.,,,,,,Healthcare,Pharmaceutical Retailers,73.2,40.85,seed ticker; narrative hook; company_name present; sector present; industry present
+ADTX,"Aditxt, Inc.",,,,,,Healthcare,Biotechnology,,100.0,seed ticker; narrative hook; company_name present; sector present; industry present
+AGRI,AgriFORCE Growing Systems Ltd.,,,,,,Consumer Defensive,Agricultural Inputs,,100.0,seed ticker; constraint exposure; company_name present; sector present; industry present
+ASRT,Assertio Holdings Inc.,,,,,,Healthcare,Drug Manufacturers Specialty & Generic,,100.0,seed ticker; company_name present; sector present; industry present
+AULT,Ault Alliance Inc.,,,,,,Financial Services,Capital Markets,,100.0,seed ticker; narrative hook; company_name present; sector present; industry present
+FFIE,Faraday Future Intelligent Electric Inc.,,,,,,Consumer Cyclical,Auto Manufacturers,,100.0,seed ticker; narrative hook; company_name present; sector present; industry present
+IDEX,Ideanomics Inc.,,,,,,Financial Services,Shell Companies,,100.0,seed ticker; company_name present; sector present; industry present
+MESA,Mesa Air Group Inc.,,,,,,Industrials,Airlines,,100.0,seed ticker; narrative hook; company_name present; sector present; industry present
+NKLA,Nikola Corp,,,,,,Industrials,Farm & Heavy Construction Machinery,,100.0,seed ticker; narrative hook; company_name present; sector present; industry present
+ORGN,Origin Materials Inc.,,,,,,Basic Materials,Chemicals,,100.0,seed ticker; constraint exposure; company_name present; sector present; industry present
+TELL,Tellurian Inc.,,,,,,Energy,Oil & Gas Midstream,,100.0,seed ticker; constraint exposure; company_name present; sector present; industry present
+ZOM,Zomedica Corp,,,,,,Healthcare,Diagnostics & Research,,100.0,seed ticker; company_name present; sector present; industry present
