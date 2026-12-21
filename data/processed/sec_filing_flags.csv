@@ -13,21 +13,21 @@ CLIR,0001434524,ClearSign Technologies Corp,2,2,False,True,True,False,False,Fals
 CLNE,0001368265,Clean Energy Fuels Corp,8,1,False,False,True,False,False,False,4,2026-12-18,4932,Gas & Other Services Combined,recent_event_activity
 CTMX,0001501989,CytomX Therapeutics Inc.,1,0,False,False,False,False,False,False,SCHEDULE 13G,2026-11-10,2834,Pharmaceutical Preparations,recent_other_activity
 ELTK,0001024672,Eltek Ltd.,17,0,False,False,False,False,False,False,4,2026-12-18,3672,Printed Circuit Boards,recent_other_activity
-EOSE,0001805077,Eos Energy Enterprises Inc.,5,0,False,False,False,False,False,False,4,2026-12-03,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",recent_other_activity
+EOSE,0001805077,Eos Energy Enterprises Inc.,4,0,False,False,False,False,False,False,4,2026-12-03,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",recent_other_activity
 FCEL,0000886128,FuelCell Energy Inc.,12,3,True,False,True,False,False,False,10-K,2026-12-17,3620,Electrical Industrial Apparatus,recent_event_activity
-FUBO,0001484769,FuboTV Inc.,15,4,True,False,True,False,True,False,3,2026-12-18,7812,Services-Motion Picture & Video Tape Production,financing_or_registration_activity
+FUBO,0001484769,FuboTV Inc.,11,4,True,False,True,False,True,False,3,2026-12-18,7812,Services-Motion Picture & Video Tape Production,financing_or_registration_activity
 GERN,0000886744,Geron Corp,3,0,False,False,False,False,False,False,4,2026-11-16,2834,Pharmaceutical Preparations,recent_other_activity
-GOSS,0001728117,Gossamer Bio Inc.,14,5,False,True,True,False,True,False,SCHEDULE 13G,2026-12-14,2834,Pharmaceutical Preparations,financing_or_registration_activity
-GRAB,0001855612,Grab Holdings Ltd.,19,0,False,False,False,False,False,False,4,2026-12-17,7389,"Services-Business Services, NEC",recent_other_activity
+GOSS,0001728117,Gossamer Bio Inc.,12,5,False,True,True,False,True,False,SCHEDULE 13G,2026-12-14,2834,Pharmaceutical Preparations,financing_or_registration_activity
+GRAB,0001855612,Grab Holdings Ltd.,18,0,False,False,False,False,False,False,4,2026-12-17,7389,"Services-Business Services, NEC",recent_other_activity
 HITI,0001847409,High Tide Inc.,2,0,False,False,False,False,False,False,6-K,2026-12-07,5990,"Retail-Retail Stores, NEC",recent_other_activity
 HIVE,0001720424,HIVE Digital Technologies Ltd.,8,2,False,True,True,False,False,False,4,2026-11-25,6199,Finance Services,recent_event_activity
 HUMA,0001818382,Humacyte Inc.,8,3,False,True,True,False,False,False,4,2026-12-16,2836,"Biological Products, (No Diagnostic Substances)",recent_event_activity
-INDI,0001841925,indie Semiconductor Inc.,15,1,False,True,False,False,False,False,4,2026-12-03,3674,Semiconductors & Related Devices,recent_periodic_reporting
+INDI,0001841925,indie Semiconductor Inc.,14,0,False,False,False,False,False,False,4,2026-12-03,3674,Semiconductors & Related Devices,recent_other_activity
 INVZ,0001835654,Innoviz Technologies Ltd.,8,0,False,False,False,False,False,False,4,2026-12-18,3714,Motor Vehicle Parts & Accessories,recent_other_activity
 JOB,0000040570,GEE Group Inc.,1,1,False,False,True,False,False,False,8-K,2026-12-18,7361,Services-Employment Agencies,recent_event_activity
 KULR,0001662684,KULR Technology Group Inc.,10,6,False,True,True,False,False,False,8-K,2026-12-18,3670,Electronic Components & Accessories,recent_event_activity
 LCTX,0000876343,Lineage Cell Therapeutics Inc.,11,4,False,True,True,False,True,False,8-K,2026-12-10,2836,"Biological Products, (No Diagnostic Substances)",financing_or_registration_activity
-LIDR,0001818644,AEye Inc.,6,3,False,True,True,False,False,False,8-K,2026-12-02,3714,Motor Vehicle Parts & Accessories,recent_event_activity
+LIDR,0001818644,AEye Inc.,5,2,False,False,True,False,False,False,8-K,2026-12-02,3714,Motor Vehicle Parts & Accessories,recent_event_activity
 LUMN,0000018926,Lumen Technologies Inc.,5,0,False,False,False,False,False,False,4,2026-12-09,4813,Telephone Communications (No Radiotelephone),recent_other_activity
 MVIS,0000065770,MicroVision Inc.,22,6,False,False,True,False,False,True,8-K,2026-12-17,3679,"Electronic Components, NEC",financing_or_registration_activity
 NNDM,0001643303,Nano Dimension Ltd.,7,2,False,False,True,False,False,False,DEFA14A,2026-11-19,3672,Printed Circuit Boards,recent_event_activity
@@ -48,4 +48,4 @@ TOMZ,0000314227,TOMI Environmental Solutions Inc.,10,4,False,True,True,False,Fal
 TRVG,0001683825,trivago N.V.,6,0,False,False,False,False,False,False,4,2026-11-24,7374,Services-Computer Processing & Data Preparation,recent_other_activity
 VUZI,0001463972,Vuzix Corp,4,2,False,True,True,False,False,False,4,2026-12-17,3663,Radio & Tv Broadcasting & Communications Equipment,recent_event_activity
 WATT,0001575793,Energous Corp,5,3,False,True,True,False,False,False,4,2026-11-19,3663,Radio & Tv Broadcasting & Communications Equipment,recent_event_activity
-WULF,0001083301,TeraWulf Inc.,9,4,False,True,True,False,False,False,8-K,2026-12-16,6199,Finance Services,recent_event_activity
+WULF,0001083301,TeraWulf Inc.,7,2,False,False,True,False,False,False,8-K,2026-12-16,6199,Finance Services,recent_event_activity
