@@ -32,7 +32,7 @@ LUMN,0000018926,Lumen Technologies Inc.,5,0,False,False,False,False,False,False,
 MVIS,0000065770,MicroVision Inc.,22,6,False,False,True,False,False,True,8-K,2026-12-17,3679,"Electronic Components, NEC",financing_or_registration_activity
 NNDM,0001643303,Nano Dimension Ltd.,7,2,False,False,True,False,False,False,DEFA14A,2026-11-19,3672,Printed Circuit Boards,recent_event_activity
 OPEN,0001801169,Opendoor Technologies Inc.,5,2,False,False,True,False,False,True,4,2026-12-16,6531,Real Estate Agents & Managers (For Others),financing_or_registration_activity
-OPTT,0001378140,"Ocean Power Technologies, Inc.",11,8,False,False,True,False,False,True,10-Q/A,2026-12-21,4911,Electric Services,financing_or_registration_activity
+OPTT,0001378140,"Ocean Power Technologies, Inc.",12,8,False,False,True,False,False,True,DEF 14A,2026-12-21,4911,Electric Services,financing_or_registration_activity
 PLUG,0001093691,Plug Power Inc.,15,4,False,True,True,False,False,False,4,2026-12-17,3620,Electrical Industrial Apparatus,recent_event_activity
 POWW,0001015383,AMMO Inc.,9,3,False,True,True,False,False,False,8-K,2026-12-08,7389,"Services-Business Services, NEC",recent_event_activity
 PSNY,0001884082,Polestar Automotive Holding UK PLC,2,0,False,False,False,False,False,False,3,2026-12-08,3711,Motor Vehicles & Passenger Car Bodies,recent_other_activity
