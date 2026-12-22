@@ -24,7 +24,7 @@ HIVE,0001720424,HIVE Digital Technologies Ltd.,8,2,False,True,True,False,False,F
 HUMA,0001818382,Humacyte Inc.,8,3,False,True,True,False,False,False,4,2026-12-16,2836,"Biological Products, (No Diagnostic Substances)",recent_event_activity
 INDI,0001841925,indie Semiconductor Inc.,14,0,False,False,False,False,False,False,4,2026-12-03,3674,Semiconductors & Related Devices,recent_other_activity
 INVZ,0001835654,Innoviz Technologies Ltd.,8,0,False,False,False,False,False,False,4,2026-12-18,3714,Motor Vehicle Parts & Accessories,recent_other_activity
-JOB,0000040570,GEE Group Inc.,1,1,False,False,True,False,False,False,8-K,2026-12-18,7361,Services-Employment Agencies,recent_event_activity
+JOB,0000040570,GEE Group Inc.,2,1,False,False,True,False,False,False,SCHEDULE 13G,2026-12-22,7361,Services-Employment Agencies,recent_event_activity
 KULR,0001662684,KULR Technology Group Inc.,10,6,False,True,True,False,False,False,8-K,2026-12-18,3670,Electronic Components & Accessories,recent_event_activity
 LCTX,0000876343,Lineage Cell Therapeutics Inc.,11,4,False,True,True,False,True,False,8-K,2026-12-10,2836,"Biological Products, (No Diagnostic Substances)",financing_or_registration_activity
 LIDR,0001818644,AEye Inc.,5,2,False,False,True,False,False,False,8-K,2026-12-02,3714,Motor Vehicle Parts & Accessories,recent_event_activity
