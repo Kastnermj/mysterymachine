@@ -20,7 +20,7 @@ GERN,0000886744,Geron Corp,3,0,False,False,False,False,False,False,4,2026-11-16,
 GOSS,0001728117,Gossamer Bio Inc.,13,6,False,True,True,False,True,False,S-3,2026-12-22,2834,Pharmaceutical Preparations,financing_or_registration_activity
 GRAB,0001855612,Grab Holdings Ltd.,18,0,False,False,False,False,False,False,4,2026-12-17,7389,"Services-Business Services, NEC",recent_other_activity
 HITI,0001847409,High Tide Inc.,2,0,False,False,False,False,False,False,6-K,2026-12-07,5990,"Retail-Retail Stores, NEC",recent_other_activity
-HIVE,0001720424,HIVE Digital Technologies Ltd.,8,2,False,True,True,False,False,False,4,2026-11-25,6199,Finance Services,recent_event_activity
+HIVE,0001720424,HIVE Digital Technologies Ltd.,9,3,False,True,True,False,False,False,8-K,2026-12-22,6199,Finance Services,recent_event_activity
 HUMA,0001818382,Humacyte Inc.,8,3,False,True,True,False,False,False,4,2026-12-16,2836,"Biological Products, (No Diagnostic Substances)",recent_event_activity
 INDI,0001841925,indie Semiconductor Inc.,14,0,False,False,False,False,False,False,4,2026-12-03,3674,Semiconductors & Related Devices,recent_other_activity
 INVZ,0001835654,Innoviz Technologies Ltd.,9,0,False,False,False,False,False,False,6-K,2026-12-22,3714,Motor Vehicle Parts & Accessories,recent_other_activity
@@ -48,4 +48,4 @@ TOMZ,0000314227,TOMI Environmental Solutions Inc.,11,5,False,True,True,False,Fal
 TRVG,0001683825,trivago N.V.,6,0,False,False,False,False,False,False,4,2026-11-24,7374,Services-Computer Processing & Data Preparation,recent_other_activity
 VUZI,0001463972,Vuzix Corp,4,2,False,True,True,False,False,False,4,2026-12-17,3663,Radio & Tv Broadcasting & Communications Equipment,recent_event_activity
 WATT,0001575793,Energous Corp,5,3,False,True,True,False,False,False,4,2026-11-19,3663,Radio & Tv Broadcasting & Communications Equipment,recent_event_activity
-WULF,0001083301,TeraWulf Inc.,7,2,False,False,True,False,False,False,8-K,2026-12-16,6199,Finance Services,recent_event_activity
+WULF,0001083301,TeraWulf Inc.,8,2,False,False,True,False,False,False,4,2026-12-22,6199,Finance Services,recent_event_activity
