@@ -6,7 +6,7 @@ AREB,0001648087,American Rebel Holdings Inc.,5,5,False,True,True,True,False,Fals
 ATOS,0001488039,Atossa Therapeutics Inc.,2,2,False,True,True,False,False,False,8-K,2026-11-10,2834,Pharmaceutical Preparations,recent_event_activity
 BBAI,0001836981,BigBear.ai Holdings Inc.,5,1,False,False,True,False,False,False,4,2026-12-08,7372,Services-Prepackaged Software,recent_event_activity
 BNGO,0001411690,Bionano Genomics Inc.,10,4,False,True,True,False,True,False,S-3,2026-12-16,3826,Laboratory Analytical Instruments,financing_or_registration_activity
-BTBT,0001710350,Bit Digital Inc.,7,5,False,True,True,False,False,False,8-K,2026-12-10,6199,Finance Services,recent_event_activity
+BTBT,0001710350,Bit Digital Inc.,9,6,False,True,True,False,False,False,8-K,2026-12-23,6199,Finance Services,recent_event_activity
 CENN,0001707919,Cenntro Inc.,5,4,False,True,True,False,False,True,8-K,2026-12-15,3711,Motor Vehicles & Passenger Car Bodies,financing_or_registration_activity
 CGTX,0001455365,Cognition Therapeutics Inc.,2,1,False,False,True,False,False,False,3,2026-12-14,2836,"Biological Products, (No Diagnostic Substances)",recent_event_activity
 CLIR,0001434524,ClearSign Technologies Corp,2,2,False,True,True,False,False,False,8-K,2026-11-20,3823,"Industrial Instruments For Measurement, Display, and Control",recent_event_activity
@@ -19,7 +19,7 @@ FUBO,0001484769,FuboTV Inc.,11,4,True,False,True,False,True,False,3,2026-12-18,7
 GERN,0000886744,Geron Corp,3,0,False,False,False,False,False,False,4,2026-11-16,2834,Pharmaceutical Preparations,recent_other_activity
 GOSS,0001728117,Gossamer Bio Inc.,13,6,False,True,True,False,True,False,S-3,2026-12-22,2834,Pharmaceutical Preparations,financing_or_registration_activity
 GRAB,0001855612,Grab Holdings Ltd.,18,0,False,False,False,False,False,False,4,2026-12-17,7389,"Services-Business Services, NEC",recent_other_activity
-HITI,0001847409,High Tide Inc.,2,0,False,False,False,False,False,False,6-K,2026-12-07,5990,"Retail-Retail Stores, NEC",recent_other_activity
+HITI,0001847409,High Tide Inc.,3,0,False,False,False,False,False,False,SCHEDULE 13G,2026-12-23,5990,"Retail-Retail Stores, NEC",recent_other_activity
 HIVE,0001720424,HIVE Digital Technologies Ltd.,9,3,False,True,True,False,False,False,8-K,2026-12-22,6199,Finance Services,recent_event_activity
 HUMA,0001818382,Humacyte Inc.,9,4,False,True,True,False,False,False,8-K,2026-12-23,2836,"Biological Products, (No Diagnostic Substances)",recent_event_activity
 INDI,0001841925,indie Semiconductor Inc.,14,0,False,False,False,False,False,False,4,2026-12-03,3674,Semiconductors & Related Devices,recent_other_activity
