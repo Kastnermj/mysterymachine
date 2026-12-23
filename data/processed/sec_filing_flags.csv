@@ -12,7 +12,7 @@ CGTX,0001455365,Cognition Therapeutics Inc.,2,1,False,False,True,False,False,Fal
 CLIR,0001434524,ClearSign Technologies Corp,2,2,False,True,True,False,False,False,8-K,2026-11-20,3823,"Industrial Instruments For Measurement, Display, and Control",recent_event_activity
 CLNE,0001368265,Clean Energy Fuels Corp,8,1,False,False,True,False,False,False,4,2026-12-18,4932,Gas & Other Services Combined,recent_event_activity
 CTMX,0001501989,CytomX Therapeutics Inc.,1,0,False,False,False,False,False,False,SCHEDULE 13G,2026-11-10,2834,Pharmaceutical Preparations,recent_other_activity
-ELTK,0001024672,Eltek Ltd.,18,0,False,False,False,False,False,False,4,2026-12-21,3672,Printed Circuit Boards,recent_other_activity
+ELTK,0001024672,Eltek Ltd.,19,0,False,False,False,False,False,False,4,2026-12-23,3672,Printed Circuit Boards,recent_other_activity
 EOSE,0001805077,Eos Energy Enterprises Inc.,4,0,False,False,False,False,False,False,4,2026-12-03,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",recent_other_activity
 FCEL,0000886128,FuelCell Energy Inc.,13,3,True,False,True,False,False,False,144,2026-12-22,3620,Electrical Industrial Apparatus,recent_event_activity
 FUBO,0001484769,FuboTV Inc.,11,4,True,False,True,False,True,False,3,2026-12-18,7812,Services-Motion Picture & Video Tape Production,financing_or_registration_activity
@@ -21,7 +21,7 @@ GOSS,0001728117,Gossamer Bio Inc.,13,6,False,True,True,False,True,False,S-3,2026
 GRAB,0001855612,Grab Holdings Ltd.,18,0,False,False,False,False,False,False,4,2026-12-17,7389,"Services-Business Services, NEC",recent_other_activity
 HITI,0001847409,High Tide Inc.,2,0,False,False,False,False,False,False,6-K,2026-12-07,5990,"Retail-Retail Stores, NEC",recent_other_activity
 HIVE,0001720424,HIVE Digital Technologies Ltd.,9,3,False,True,True,False,False,False,8-K,2026-12-22,6199,Finance Services,recent_event_activity
-HUMA,0001818382,Humacyte Inc.,8,3,False,True,True,False,False,False,4,2026-12-16,2836,"Biological Products, (No Diagnostic Substances)",recent_event_activity
+HUMA,0001818382,Humacyte Inc.,9,4,False,True,True,False,False,False,8-K,2026-12-23,2836,"Biological Products, (No Diagnostic Substances)",recent_event_activity
 INDI,0001841925,indie Semiconductor Inc.,14,0,False,False,False,False,False,False,4,2026-12-03,3674,Semiconductors & Related Devices,recent_other_activity
 INVZ,0001835654,Innoviz Technologies Ltd.,9,0,False,False,False,False,False,False,6-K,2026-12-22,3714,Motor Vehicle Parts & Accessories,recent_other_activity
 JOB,0000040570,GEE Group Inc.,2,1,False,False,True,False,False,False,SCHEDULE 13G,2026-12-22,7361,Services-Employment Agencies,recent_event_activity
