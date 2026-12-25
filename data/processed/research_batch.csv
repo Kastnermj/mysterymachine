@@ -2,44 +2,44 @@ ticker,company_name,price,market_cap,volume,avg_volume,dollar_volume,sector,indu
 JOB,GEE Group Inc.,0.3,40000000.0,350000.0,300000.0,105000.0,Industrials,Staffing & Employment Services,168.2,99.0,seed ticker; tiny market cap; sub-dollar risk context; enough dollar volume to research; price present; market_cap present; dollar_volume present; company_name present; sector present; industry present; volume present; avg_volume present
 LCTX,Lineage Cell Therapeutics Inc.,1.0,180000000.0,600000.0,650000.0,600000.0,Healthcare,Biotechnology,167.1,99.0,seed ticker; small market cap; low nominal price; enough dollar volume to research; narrative hook; price present; market_cap present; dollar_volume present; company_name present; sector present; industry present; volume present; avg_volume present
 ELTK,Eltek Ltd.,4.8,70000000.0,90000.0,110000.0,432000.0,Technology,Electronic Components,159.1,99.0,seed ticker; small market cap; low nominal price; enough dollar volume to research; narrative hook; price present; market_cap present; dollar_volume present; company_name present; sector present; industry present; volume present; avg_volume present
-RAVE,Rave Restaurant Group Inc.,2.0,30000000.0,120000.0,140000.0,240000.0,Consumer Cyclical,Restaurants,157.9,99.0,seed ticker; tiny market cap; low nominal price; enough dollar volume to research; price present; market_cap present; dollar_volume present; company_name present; sector present; industry present; volume present; avg_volume present
+RAVE,Rave Restaurant Group Inc.,2.0,30000000.0,120000.0,140000.0,240000.0,Consumer Cyclical,Restaurants,155.5,99.0,seed ticker; tiny market cap; low nominal price; enough dollar volume to research; price present; market_cap present; dollar_volume present; company_name present; sector present; industry present; volume present; avg_volume present
 USEG,U.S. Energy Corp.,1.5,40000000.0,200000.0,180000.0,300000.0,Energy,Oil & Gas E&P,155.2,85.25,seed ticker; tiny market cap; low nominal price; enough dollar volume to research; constraint exposure; price present; market_cap present; dollar_volume present; company_name present; sector present; industry present; volume present; avg_volume present
-OPTT,"Ocean Power Technologies, Inc.",,,,,,Industrials,Electrical Equipment,153.0,49.0,seed ticker; constraint exposure; company_name present; sector present; industry present
-HUMA,Humacyte Inc.,,,,,,Healthcare,Biotechnology,138.5,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
+OPTT,"Ocean Power Technologies, Inc.",,,,,,Industrials,Electrical Equipment,153.1,49.0,seed ticker; constraint exposure; company_name present; sector present; industry present
+HUMA,Humacyte Inc.,,,,,,Healthcare,Biotechnology,135.8,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
 REKR,Rekor Systems Inc.,,,,,,Technology,Software Infrastructure,134.6,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
-SOUN,SoundHound AI Inc.,,,,,,Technology,Software Application,127.0,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
+SOUN,SoundHound AI Inc.,,,,,,Technology,Software Application,127.1,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
 AQMS,"Aqua Metals, Inc.",,,,,,Industrials,Waste Management,126.6,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
 EOSE,Eos Energy Enterprises Inc.,,,,,,Industrials,Electrical Equipment,123.4,49.0,seed ticker; narrative hook; constraint exposure; company_name present; sector present; industry present
+CLNE,Clean Energy Fuels Corp,,,,,,Energy,Oil & Gas Refining & Marketing,122.0,49.0,seed ticker; constraint exposure; company_name present; sector present; industry present
 AMTX,"Aemetis, Inc.",,,,,,Energy,Renewable Fuels,121.6,49.0,seed ticker; narrative hook; constraint exposure; company_name present; sector present; industry present
-CLNE,Clean Energy Fuels Corp,,,,,,Energy,Oil & Gas Refining & Marketing,121.6,49.0,seed ticker; constraint exposure; company_name present; sector present; industry present
 MVIS,MicroVision Inc.,,,,,,Technology,Scientific & Technical Instruments,121.6,49.0,seed ticker; company_name present; sector present; industry present
 BBAI,BigBear.ai Holdings Inc.,,,,,,Technology,Information Technology Services,117.8,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
 PLUG,Plug Power Inc.,,,,,,Industrials,Electrical Equipment,117.8,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
 LIDR,AEye Inc.,,,,,,Technology,Electronic Components,117.6,49.0,seed ticker; company_name present; sector present; industry present
-HIVE,HIVE Digital Technologies Ltd.,,,,,,Technology,Capital Markets,117.3,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
-BNGO,Bionano Genomics Inc.,,,,,,Healthcare,Diagnostics & Research,113.7,49.0,seed ticker; company_name present; sector present; industry present
-GOSS,Gossamer Bio Inc.,,,,,,Healthcare,Biotechnology,113.0,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
+HIVE,HIVE Digital Technologies Ltd.,,,,,,Technology,Capital Markets,116.4,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
 FCEL,FuelCell Energy Inc.,,,,,,Industrials,Electrical Equipment,111.6,49.0,seed ticker; constraint exposure; company_name present; sector present; industry present
 VUZI,Vuzix Corp,,,,,,Technology,Consumer Electronics,111.1,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
 OPEN,Opendoor Technologies Inc.,,,,,,Real Estate,Real Estate Services,110.7,49.0,seed ticker; narrative hook; constraint exposure; company_name present; sector present; industry present
+BNGO,Bionano Genomics Inc.,,,,,,Healthcare,Diagnostics & Research,110.2,49.0,seed ticker; company_name present; sector present; industry present
 CGTX,Cognition Therapeutics Inc.,,,,,,Healthcare,Biotechnology,109.4,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
-ATOS,Atossa Therapeutics Inc.,,,,,,Healthcare,Biotechnology,108.6,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
+GOSS,Gossamer Bio Inc.,,,,,,Healthcare,Biotechnology,108.9,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
 WATT,Energous Corp,,,,,,Technology,Electronic Components,108.1,49.0,seed ticker; company_name present; sector present; industry present
-TLRY,Tilray Brands Inc.,,,,,,Healthcare,Drug Manufacturers Specialty & Generic,104.5,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
-RGTI,Rigetti Computing Inc.,,,,,,Technology,Computer Hardware,103.2,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
+TLRY,Tilray Brands Inc.,,,,,,Healthcare,Drug Manufacturers Specialty & Generic,104.6,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
+ATOS,Atossa Therapeutics Inc.,,,,,,Healthcare,Biotechnology,103.3,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
 INDI,indie Semiconductor Inc.,,,,,,Technology,Semiconductors,102.2,49.0,seed ticker; company_name present; sector present; industry present
 WULF,TeraWulf Inc.,,,,,,Technology,Capital Markets,102.2,49.0,seed ticker; constraint exposure; company_name present; sector present; industry present
 TOMZ,TOMI Environmental Solutions Inc.,,,,,,Industrials,Pollution & Treatment Controls,100.4,49.0,narrative hook; company_name present; sector present; industry present
-AREB,American Rebel Holdings Inc.,,,,,,Consumer Cyclical,Leisure Products,99.9,48.35,seed ticker; company_name present; sector present; industry present
-FUBO,FuboTV Inc.,,,,,,Communication Services,Broadcasting,99.7,49.0,seed ticker; company_name present; sector present; industry present
+RGTI,Rigetti Computing Inc.,,,,,,Technology,Computer Hardware,99.7,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
 BTBT,Bit Digital Inc.,,,,,,Technology,Capital Markets,99.7,48.35,seed ticker; narrative hook; company_name present; sector present; industry present
-CTMX,CytomX Therapeutics Inc.,,,,,,Healthcare,Biotechnology,98.8,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
-GERN,Geron Corp,,,,,,Healthcare,Biotechnology,97.4,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
-NNDM,Nano Dimension Ltd.,,,,,,Technology,Computer Hardware,97.1,49.0,seed ticker; company_name present; sector present; industry present
+CTMX,CytomX Therapeutics Inc.,,,,,,Healthcare,Biotechnology,99.3,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
+AREB,American Rebel Holdings Inc.,,,,,,Consumer Cyclical,Leisure Products,97.9,48.35,seed ticker; company_name present; sector present; industry present
+FUBO,FuboTV Inc.,,,,,,Communication Services,Broadcasting,97.8,49.0,seed ticker; company_name present; sector present; industry present
+GERN,Geron Corp,,,,,,Healthcare,Biotechnology,96.8,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
 CENN,Cenntro Inc.,,,,,,Consumer Cyclical,Auto Manufacturers,96.1,49.0,seed ticker; narrative hook; company_name present; sector present; industry present
-KULR,KULR Technology Group Inc.,,,,,,Industrials,Electrical Equipment,94.8,49.0,seed ticker; narrative hook; SPAC/fund/unit noise penalty; company_name present; sector present; industry present
-SPCE,Virgin Galactic Holdings Inc.,,,,,,Industrials,Aerospace & Defense,94.8,49.0,seed ticker; narrative hook; SPAC/fund/unit noise penalty; company_name present; sector present; industry present
+NNDM,Nano Dimension Ltd.,,,,,,Technology,Computer Hardware,95.3,49.0,seed ticker; company_name present; sector present; industry present
+KULR,KULR Technology Group Inc.,,,,,,Industrials,Electrical Equipment,95.0,49.0,seed ticker; narrative hook; SPAC/fund/unit noise penalty; company_name present; sector present; industry present
 SENS,Senseonics Holdings Inc.,,,,,,Healthcare,Medical Devices,94.8,48.35,seed ticker; narrative hook; company_name present; sector present; industry present
+SPCE,Virgin Galactic Holdings Inc.,,,,,,Industrials,Aerospace & Defense,94.2,49.0,seed ticker; narrative hook; SPAC/fund/unit noise penalty; company_name present; sector present; industry present
 CLIR,ClearSign Technologies Corp,,,,,,Industrials,Pollution & Treatment Controls,93.8,49.0,seed ticker; company_name present; sector present; industry present
 INVZ,Innoviz Technologies Ltd.,,,,,,Consumer Cyclical,Auto Parts,92.5,49.0,seed ticker; company_name present; sector present; industry present
 POWW,AMMO Inc.,,,,,,Industrials,Aerospace & Defense,87.6,49.0,seed ticker; narrative hook; SPAC/fund/unit noise penalty; company_name present; sector present; industry present
@@ -52,4 +52,15 @@ PSNY,Polestar Automotive Holding UK PLC,,,,,,Consumer Cyclical,Auto Manufacturer
 LUMN,Lumen Technologies Inc.,,,,,,Communication Services,Telecom Services,76.6,49.0,seed ticker; company_name present; sector present; industry present
 ABEV,Ambev S.A.,,,,,,Consumer Defensive,Beverages,76.0,42.5,seed ticker; narrative hook; company_name present; sector present; industry present
 XELA,Exela Technologies Inc.,,,,,,Technology,Information Technology Services,76.0,36.5,seed ticker; company_name present; sector present; industry present
-HITI,High Tide Inc.,,,,,,Healthcare,Pharmaceutical Retailers,65.2,40.85,seed ticker; narrative hook; company_name present; sector present; industry present
+HITI,High Tide Inc.,,,,,,Healthcare,Pharmaceutical Retailers,65.3,40.85,seed ticker; narrative hook; company_name present; sector present; industry present
+ADTX,"Aditxt, Inc.",,,,,,Healthcare,Biotechnology,,100.0,seed ticker; narrative hook; company_name present; sector present; industry present
+AGRI,AgriFORCE Growing Systems Ltd.,,,,,,Consumer Defensive,Agricultural Inputs,,100.0,seed ticker; constraint exposure; company_name present; sector present; industry present
+ASRT,Assertio Holdings Inc.,,,,,,Healthcare,Drug Manufacturers Specialty & Generic,,100.0,seed ticker; company_name present; sector present; industry present
+AULT,Ault Alliance Inc.,,,,,,Financial Services,Capital Markets,,100.0,seed ticker; narrative hook; company_name present; sector present; industry present
+FFIE,Faraday Future Intelligent Electric Inc.,,,,,,Consumer Cyclical,Auto Manufacturers,,100.0,seed ticker; narrative hook; company_name present; sector present; industry present
+IDEX,Ideanomics Inc.,,,,,,Financial Services,Shell Companies,,100.0,seed ticker; company_name present; sector present; industry present
+MESA,Mesa Air Group Inc.,,,,,,Industrials,Airlines,,100.0,seed ticker; narrative hook; company_name present; sector present; industry present
+NKLA,Nikola Corp,,,,,,Industrials,Farm & Heavy Construction Machinery,,100.0,seed ticker; narrative hook; company_name present; sector present; industry present
+ORGN,Origin Materials Inc.,,,,,,Basic Materials,Chemicals,,100.0,seed ticker; constraint exposure; company_name present; sector present; industry present
+TELL,Tellurian Inc.,,,,,,Energy,Oil & Gas Midstream,,100.0,seed ticker; constraint exposure; company_name present; sector present; industry present
+ZOM,Zomedica Corp,,,,,,Healthcare,Diagnostics & Research,,100.0,seed ticker; company_name present; sector present; industry present
