@@ -17,7 +17,7 @@ EOSE,0001805077,Eos Energy Enterprises Inc.,3,0,False,False,False,False,False,Fa
 FCEL,0000886128,FuelCell Energy Inc.,16,4,True,False,True,False,False,False,144,2026-12-31,3620,Electrical Industrial Apparatus,recent_event_activity
 FUBO,0001484769,FuboTV Inc.,11,4,True,False,True,False,True,False,3,2026-12-18,7812,Services-Motion Picture & Video Tape Production,financing_or_registration_activity
 GERN,0000886744,Geron Corp,1,1,False,False,True,False,False,False,8-K,2026-12-28,2834,Pharmaceutical Preparations,recent_event_activity
-GOSS,0001728117,Gossamer Bio Inc.,10,3,False,False,True,False,True,False,EFFECT,2026-12-29,2834,Pharmaceutical Preparations,financing_or_registration_activity
+GOSS,0001728117,Gossamer Bio Inc.,12,3,False,False,True,False,True,False,4,2026-12-31,2834,Pharmaceutical Preparations,financing_or_registration_activity
 GRAB,0001855612,Grab Holdings Ltd.,10,0,False,False,False,False,False,False,4,2026-12-17,7389,"Services-Business Services, NEC",recent_other_activity
 HITI,0001847409,High Tide Inc.,4,0,False,False,False,False,False,False,6-K,2026-12-30,5990,"Retail-Retail Stores, NEC",recent_other_activity
 HIVE,0001720424,HIVE Digital Technologies Ltd.,4,1,False,False,True,False,False,False,8-K,2026-12-22,6199,Finance Services,recent_event_activity
